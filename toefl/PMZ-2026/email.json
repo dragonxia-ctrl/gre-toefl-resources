@@ -1,0 +1,1232 @@
+[
+ {
+  "id": "e1",
+  "t": "Damaged Furniture Delivery",
+  "to": "Ms. Brown (customer service)",
+  "sub": "Damaged furniture item",
+  "s": "You recently purchased a piece of furniture for your dorm room from an online store called ‘Home Comforts.’ When the item arrived, you discovered that it was damaged during shipping. You are disappointed because you were looking forward to using the new furniture. You need to contact customer service to resolve the issue.",
+  "b": [
+   "Describe the item you purchased and the damage it sustained.",
+   "Explain why you are disappointed with the situation.",
+   "Request a replacement or a refund for the damaged item."
+  ],
+  "d": [
+   "1.27",
+   "5.10",
+   "5.16"
+  ]
+ },
+ {
+  "id": "e2",
+  "t": "Europe Trip Planning",
+  "to": "John",
+  "sub": "Summer trip itinerary ideas",
+  "s": "You and your friend, John, are planning a trip to Europe this summer. You have done some research and found some interesting destinations and activities that you would like to include in your itinerary. You want to share your ideas with John and get his opinion.",
+  "b": [
+   "Describe the destinations you have researched.",
+   "Explain why you think these destinations would be enjoyable.",
+   "Ask for his opinion on the suggested itinerary and any additional ideas he might have."
+  ],
+  "d": [
+   "1.28",
+   "3.18",
+   "6.13",
+   "7.5",
+   "8.12",
+   "10.14"
+  ]
+ },
+ {
+  "id": "e3",
+  "t": "Yoga Practice and Back Pain",
+  "to": "Ms. Martinez",
+  "sub": "Advice on yoga practice",
+  "s": "You recently started going to yoga classes at your university gym. You have been enjoying the sessions overall, but you have experienced some back pain and would like advice from the instructor, Ms. Martinez, on how to modify your practice to avoid further discomfort.",
+  "b": [
+   "Mention how much you enjoy the yoga classes.",
+   "Describe the back pain you are experiencing.",
+   "Ask for advice on how to modify your practice to prevent discomfort."
+  ],
+  "d": [
+   "2.1",
+   "10.14",
+   "新版真题09"
+  ]
+ },
+ {
+  "id": "e4",
+  "t": "Rescheduling Yoga Classes",
+  "to": "Mr. Davis",
+  "sub": "Request for rescheduling yoga classes",
+  "s": "You recently joined a new yoga class at your local community center. The instructor, Mr. Davis, has been very welcoming and helpful. However, you find the class schedule inconvenient and would prefer if the classes were held at a different time that fits better with your daily routine.",
+  "b": [
+   "Thank him for his support and guidance in the yoga class.",
+   "Explain why the current class schedule is inconvenient for you.",
+   "Suggest alternative times that would work better for you and possibly other participants."
+  ],
+  "d": [
+   "2.2",
+   "3.8",
+   "6.10",
+   "6.24",
+   "7.4"
+  ]
+ },
+ {
+  "id": "e5",
+  "t": "Slow Dormitory Internet",
+  "to": "Mr. Evans",
+  "sub": "Internet connection issues in the dormitory",
+  "s": "You are a university student living in a dormitory. Recently, you have noticed that the internet connection in your dormitory is very slow and often disconnects. This issue is making it difficult for you to complete your assignments and attend online classes. You want to report this problem to the dormitory manager, Mr. Evans, and request a solution.",
+  "b": [
+   "Describe the issue with the internet connection.",
+   "Explain how this problem is affecting your studies.",
+   "Request that the internet connection be improved as soon as possible."
+  ],
+  "d": [
+   "2.2套二",
+   "2.25",
+   "7.19",
+   "新版真题07"
+  ]
+ },
+ {
+  "id": "e6",
+  "t": "Assistance with Biology Assignments",
+  "to": "Dr. Smith",
+  "sub": "Assistance with Biology Assignments",
+  "s": "You are a college student taking a biology course. You have been struggling with some recent assignments and have decided to seek help from your professor, Dr. Smith. You want to understand the topics better and improve your grades.",
+  "b": [
+   "Mention the specific topics you are struggling with.",
+   "Ask for suggestions on how to improve your understanding.",
+   "Request a meeting with Dr. Smith to discuss further."
+  ],
+  "d": [
+   "2.4",
+   "8.22",
+   "10.17"
+  ]
+ },
+ {
+  "id": "e7",
+  "t": "Kitchen Appliance Purchase Problem",
+  "to": "Ms. Parker",
+  "sub": "",
+  "s": "You recently purchased a new kitchen appliance from a store called 'Home Essentials.’ After using it for a few days, you noticed some problems with it. You want to inform the customer service representative, Ms. Parker, about the issue.",
+  "b": [
+   "Describe the issue you are experiencing with the kitchen appliance.",
+   "Explain why this issue is problematic for you.",
+   "Request a replacement or repair for the appliance."
+  ],
+  "d": [
+   "2.8",
+   "2.8套二",
+   "8.22",
+   "10.17"
+  ]
+ },
+ {
+  "id": "e8",
+  "t": "Thanking a Group Member",
+  "to": "Lisa",
+  "sub": "Appreciation for group project",
+  "s": "You are a student who recently participated in a group project for your marketing class. One of your group members, Lisa, did an excellent job on part of the project.",
+  "b": [
+   "Thank her for her excellent contribution to the group project.",
+   "Explain what part of Lisa's contribution you appreciated most and how her efforts helped the team succeed.",
+   "Suggest working together on future projects and ask for her opinion."
+  ],
+  "d": [
+   "2.10",
+   "新版真题12"
+  ]
+ },
+ {
+  "id": "e9",
+  "t": "Request for Lecture Notes",
+  "to": "Maria",
+  "sub": "Request for Lecture Notes",
+  "s": "You are a student who missed an important lecture in your biology class. You need to catch up on the material and want to ask a classmate, Maria, for her notes and any key information you missed. You also want to thank her in advance for her help.",
+  "b": [
+   "Explain why you did not attend the lecture.",
+   "Request her help and ask her if she has time available to help you catch up.",
+   "Thank her in advance for her assistance."
+  ],
+  "d": [
+   "2.23",
+   "5.11",
+   "6.13",
+   "7.5",
+   "9.5"
+  ]
+ },
+ {
+  "id": "e10",
+  "t": "Unequal Contributions to a Group Project",
+  "to": "Dr. Smith",
+  "sub": "Issues with group project",
+  "s": "Your professor, Dr. Smith, recently assigned a group project due in two weeks. You are frustrated because not all of your group members are contributing equally to the project.",
+  "b": [
+   "Describe the issue you are facing with your group members.",
+   "Describe your specific contribution to the project.",
+   "Explain why you and the group have been unable to address this issue."
+  ],
+  "d": [
+   "2.28",
+   "3.21",
+   "6.15",
+   "8.12",
+   "新版真题04"
+  ]
+ },
+ {
+  "id": "e11",
+  "t": "Team-Building Retreat Reservation",
+  "to": "Ms. Taylor",
+  "sub": "",
+  "s": "You are organizing a team-building retreat for the whole class. You have found a suitable resort for the event and need to contact the resort manager, Ms. Taylor, to discuss the reservation details.",
+  "b": [
+   "Explain the purpose of the retreat and why you chose this particular resort.",
+   "Ask about the special dietary options offered.",
+   "Inquire about the recreational activities offered at the resort."
+  ],
+  "d": [
+   "3.2"
+  ]
+ },
+ {
+  "id": "e12",
+  "t": "Coastal Retreat Hotel Issues",
+  "to": "Mr. Rodriguez",
+  "sub": "",
+  "s": "You recently stayed at a hotel called ‘Coastal Retreat’ during your vacation. While you were generally satisfied with the service, there were several problems with the room's features and overall condition. You want to inform the hotel manager, Mr. Rodriguez, about these issues.",
+  "b": [
+   "Describe the issues you encountered with the room.",
+   "Explain how these issues affected your stay.",
+   "Request some form of compensation for the inconvenience caused."
+  ],
+  "d": [
+   "3.4"
+  ]
+ },
+ {
+  "id": "e13",
+  "t": "Bakery Cake Feedback",
+  "to": "Ms. Lopez",
+  "sub": "",
+  "s": "You are a regular customer at a local bakery and have always enjoyed their products. Recently, you bought a cake for your favorite professor, but it did not meet your expectations. You want to provide feedback to the bakery owner, Ms. Lopez, and suggest improvements.",
+  "b": [
+   "Explain what you usually enjoy about their products.",
+   "Describe the issues you had with your recent cake purchase.",
+   "Suggest how they could improve the quality of their cakes."
+  ],
+  "d": [
+   "3.8",
+   "8.22"
+  ]
+ },
+ {
+  "id": "e14",
+  "t": "Advice for a Stressed Friend",
+  "to": "Alex",
+  "sub": "Managing stress and workload",
+  "s": "Your friend, Alex, has been feeling overwhelmed with university assignments. You have noticed that he is struggling to keep up with his workload and is not taking proper care of his health. You want to offer some helpful advice.",
+  "b": [
+   "Describe to Alex what you have recently noticed about him.",
+   "Explain why it is important to maintain good health.",
+   "Suggest some specific strategies Alex can use to manage his stress and workload."
+  ],
+  "d": [
+   "3.8",
+   "新版真题05"
+  ]
+ },
+ {
+  "id": "e15",
+  "t": "Feedback on a Hotel Stay",
+  "to": "Ms. Thompson",
+  "sub": "Feedback on Hotel Stay",
+  "s": "You recently stayed at a hotel during a campus visit. While you generally liked the room, there were some issues with the room during your stay. You need to provide feedback to the hotel manager, Ms. Thompson, and suggest improvements.",
+  "b": [
+   "Describe what you enjoyed about your stay.",
+   "Explain the issues you had with the room and stay.",
+   "Suggest ways that the hotel could make a guest's stay more peaceful."
+  ],
+  "d": [
+   "3.14",
+   "4.27",
+   "5.24",
+   "11.8"
+  ]
+ },
+ {
+  "id": "e16",
+  "t": "Internship Program Follow-up",
+  "to": "Ms. Anderson",
+  "sub": "Inquiry About Internship Program",
+  "s": "You are a university student who recently attended a career fair on campus. You met Ms. Anderson from a company where you are very interested in applying for an internship. You want to follow up with her about the internship program.",
+  "b": [
+   "Reiterate your interest in the company and your intention to apply for the internship program.",
+   "Describe your relevant skills and experiences.",
+   "Ask for details about the application process and position."
+  ],
+  "d": [
+   "3.14",
+   "3.23"
+  ]
+ },
+ {
+  "id": "e17",
+  "t": "Lost Jacket Inquiry",
+  "to": "Ms. Davis",
+  "sub": "Lost Jacket Inquiry",
+  "s": "You recently attended your university's choir concert and had a great experience. However, you left your favorite jacket behind. You need to contact the university's lost and found department.",
+  "b": [
+   "Explain when and where you left your jacket.",
+   "Describe the jacket in detail.",
+   "Suggest a solution for the issue."
+  ],
+  "d": [
+   "3.14"
+  ]
+ },
+ {
+  "id": "e18",
+  "t": "Printing Promotional Materials",
+  "to": "Ms. Clark (print shop manager)",
+  "sub": "",
+  "s": "You are part of your school’s drama club and have been assigned the role of event coordinator for an upcoming play. You need to arrange for promotional materials, such as posters and flyers, to be printed and distributed. You want to contact a local print shop to discuss this.",
+  "b": [
+   "Describe the event and its importance.",
+   "Ask about their services for printing promotional materials.",
+   "Inquire about the costs and turnaround time for printing."
+  ],
+  "d": [
+   "3.15",
+   "7.16"
+  ]
+ },
+ {
+  "id": "e19",
+  "t": "Request for Apartment Repairs",
+  "to": "Mr. Thompson",
+  "sub": "Request for apartment repairs",
+  "s": "You are a university student who has recently moved into a new apartment. You have noticed some issues with the apartment. You want to inform your landlord, Mr. Thompson, about these problems.",
+  "b": [
+   "Describe the issues you have encountered in the apartment.",
+   "Explain how conditions negatively affect your studies.",
+   "Request that he make arrangements to address these issues soon."
+  ],
+  "d": [
+   "3.21",
+   "5.29",
+   "7.8",
+   "8.19",
+   "新版真题01"
+  ]
+ },
+ {
+  "id": "e20",
+  "t": "Printer Malfunction Issues",
+  "to": "Mr. Evans (IT manager)",
+  "sub": "Printer Malfunction Issues",
+  "s": "You are a student who works in the Office of Admissions and have noticed that the office printer frequently malfunctions. You want to report this problem to the university's IT department and suggest a solution.",
+  "b": [
+   "Describe the issues you are experiencing with the printer.",
+   "Explain how these issues are affecting your work.",
+   "Suggest a possible solution to the problem."
+  ],
+  "d": [
+   "3.30",
+   "9.5",
+   "10.14"
+  ]
+ },
+ {
+  "id": "e21",
+  "t": "Career Workshop Feedback",
+  "to": "Ms. Williams",
+  "sub": "Career Workshop",
+  "s": "You recently attended a university-sponsored career workshop and found the information on job hunting very helpful. However, there were some issues with the workshop organization. You want to follow up with the organizer, Ms. Williams, to express your appreciation for the event and provide feedback on the workshop organization.",
+  "b": [
+   "Explain what you found especially helpful about the workshop.",
+   "Describe the problems you found with the workshop organization.",
+   "Suggest ways to avoid these issues in future events."
+  ],
+  "d": [
+   "4.15",
+   "11.8"
+  ]
+ },
+ {
+  "id": "e22",
+  "t": "Class Field Trip Travel Packages",
+  "to": "Mr. Brown",
+  "sub": "Inquiry About Class Field Trip Travel Packages",
+  "s": "You are a student leader at your school and have been assigned to help plan your class field trip. You have found a travel agency that offers comprehensive travel packages and want to contact the travel agent, Mr. Brown, to inquire about their services.",
+  "b": [
+   "Explain the purpose and dates of the class field trip.",
+   "Ask about the available offers for large groups.",
+   "Request details on how they can accommodate specific travel needs and additional services offered."
+  ],
+  "d": [
+   "4.18",
+   "5.24"
+  ]
+ },
+ {
+  "id": "e23",
+  "t": "Field Trip Inquiry",
+  "to": "the organization",
+  "sub": "",
+  "s": "You are planning to organize a field trip and need to inquire about the details. Write an email to the organization.",
+  "b": [
+   "Explain why you are writing (to inquire about a potential field trip).",
+   "Ask if the services are available on the date you have reserved.",
+   "Ask for more information on specific needs, such as personal accommodations (e.g., accessibility needs) or if any additional supplies are needed (e.g., motion sickness medication)."
+  ],
+  "d": [
+   "4.18"
+  ],
+  "n": "回忆版"
+ },
+ {
+  "id": "e24",
+  "t": "Communication Skills Seminar Inquiry",
+  "to": "the organizing institution",
+  "sub": "",
+  "s": "You are interested in attending a seminar on communication skills. Write an email to the organizing institution or company to inquire about the seminar.",
+  "b": [
+   "Explain why you are writing (to inquire about a communication skills seminar).",
+   "Ask for details about the seminar, such as the schedule, content, and registration process.",
+   "Ask if there are any specific requirements or materials needed to attend the seminar."
+  ],
+  "d": [
+   "4.18"
+  ],
+  "n": "回忆版"
+ },
+ {
+  "id": "e25",
+  "t": "Borrowing Class Notes",
+  "to": "Jessica",
+  "sub": "Request for class notes",
+  "s": "You are a student who missed a recent class. You want to ask your classmate, Jessica, for her notes and any important details from the class.",
+  "b": [
+   "Explain why you missed the class.",
+   "Ask for her notes and explain why you need them.",
+   "Suggest what you could do for her in return."
+  ],
+  "d": [
+   "4.29",
+   "6.7",
+   "7.25",
+   "10.17"
+  ]
+ },
+ {
+  "id": "e26",
+  "t": "Advice on Fitness Class Exercises",
+  "to": "Ms. Miller",
+  "sub": "",
+  "s": "You recently joined a new fitness class at the campus gym and have been enjoying the workouts. However, you are experiencing some difficulty with certain exercises. You would like to ask the instructor, Ms. Miller, for her advice and express your appreciation for her guidance so far.",
+  "b": [
+   "Mention what you enjoy about the fitness class.",
+   "Describe the difficulty you are having with certain exercises.",
+   "Ask for advice to address the difficulty you are having."
+  ],
+  "d": [
+   "5.3"
+  ]
+ },
+ {
+  "id": "e27",
+  "t": "World History Course Feedback",
+  "to": "Professor Brown",
+  "sub": "",
+  "s": "You recently completed a course on world history and found it very interesting, though you do have some criticisms. The teacher, Professor Brown, has asked for feedback from students to help improve the course. You want to offer some suggestions.",
+  "b": [
+   "Express your appreciation for Professor Brown's teaching.",
+   "Mention what you found most helpful about the course.",
+   "Suggest what aspect of the course could be improved and how."
+  ],
+  "d": [
+   "5.6"
+  ]
+ },
+ {
+  "id": "e28",
+  "t": "Planning a Fundraising Event",
+  "to": "Jasmine",
+  "sub": "Fundraising event planning",
+  "s": "You and your friend, Jasmine, are planning to host a fundraising event for a local children's hospital. You have some ideas for activities and entertainment to include in the event, but you need Jasmine's input to finalize the plans. You also want to discuss the best time to meet and organize the details.",
+  "b": [
+   "Describe the ideas you have for the fundraising event.",
+   "Explain why you think these activities will be successful.",
+   "Suggest a time to meet and discuss the plans in more detail."
+  ],
+  "d": [
+   "5.16",
+   "新版真题03"
+  ]
+ },
+ {
+  "id": "e29",
+  "t": "Community Center Feedback",
+  "to": "Mr. Larson",
+  "sub": "Feedback on Maplewood Community Center",
+  "s": "You recently visited a community center that offers various recreational activities. You want to provide feedback on the community center to its manager, Mr. Larson.",
+  "b": [
+   "Describe what you enjoyed about the community center.",
+   "Identify a recreational activity that the community should add to its current offerings.",
+   "Explain why adding this activity would benefit community members."
+  ],
+  "d": [
+   "5.16"
+  ]
+ },
+ {
+  "id": "e30",
+  "t": "Chemistry Final Study Session",
+  "to": "Chemistry Class",
+  "sub": "Let’s study for the final exam",
+  "s": "The final exam in your chemistry class is coming soon. You want to organize a study session with your classmates to prepare for the exam. You need to invite your classmates and also provide some ideas about how to make the study session effective.",
+  "b": [
+   "Invite them to join the study session.",
+   "Suggest a time and place for the meeting.",
+   "Provide some suggestions for an effective study session."
+  ],
+  "d": [
+   "5.18",
+   "9.13"
+  ]
+ },
+ {
+  "id": "e31",
+  "t": "Incorrect Shirt Order for a University Gala",
+  "to": "customer service",
+  "sub": "",
+  "s": "You recently purchased a shirt online for the upcoming university gala. When the shirt arrived, you noticed some issues. You need to contact the online store’s customer service to report the issue and request a solution.",
+  "b": [
+   "Explain what you liked about your online shopping experience.",
+   "Describe the issue with the shirt you received.",
+   "Suggest a resolution for the issue."
+  ],
+  "d": [
+   "5.23",
+   "7.18",
+   "8.12"
+  ]
+ },
+ {
+  "id": "e32",
+  "t": "Thanking a Seminar Organizer",
+  "to": "the seminar organizer",
+  "sub": "",
+  "s": "You recently attended a seminar focused on communication skills. The seminar was highly valuable to you, and you would like to express your appreciation to the organizer.",
+  "b": [
+   "Explain how the seminar was helpful to you.",
+   "Request additional resources for improving communication skills.",
+   "Express your admiration for their expertise in the field."
+  ],
+  "d": [
+   "5.24"
+  ]
+ },
+ {
+  "id": "e33",
+  "t": "Recommending a Travel Agency",
+  "to": "your teacher",
+  "sub": "",
+  "s": "Your teacher is planning a class field trip for your class and has asked students to suggest a suitable travel agency or organization to help arrange the trip. You have found an agency that you believe would be a good choice.",
+  "b": [
+   "State the purpose of your email.",
+   "Recommend a suitable agency or a specific option.",
+   "Explain why this agency is appropriate for the class field trip."
+  ],
+  "d": [
+   "5.24"
+  ]
+ },
+ {
+  "id": "e34",
+  "t": "Booking Vacation Accommodation",
+  "to": "a travel agency staff member",
+  "sub": "",
+  "s": "You are going to take a trip and plan to book vacation accommodation. Write an email to a travel agency staff member to consult relevant booking information.",
+  "b": [
+   "State your intention to reserve vacation lodging and clarify your practical accommodation needs.",
+   "Ask the staff to recommend suitable private houses or hotels that fit your requirements.",
+   "Inquire about the price and unique advantages of different options, and expect to receive a best accommodation suggestion."
+  ],
+  "d": [
+   "5.24"
+  ]
+ },
+ {
+  "id": "e35",
+  "t": "Technology Conference Inquiry",
+  "to": "the conference organizer",
+  "sub": "",
+  "s": "You have signed up to take part in an upcoming technology-themed conference. Write an email to the conference organizer to consult relevant matters.",
+  "b": [
+   "Express your excitement about attending the event and talk about the technology topics you are most interested in.",
+   "Ask about detailed entry procedures and important notes for participants.",
+   "Inquire whether digital documents or relevant materials of the conference can be provided in advance."
+  ],
+  "d": [
+   "5.24"
+  ]
+ },
+ {
+  "id": "e36",
+  "t": "Career Planning Seminar Follow-up",
+  "to": "the seminar speaker",
+  "sub": "",
+  "s": "You have attended a career planning seminar and regarded its content highly valuable. You wish to stay connected and have further communication with the speaker. Write an email to the seminar speaker.",
+  "b": [
+   "Point out which seminar topics have benefited you greatly.",
+   "Ask the speaker for access to more related communication and learning resources.",
+   "Express sincere appreciation for the meaningful and insightful content shared in the seminar."
+  ],
+  "d": [
+   "5.24"
+  ]
+ },
+ {
+  "id": "e37",
+  "t": "Seaside Resort Environmental Feedback",
+  "to": "Mr. Collins",
+  "sub": "",
+  "s": "You recently visited a popular tourist destination called 'Sunny Beach Resort.’ While the experience was partially enjoyable, you noticed that some aspects of the resort are environmentally harmful. You want to suggest some improvements to the resort manager, Mr. Collins.",
+  "b": [
+   "Describe what you enjoyed about your stay at the resort.",
+   "Explain your concerns about the resort's environmental impact.",
+   "Suggest some measures that could be implemented to make the resort more environmentally friendly."
+  ],
+  "d": [
+   "6.2",
+   "9.5",
+   "11.8"
+  ]
+ },
+ {
+  "id": "e38",
+  "t": "Gym Equipment Report",
+  "to": "Ms. Taylor",
+  "sub": "Suggestion for updating gym equipment",
+  "s": "You are a member of a local gym called Fitness Zone. Recently, you have noticed that some of the exercise equipment is problematic. You want to suggest this to the gym manager, Ms. Taylor.",
+  "b": [
+   "Describe the issues you have noticed with the current equipment.",
+   "Provide reasons for why adding new equipment would improve the gym experience.",
+   "Explain the consequences on membership of not improving the services."
+  ],
+  "d": [
+   "6.6",
+   "9.13",
+   "9.30"
+  ]
+ },
+ {
+  "id": "e39",
+  "t": "Sunny Café Pastry Suggestions",
+  "to": "Ms. Garcia",
+  "sub": "Suggestions for expanding pastry selection",
+  "s": "You recently visited a new cafe that opened near your campus called Sunny Cafe. Although you generally enjoyed the cafe, you were disappointed with some issues.",
+  "b": [
+   "Describe what you liked about your visit to the cafe.",
+   "Explain why you were disappointed with the limited selection of pastries.",
+   "Suggest a few types of pastries that could be added to the menu to improve the selection."
+  ],
+  "d": [
+   "6.8",
+   "7.11",
+   "8.19",
+   "10.25"
+  ]
+ },
+ {
+  "id": "e40",
+  "t": "Tennis Club Fundraising Ideas",
+  "to": "Mr. Johnson",
+  "sub": "Ideas for Tennis Club Fundraising Event",
+  "s": "Your tennis club is planning a fundraising event. The club adviser, Mr. Johnson, has asked students to share their ideas.",
+  "b": [
+   "Describe some activities you would suggest for the tennis club's fundraising event.",
+   "Explain why you think these activities would attract participants and help raise money.",
+   "Suggest a time to meet with Mr. Johnson and other club members to discuss the plan in more detail."
+  ],
+  "d": [
+   "6.13",
+   "7.5"
+  ]
+ },
+ {
+  "id": "e41",
+  "t": "Furniture Issue",
+  "to": "customer service",
+  "sub": "",
+  "s": "You recently purchased new furniture for your dorm room from an online store, and you are satisfied with it in general. However, you noticed some issues with the furniture. You need to contact customer service about the issue.",
+  "b": [
+   "Mention what you particularly liked about the furniture.",
+   "Describe the issue you noticed with the furniture.",
+   "Suggest a resolution for the problem."
+  ],
+  "d": [
+   "6.22"
+  ]
+ },
+ {
+  "id": "e42",
+  "t": "Writing Center Feedback",
+  "to": "Ms. Garcia, the writing center director",
+  "sub": "",
+  "s": "You recently visited the writing center. Write an email to Ms. Garcia, the writing center director.",
+  "b": [
+   "Describe what was helpful.",
+   "Suggest one improvement.",
+   "Explain why your suggestion would help students."
+  ],
+  "d": [
+   "6.29"
+  ],
+  "n": "简化版题干"
+ },
+ {
+  "id": "e43",
+  "t": "Charity Event Volunteer Invitation",
+  "to": "Emma",
+  "sub": "Request for volunteering at charity event",
+  "s": "You are organizing a charity event at your university to raise funds for a local animal shelter. You need volunteers to help with various tasks. You know that your friend, Emma, has experience in organizing events and would be a great help.",
+  "b": [
+   "Describe the charity event and explain the type of support you need.",
+   "Ask her if she would be willing to volunteer and specify the tasks she could assist with.",
+   "Explain how her help would benefit human members of the community as well as animals."
+  ],
+  "d": [
+   "7.13",
+   "9.2",
+   "9.23",
+   "10.14",
+   "10.25",
+   "11.8"
+  ]
+ },
+ {
+  "id": "e44",
+  "t": "Gym Equipment Maintenance",
+  "to": "Mr. Adams",
+  "sub": "",
+  "s": "You recently joined the campus gym and have been enjoying the facilities. However, you have noticed that some of the equipment is not properly maintained. You need to contact the gym manager, Mr. Adams, to report the issue and suggest improvements.",
+  "b": [
+   "Mention specifically what you like most about the gym.",
+   "Describe the issues with the equipment and the potential risks.",
+   "Suggest ways to improve the equipment."
+  ],
+  "d": [
+   "8.8"
+  ]
+ },
+ {
+  "id": "e45",
+  "t": "Thanking a Guest Lecturer on Environmental Sustainability",
+  "to": "the guest lecturer",
+  "sub": "",
+  "s": "You recently attended a guest lecture about environmental sustainability. You want to thank the lecturer and explain why the topic interested you.",
+  "b": [
+   "Thank the lecturer for the presentation.",
+   "Describe the part of the lecture that interested you most.",
+   "Explain why you want to explore environmental sustainability further."
+  ],
+  "d": [
+   "8.12"
+  ]
+ },
+ {
+  "id": "e46",
+  "t": "Park Improvement Suggestions",
+  "to": "Ms. Harris, the park manager",
+  "sub": "",
+  "s": "You recently visited Mountain View Park. You enjoyed the scenery, the well-maintained walking paths, and the peaceful atmosphere. However, you noticed litter along the paths and found that the park did not have a public drinking-water facility, so visitors had to bring a large amount of water.",
+  "b": [
+   "Describe what you liked about the park.",
+   "Explain the problems you noticed and how they affected visitors.",
+   "Suggest practical improvements, including more trash bins, regular cleanup patrols, and public drinking-water stations."
+  ],
+  "d": [
+   "8.19"
+  ]
+ },
+ {
+  "id": "e47",
+  "t": "Thanks for a Technology Conference Presentation",
+  "to": "Mr. Smith",
+  "sub": "Your Presentation",
+  "s": "You recently attended a technology conference where you met Mr. Smith, a prominent industry expert. You found his presentation helpful and informative. You want to thank Mr. Smith for his presentation and request additional information on a topic he discussed.",
+  "b": [
+   "Mention what you found useful about his presentation.",
+   "Request additional information about one of the topics he discussed.",
+   "Express your appreciation for his time and insights."
+  ],
+  "d": [
+   "8.22",
+   "9.23",
+   "10.17"
+  ]
+ },
+ {
+  "id": "e48",
+  "t": "Balancing Academic Commitments and Campus Work",
+  "to": "Professor Patel",
+  "sub": "Request to discuss academic and work",
+  "s": "You recently started a job on campus. Your academic advisor, Professor Patel, has been helpful in guiding you through your studies. However, you are finding it difficult to balance your work schedule with your academic commitments.",
+  "b": [
+   "Thank her for the support and guidance she has provided.",
+   "Discuss why you are having difficulty completing your academic commitments.",
+   "Explain how you plan to balance your academic commitments and work plans."
+  ],
+  "d": [
+   "8.22",
+   "11.8",
+   "新版真题06"
+  ]
+ },
+ {
+  "id": "e49",
+  "t": "Library Work-Schedule Adjustment",
+  "to": "your teacher",
+  "sub": "",
+  "s": "You work part-time at the school library and are grateful for your teacher's support for this job. Nevertheless, your working hours have recently clashed with your study schedule.",
+  "b": [
+   "Mention why you are thankful for the teacher's help regarding your library part-time job.",
+   "Explain the conflicts between your library shifts and your study time.",
+   "Ask whether it is possible to adjust your working hours and state suitable time options."
+  ],
+  "d": [
+   "8.22"
+  ]
+ },
+ {
+  "id": "e50",
+  "t": "Photography Workshop Follow-up",
+  "to": "Mr. Chen",
+  "sub": "",
+  "s": "You recently attended a photography workshop led by Mr. Chen and found it both informative and engaging.",
+  "b": [
+   "Express your gratitude for the workshop experience.",
+   "Describe which aspects of the workshop you found most valuable and explain why.",
+   "Ask for extra tips or advice on portrait photography, which particularly interests you."
+  ],
+  "d": [
+   "8.22"
+  ]
+ },
+ {
+  "id": "e51",
+  "t": "Thanking a Cooking Instructor",
+  "to": "Ms. Baker",
+  "sub": "",
+  "s": "You recently attended a cooking class and thoroughly enjoyed the experience. You found the instructor, Ms. Baker, very helpful and want to thank her for the enjoyable class.",
+  "b": [
+   "Mention why you enjoyed the class.",
+   "Request advice and resources to improve your cooking skills.",
+   "Thank her for the class."
+  ],
+  "d": [
+   "8.26"
+  ]
+ },
+ {
+  "id": "e52",
+  "t": "Coffeemaker Product Issue",
+  "to": "customer service",
+  "sub": "",
+  "s": "You recently purchased a new coffeemaker for your dorm room from an online store, and you are satisfied with its performance in general. However, you are having one issue with the product that is a problem for you. You need to contact customer service to report the issue and request a resolution.",
+  "b": [
+   "Mention your satisfaction with the appliance's performance in general.",
+   "Describe the issue you are having with the product.",
+   "Request a resolution."
+  ],
+  "d": [
+   "8.30"
+  ]
+ },
+ {
+  "id": "e53",
+  "t": "Suggestions for Enhancing Future Events",
+  "to": "Ms. Jackson",
+  "sub": "",
+  "s": "You are a member of a local community club that organizes monthly events, such as neighborhood clean-up days and guest-speaker nights. You attended the local university's workshop on planning large community events and want to share what you learned with your local community club president, Ms. Jackson.",
+  "b": [
+   "Mention what you enjoyed about the workshop you attended.",
+   "Explain how what you learned in the workshop can be applied to future events in your local club.",
+   "Request a meeting to discuss further."
+  ],
+  "d": [
+   "8.30"
+  ]
+ },
+ {
+  "id": "e54",
+  "t": "Weekend Walk Invitation",
+  "to": "Alex",
+  "sub": "",
+  "s": "You have recently discovered a beautiful park for long walks near your university campus. You think your friend Alex would enjoy the experience and you want to invite them to join you on an upcoming weekend.",
+  "b": [
+   "Describe the park and what makes it special.",
+   "Invite Alex to join you for a walk in the park during an upcoming weekend.",
+   "Suggest to Alex what they should prepare for the trip."
+  ],
+  "d": [
+   "8.30"
+  ]
+ },
+ {
+  "id": "e55",
+  "t": "Residence Hall Heating Problem",
+  "to": "Ms. Ramirez",
+  "sub": "Heating problem in my residence hall room",
+  "s": "You are a university student living in a residence hall. For the past week, the heating system in your room has not been working properly, and the temperature has sometimes become especially uncomfortable at night. You have tried adjusting the thermostat, but the problem has continued.",
+  "b": [
+   "Describe the problem and explain what you have already done to address it.",
+   "Explain how the cold temperature is affecting you.",
+   "Ask when the heating system can be inspected and request a temporary solution if the repair cannot be completed soon."
+  ],
+  "d": [
+   "8.30"
+  ]
+ },
+ {
+  "id": "e56",
+  "t": "University Theater Costume Rental",
+  "to": "the costume shop manager",
+  "sub": "Inquiry about costume rentals for community theater",
+  "s": "You are organizing a university theater production and need to rent costumes for the cast. You want to contact a local costume shop to inquire about their rental options, prices, and availability. You also need to know if they offer fitting services for the actors.",
+  "b": [
+   "Explain the purpose of the university theater production.",
+   "Ask about rental options, prices, and availability for costumes.",
+   "Invite them to the production."
+  ],
+  "d": [
+   "8.30"
+  ]
+ },
+ {
+  "id": "e57",
+  "t": "Canceled Flight and Alternative Arrangements",
+  "to": "Ms. Turner",
+  "sub": "Inquiry Regarding Canceled Flight and Alternative Arrangements",
+  "s": "You have booked a flight with ‘Skyline Airlines’ for your upcoming study abroad trip. Unfortunately, you have received an email notifying you that your flight has been canceled due to unforeseen circumstances. You need to make alternative travel arrangements as soon as possible.",
+  "b": [
+   "Explain the issue with your canceled flight.",
+   "Describe how this cancellation affects your travel plans.",
+   "Ask for assistance in booking another flight or provide alternative solutions."
+  ],
+  "d": [
+   "9.5"
+  ]
+ },
+ {
+  "id": "e58",
+  "t": "Communication Seminar Follow-up",
+  "to": "Ms. Johnson",
+  "sub": "",
+  "s": "You attended a seminar on communication skills. Write an email to Ms. Johnson explaining why the seminar was valuable, asking for additional communication resources, and thanking her.",
+  "b": [
+   "Explain why the seminar was valuable.",
+   "Ask for additional communication resources.",
+   "Thank her."
+  ],
+  "d": [
+   "9.13"
+  ],
+  "n": "回忆版，原文较简略"
+ },
+ {
+  "id": "e59",
+  "t": "Cooking Club Schedule Conflict",
+  "to": "Lily",
+  "sub": "",
+  "s": "The cooking club's Wednesday evening meeting conflicts with your schedule. Write an email to Lily, the club president, asking her to adjust the meeting time.",
+  "b": [],
+  "d": [
+   "9.13"
+  ],
+  "n": "回忆版，只有题干"
+ },
+ {
+  "id": "e60",
+  "t": "Spring Break Trip Invitation",
+  "to": "Alex",
+  "sub": "",
+  "s": "You and your friend Alex have been discussing taking a vacation together during your university's spring break. You recently discovered a great travel package to a nearby city. You think this trip would be perfect for both of you.",
+  "b": [
+   "Explain why the travel package would be a fun vacation for both of you.",
+   "Describe what the package includes.",
+   "Invite Alex to book the trip with you."
+  ],
+  "d": [
+   "9.19"
+  ]
+ },
+ {
+  "id": "e61",
+  "t": "Catering Service Issues",
+  "to": "Ms. Johnson",
+  "sub": "Catering service issues",
+  "s": "Your classmate Emma recently hosted a charity event on campus to raise funds for a local animal shelter. The event was successful overall, but there were some issues with the catering service, including delayed food delivery and incorrect orders. You need to address these concerns to the catering manager, Ms. Johnson.",
+  "b": [
+   "Thank her for the service provided.",
+   "Describe the issues that occurred during the event.",
+   "Suggest how these issues could be resolved in future events."
+  ],
+  "d": [
+   "9.23",
+   "10.14",
+   "11.8",
+   "新版真题10"
+  ]
+ },
+ {
+  "id": "e62",
+  "t": "Environmental Sustainability Lecture",
+  "to": "Dr. Roberts",
+  "sub": "",
+  "s": "You recently attended a guest lecture on environmental sustainability at your university. You found the lecture highly informative and would like to ask the speaker, Dr. Roberts, for recommendations on further reading materials and resources. You also want to express your appreciation for the lecture.",
+  "b": [
+   "Mention what you found informative about the lecture.",
+   "Ask for recommendations on further reading materials and resources on environmental sustainability.",
+   "Suggest that you meet to discuss the topic further."
+  ],
+  "d": [
+   "9.23"
+  ]
+ },
+ {
+  "id": "e63",
+  "t": "Chemistry Laboratory Schedule Change",
+  "to": "Dr. Nguyen",
+  "sub": "",
+  "s": "You are having a scheduling conflict with your chemistry laboratory. There are many laboratory sessions, but the one you are assigned to meets on Wednesday afternoons. Unfortunately, your favorite student club's weekly meeting is also on Wednesdays. You need to ask your chemistry professor, Dr. Nguyen, for a schedule change.",
+  "b": [
+   "Explain the scheduling conflict you are having.",
+   "Explain why the student club meetings are so important to you.",
+   "Request a schedule change for your chemistry laboratory session."
+  ],
+  "d": [
+   "9.23"
+  ]
+ },
+ {
+  "id": "e64",
+  "t": "Career Seminar Follow-up",
+  "to": "Ms. Johnson",
+  "sub": "",
+  "s": "You recently attended a seminar on finding a job in your field after graduation. You thought the seminar was very valuable and want to follow up with the presenter, Ms. Johnson, to give some feedback and ask for additional resources.",
+  "b": [
+   "Express your gratitude for Ms. Johnson giving the seminar.",
+   "Mention which topics you found most interesting.",
+   "Ask about additional resources to help you find a job after graduation."
+  ],
+  "d": [
+   "9.23",
+   "9.30"
+  ]
+ },
+ {
+  "id": "e65",
+  "t": "Internship: Additional Information",
+  "to": "Mr. Davis",
+  "sub": "",
+  "s": "You are a student who recently applied for a summer internship at a company. You have received an email from the personnel manager, Mr. Davis, asking you to provide additional documents and information to complete your application.",
+  "b": [
+   "Thank him for considering your application.",
+   "Explain what interests you most about the job for which you are applying.",
+   "List the additional documents and information you are sending."
+  ],
+  "d": [
+   "9.30"
+  ]
+ },
+ {
+  "id": "e66",
+  "t": "Vacation Rental Inquiry",
+  "to": "Mr. Johnson",
+  "sub": "",
+  "s": "You are planning a weekend getaway with friends from university and need suitable accommodation. You have found a vacation rental that looks perfect, but you want to confirm some details before booking. You need to contact the property owner, Mr. Johnson, for more information.",
+  "b": [
+   "Explain why you are interested in the property.",
+   "Ask about the availability of the property for your preferred dates.",
+   "Request details about nearby attractions."
+  ],
+  "d": [
+   "9.30"
+  ]
+ },
+ {
+  "id": "e67",
+  "t": "Request for Additional Cooking Tips",
+  "to": "your cooking instructor",
+  "sub": "",
+  "s": "You attended a cooking class and would like to follow up with the instructor.",
+  "b": [
+   "Thank the instructor for the cooking class.",
+   "Explain which part of the class you liked.",
+   "Ask for advice on improving your cooking skills."
+  ],
+  "d": [
+   "9.30"
+  ]
+ },
+ {
+  "id": "e68",
+  "t": "Damaged Library Book",
+  "to": "Mr. Anderson",
+  "sub": "",
+  "s": "You are a student who recently borrowed a book from the university library. Unfortunately, you accidentally damaged the book. You want to inform the librarian, Mr. Anderson, about the incident and inquire about the steps you need to take to resolve the situation.",
+  "b": [
+   "Describe the incident that caused the book damage and the extent of the damage to the book.",
+   "Explain your concern about the consequences for damaging the book.",
+   "Ask about the steps you should take to resolve the situation."
+  ],
+  "d": [
+   "10.17",
+   "新版真题11"
+  ]
+ },
+ {
+  "id": "e69",
+  "t": "Cozy Corner Dining Feedback",
+  "to": "Ms. Lee",
+  "sub": "Feedback on dining experience",
+  "s": "You recently had dinner at a restaurant called 'Cozy Corner.' While part of the experience was enjoyable, the service was poor. You want to provide feedback to the restaurant owner, Ms. Lee.",
+  "b": [
+   "Describe what you enjoyed about your dining experience.",
+   "Explain the issues you faced with the service and your order.",
+   "Suggest ways to improve the service for future customers."
+  ],
+  "d": [
+   "10.25"
+  ]
+ },
+ {
+  "id": "e70",
+  "t": "Trip Accommodation Inquiry",
+  "to": "the hotel manager",
+  "sub": "Trip Accommodation Inquiry",
+  "s": "You are planning a trip with your classmates to a popular tourist destination during your semester break. You need to book accommodations and ensure the hotel can meet your group's needs. You want to contact the hotel to confirm these details.",
+  "b": [
+   "Explain the purpose of your trip and the number of people in your group.",
+   "Explain your group's specific requirements.",
+   "Request the hotel send any additional information needed."
+  ],
+  "d": [
+   "10.25"
+  ]
+ },
+ {
+  "id": "e71",
+  "t": "Resort Stay Feedback",
+  "to": "Ms. Garcia",
+  "sub": "",
+  "s": "You recently stayed at a resort during your semester break and enjoyed the overall experience. However, you encountered some issues with your stay. You want to provide feedback to the resort manager, Ms. Garcia, to address these concerns.",
+  "b": [
+   "Mention what you enjoyed about your stay at the resort.",
+   "Describe the issues you had with your stay.",
+   "Suggest ways to improve the service."
+  ],
+  "d": [
+   "10.25"
+  ]
+ },
+ {
+  "id": "e72",
+  "t": "Garden Bistro Menu Feedback",
+  "to": "Ms. Johnson",
+  "sub": "Feedback on dining experience",
+  "s": "You recently dined at a restaurant near your campus called The Garden Bistro and had an excellent experience. However, you noticed that the menu could be improved.",
+  "b": [
+   "Express gratitude for the dining experience you had and explain what you liked about it.",
+   "Explain your concerns about the menu.",
+   "Suggest ways to improve the menu and the restaurant."
+  ],
+  "d": [
+   "10.25"
+  ]
+ },
+ {
+  "id": "e73",
+  "t": "Feedback on an Art Haven Gallery Visit",
+  "to": "Ms. Blake",
+  "sub": "Feedback on art gallery visit",
+  "s": "You recently visited a new art gallery in your city called Art Haven. You want to share some feedback with the gallery curator, Ms. Blake.",
+  "b": [
+   "Describe what you enjoyed about your visit to the gallery.",
+   "Explain why you think providing more information about the artists and their work is important.",
+   "Suggest ways that visitors could connect with and learn more about the gallery's artists."
+  ],
+  "d": [
+   "11.8"
+  ]
+ },
+ {
+  "id": "e74",
+  "t": "Interview Request after a Climate Change Lecture",
+  "to": "Dr. Green",
+  "sub": "",
+  "s": "You are a student who recently attended a guest lecture on climate change organized by your university. You really liked the lecture and would like to interview the speaker, Dr. Green, for an article in the university newspaper. You need to request an interview with Dr. Green.",
+  "b": [
+   "Explain what you liked about the lecture.",
+   "Request an interview with a specific date and time.",
+   "Describe the purpose of the interview."
+  ],
+  "d": [
+   "11.8"
+  ]
+ },
+ {
+  "id": "e75",
+  "t": "Bookstore Work Schedule Adjustment",
+  "to": "Ms. Patel",
+  "sub": "",
+  "s": "You recently started a part-time job at a local bookstore. Your manager, Ms. Patel, has been helpful in guiding you through your responsibilities. However, you are finding it difficult to balance your work schedule with your academic commitments and need to discuss a possible change in your work hours.",
+  "b": [
+   "Thank her for the support and guidance she has provided since you started the job.",
+   "Explain why you are having difficulty balancing your work and academic commitments.",
+   "Request a meeting to discuss adjusting your work hours to better fit your schedule."
+  ],
+  "d": [
+   "11.8"
+  ]
+ },
+ {
+  "id": "e76",
+  "t": "Ideas for a Recycling Awareness Event",
+  "to": "Julia",
+  "sub": "",
+  "s": "You recently joined a student organization at your university that focuses on environmental conservation. The group is planning an upcoming event to raise awareness about recycling and reducing waste. You have some ideas for activities and would like to share them with the group leader, Julia.",
+  "b": [
+   "Describe your ideas for the awareness event.",
+   "Explain why you believe these activities will be effective.",
+   "Offer to help organize and implement the activities."
+  ],
+  "d": [
+   "新版真题02"
+  ]
+ },
+ {
+  "id": "e77",
+  "t": "Concert Sound Quality Feedback",
+  "to": "Mr. Bridges",
+  "sub": "",
+  "s": "You recently attended a university orchestra concert. While you enjoyed the performance greatly, the sound quality at the venue was poor, making it difficult to fully appreciate the music. You would like to provide feedback to the sound engineer, Mr. Bridges, in hopes of improving future events.",
+  "b": [
+   "Describe what you enjoyed about the concert.",
+   "Explain the issue you had with the sound quality.",
+   "Suggest ways the venue could improve the sound experience for future concerts."
+  ],
+  "d": [
+   "新版真题08"
+  ]
+ }
+]
