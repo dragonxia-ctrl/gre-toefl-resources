@@ -1,1 +1,645 @@
-# gre-toefl-resources
+# GRE 与 TOEFL 备考资料
+
+[GRE](#gre)　·　[TOEFL iBT](#toefl-ibt)　·　[机构网页](#机构网页)　·　[来源与校验](#来源与校验)
+
+检索区间为 2021-12-17 至 2026-12-17。收录的有年份资料覆盖 2022 至 2026 年。没有找到由 ETS 公开下载、可核实具体考试日期的近五年实考整卷。下列官方练习、机构回忆与社区材料分开列出。
+
+| 备考目标 | GRE General Test | TOEFL iBT |
+| --- | --- | --- |
+| 做官方练习 | [Test 1 和 3](#gre-官方练习) | [7 套练习和答案](#toefl-官方练习) |
+| 查考后回忆 | [25 份机经 PDF](#gre-2025-年机经) · [按年找题](#gre-历年回忆题) | [19 份季报](#toefl-历年季报) · [96 份回顾](#toefl-历年回忆题) |
+| 分科练习 | [填空、阅读、数学与写作](#gre-专项练习) | [听说读写](#toefl-专项练习) · [音视频](#toefl-音视频) |
+
+全库共 88 份 PDF，2,917 页。点击文件名打开，折叠目录可展开查看每个文件。题量、页数和材料份数分别统计，材料之间可能有重题。
+
+## GRE
+
+[官方练习](#gre-官方练习) · [2025 年机经](#gre-2025-年机经) · [历年回忆题](#gre-历年回忆题) · [专项练习](#gre-专项练习)
+
+### GRE 官方练习
+
+先看 [短版题型样例](gre/ETS-2023/shorter-sample.pdf)，再分科练习。以下是 [ETS 公开的 2023 版纸笔和大字版材料](https://www.ets.org/gre/test-takers/general-test/prepare/test-prep-accessible-formats.html)。题量和计时按卷内说明，机考练习可用 [POWERPREP](https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html)。
+
+| 大字版 | 写作 | 语文 | 数学 | 核对答案 |
+| --- | --- | --- | --- | --- |
+| Test 1 | [试题](gre/ETS-2023/test-1-writing.pdf) | [试题](gre/ETS-2023/test-1-verbal.pdf) | [试题](gre/ETS-2023/test-1-quant.pdf) · [题图](gre/ETS-2023/test-1-figures.pdf) | [答案](gre/ETS-2023/test-1-answers.pdf) · [范文](gre/ETS-2023/test-1-writing-responses.pdf) · [计分](gre/ETS-2023/test-1-evaluating-performance.pdf) |
+| Test 3 | [试题](gre/ETS-2023/test-3-writing.pdf) | [试题](gre/ETS-2023/test-3-verbal.pdf) | [试题](gre/ETS-2023/test-3-quant.pdf) · [题图](gre/ETS-2023/test-3-figures.pdf) | [答案](gre/ETS-2023/test-3-answers.pdf) · [范文](gre/ETS-2023/test-3-writing-responses.pdf) · [计分](gre/ETS-2023/test-3-evaluating-performance.pdf) |
+
+[纸笔练习册第三版](gre/ETS-2023/paper-practice.pdf) 从 [第 9 页](gre/ETS-2023/paper-practice.pdf#page=9) 开始练习，[第 56 页](gre/ETS-2023/paper-practice.pdf#page=56) 有写作范文，[第 61 页](gre/ETS-2023/paper-practice.pdf#page=61) 有答案。与大字版 Test 3 有重题，两版不重复计套。
+
+### GRE 2025 年机经
+
+[agcccompiler/GRE](https://github.com/agcccompiler/GRE) 收录的 25 份 PDF 共 1,433 页，部分署名逐鹿留学。各卷末页为参考答案。日期和套号沿用上传者标记，题目可能重复。1 月 24 日原件有 Poppler 图形状态警告，抽查可读。
+
+| 月份 | 试卷 PDF |
+| --- | --- |
+| 1 月 · 14 份 | [01 日](gre/recalls-2025/2025-01-01.pdf) · [02 日](gre/recalls-2025/2025-01-02.pdf) · [03 日](gre/recalls-2025/2025-01-03.pdf) · [05 日](gre/recalls-2025/2025-01-05.pdf) · [06 日](gre/recalls-2025/2025-01-06.pdf) · [07 日](gre/recalls-2025/2025-01-07.pdf) · [09 日](gre/recalls-2025/2025-01-09.pdf) · [11 日](gre/recalls-2025/2025-01-11.pdf) · [14 日](gre/recalls-2025/2025-01-14.pdf) · [15 日](gre/recalls-2025/2025-01-15.pdf) · [16 日](gre/recalls-2025/2025-01-16.pdf) · [22 日](gre/recalls-2025/2025-01-22.pdf) · [23 日](gre/recalls-2025/2025-01-23.pdf) · [24 日](gre/recalls-2025/2025-01-24.pdf) |
+| 2 月 · 5 份 | [第 03 套](gre/recalls-2025/2025-02-set-03.pdf) · [第 04 套](gre/recalls-2025/2025-02-set-04.pdf) · [第 05 套](gre/recalls-2025/2025-02-set-05.pdf) · [第 06 套](gre/recalls-2025/2025-02-set-06.pdf) · [第 07 套](gre/recalls-2025/2025-02-set-07.pdf) |
+| 3 月 · 5 份 | [第 01 套](gre/recalls-2025/2025-03-set-01.pdf) · [第 02 套](gre/recalls-2025/2025-03-set-02.pdf) · [第 03 套](gre/recalls-2025/2025-03-set-03.pdf) · [第 04 套](gre/recalls-2025/2025-03-set-04.pdf) · [第 05 套](gre/recalls-2025/2025-03-set-05.pdf) |
+| 4 月 · 1 份 | [第 01 套](gre/recalls-2025/2025-04-set-01.pdf) |
+
+### GRE 历年回忆题
+
+考满分的 85 道题按题干和选项去重。每道题保留原网页、来源月份及可展开的参考答案。月份是机构记录，同一道题可能跨年出现。
+
+[填空与等价 40 题](gre/kmf/completion.md) · [阅读与逻辑 27 题](gre/kmf/reading.md) · [数学 18 题](gre/kmf/quant.md) · [来源与月份 CSV](gre/kmf/sources.csv)
+
+<details>
+<summary>2022 年 · 42 道有该年标注的题</summary>
+
+**填空**　[01](gre/kmf/completion.md#completion-01) · [02](gre/kmf/completion.md#completion-02) · [04](gre/kmf/completion.md#completion-04) · [07](gre/kmf/completion.md#completion-07) · [09](gre/kmf/completion.md#completion-09) · [10](gre/kmf/completion.md#completion-10) · [11](gre/kmf/completion.md#completion-11) · [14](gre/kmf/completion.md#completion-14) · [17](gre/kmf/completion.md#completion-17) · [19](gre/kmf/completion.md#completion-19) · [23](gre/kmf/completion.md#completion-23) · [25](gre/kmf/completion.md#completion-25) · [26](gre/kmf/completion.md#completion-26) · [27](gre/kmf/completion.md#completion-27) · [28](gre/kmf/completion.md#completion-28) · [29](gre/kmf/completion.md#completion-29) · [30](gre/kmf/completion.md#completion-30) · [32](gre/kmf/completion.md#completion-32) · [33](gre/kmf/completion.md#completion-33) · [34](gre/kmf/completion.md#completion-34)
+
+**阅读**　[01](gre/kmf/reading.md#reading-01) · [04](gre/kmf/reading.md#reading-04) · [06](gre/kmf/reading.md#reading-06) · [07](gre/kmf/reading.md#reading-07) · [09](gre/kmf/reading.md#reading-09) · [10](gre/kmf/reading.md#reading-10) · [11](gre/kmf/reading.md#reading-11) · [14](gre/kmf/reading.md#reading-14) · [16](gre/kmf/reading.md#reading-16) · [17](gre/kmf/reading.md#reading-17) · [19](gre/kmf/reading.md#reading-19) · [22](gre/kmf/reading.md#reading-22) · [24](gre/kmf/reading.md#reading-24) · [27](gre/kmf/reading.md#reading-27)
+
+**数学**　[01](gre/kmf/quant.md#quant-01) · [04](gre/kmf/quant.md#quant-04) · [05](gre/kmf/quant.md#quant-05) · [09](gre/kmf/quant.md#quant-09) · [10](gre/kmf/quant.md#quant-10) · [12](gre/kmf/quant.md#quant-12) · [14](gre/kmf/quant.md#quant-14) · [17](gre/kmf/quant.md#quant-17)
+
+</details>
+
+<details>
+<summary>2023 年 · 39 道有该年标注的题</summary>
+
+**填空**　[03](gre/kmf/completion.md#completion-03) · [04](gre/kmf/completion.md#completion-04) · [06](gre/kmf/completion.md#completion-06) · [07](gre/kmf/completion.md#completion-07) · [09](gre/kmf/completion.md#completion-09) · [10](gre/kmf/completion.md#completion-10) · [14](gre/kmf/completion.md#completion-14) · [17](gre/kmf/completion.md#completion-17) · [20](gre/kmf/completion.md#completion-20) · [22](gre/kmf/completion.md#completion-22) · [23](gre/kmf/completion.md#completion-23) · [28](gre/kmf/completion.md#completion-28) · [29](gre/kmf/completion.md#completion-29) · [34](gre/kmf/completion.md#completion-34) · [36](gre/kmf/completion.md#completion-36) · [38](gre/kmf/completion.md#completion-38)
+
+**阅读**　[01](gre/kmf/reading.md#reading-01) · [04](gre/kmf/reading.md#reading-04) · [07](gre/kmf/reading.md#reading-07) · [10](gre/kmf/reading.md#reading-10) · [11](gre/kmf/reading.md#reading-11) · [12](gre/kmf/reading.md#reading-12) · [14](gre/kmf/reading.md#reading-14) · [16](gre/kmf/reading.md#reading-16) · [19](gre/kmf/reading.md#reading-19) · [22](gre/kmf/reading.md#reading-22) · [24](gre/kmf/reading.md#reading-24) · [26](gre/kmf/reading.md#reading-26) · [27](gre/kmf/reading.md#reading-27)
+
+**数学**　[01](gre/kmf/quant.md#quant-01) · [03](gre/kmf/quant.md#quant-03) · [04](gre/kmf/quant.md#quant-04) · [07](gre/kmf/quant.md#quant-07) · [08](gre/kmf/quant.md#quant-08) · [12](gre/kmf/quant.md#quant-12) · [13](gre/kmf/quant.md#quant-13) · [14](gre/kmf/quant.md#quant-14) · [15](gre/kmf/quant.md#quant-15) · [17](gre/kmf/quant.md#quant-17)
+
+</details>
+
+<details>
+<summary>2024 年 · 54 道有该年标注的题</summary>
+
+**填空**　[03](gre/kmf/completion.md#completion-03) · [04](gre/kmf/completion.md#completion-04) · [05](gre/kmf/completion.md#completion-05) · [07](gre/kmf/completion.md#completion-07) · [08](gre/kmf/completion.md#completion-08) · [09](gre/kmf/completion.md#completion-09) · [10](gre/kmf/completion.md#completion-10) · [11](gre/kmf/completion.md#completion-11) · [12](gre/kmf/completion.md#completion-12) · [14](gre/kmf/completion.md#completion-14) · [16](gre/kmf/completion.md#completion-16) · [17](gre/kmf/completion.md#completion-17) · [18](gre/kmf/completion.md#completion-18) · [19](gre/kmf/completion.md#completion-19) · [20](gre/kmf/completion.md#completion-20) · [21](gre/kmf/completion.md#completion-21) · [22](gre/kmf/completion.md#completion-22) · [23](gre/kmf/completion.md#completion-23) · [24](gre/kmf/completion.md#completion-24) · [26](gre/kmf/completion.md#completion-26) · [29](gre/kmf/completion.md#completion-29) · [30](gre/kmf/completion.md#completion-30) · [32](gre/kmf/completion.md#completion-32) · [33](gre/kmf/completion.md#completion-33) · [34](gre/kmf/completion.md#completion-34) · [36](gre/kmf/completion.md#completion-36) · [37](gre/kmf/completion.md#completion-37) · [40](gre/kmf/completion.md#completion-40)
+
+**阅读**　[01](gre/kmf/reading.md#reading-01) · [02](gre/kmf/reading.md#reading-02) · [07](gre/kmf/reading.md#reading-07) · [09](gre/kmf/reading.md#reading-09) · [10](gre/kmf/reading.md#reading-10) · [11](gre/kmf/reading.md#reading-11) · [12](gre/kmf/reading.md#reading-12) · [14](gre/kmf/reading.md#reading-14) · [15](gre/kmf/reading.md#reading-15) · [16](gre/kmf/reading.md#reading-16) · [17](gre/kmf/reading.md#reading-17) · [18](gre/kmf/reading.md#reading-18) · [20](gre/kmf/reading.md#reading-20) · [22](gre/kmf/reading.md#reading-22) · [26](gre/kmf/reading.md#reading-26) · [27](gre/kmf/reading.md#reading-27)
+
+**数学**　[01](gre/kmf/quant.md#quant-01) · [03](gre/kmf/quant.md#quant-03) · [05](gre/kmf/quant.md#quant-05) · [08](gre/kmf/quant.md#quant-08) · [09](gre/kmf/quant.md#quant-09) · [10](gre/kmf/quant.md#quant-10) · [12](gre/kmf/quant.md#quant-12) · [13](gre/kmf/quant.md#quant-13) · [14](gre/kmf/quant.md#quant-14) · [15](gre/kmf/quant.md#quant-15)
+
+</details>
+
+<details>
+<summary>2025 年 · 64 道有该年标注的题</summary>
+
+**填空**　[03](gre/kmf/completion.md#completion-03) · [04](gre/kmf/completion.md#completion-04) · [05](gre/kmf/completion.md#completion-05) · [06](gre/kmf/completion.md#completion-06) · [07](gre/kmf/completion.md#completion-07) · [08](gre/kmf/completion.md#completion-08) · [09](gre/kmf/completion.md#completion-09) · [10](gre/kmf/completion.md#completion-10) · [11](gre/kmf/completion.md#completion-11) · [13](gre/kmf/completion.md#completion-13) · [14](gre/kmf/completion.md#completion-14) · [15](gre/kmf/completion.md#completion-15) · [16](gre/kmf/completion.md#completion-16) · [17](gre/kmf/completion.md#completion-17) · [18](gre/kmf/completion.md#completion-18) · [19](gre/kmf/completion.md#completion-19) · [20](gre/kmf/completion.md#completion-20) · [21](gre/kmf/completion.md#completion-21) · [22](gre/kmf/completion.md#completion-22) · [23](gre/kmf/completion.md#completion-23) · [24](gre/kmf/completion.md#completion-24) · [25](gre/kmf/completion.md#completion-25) · [26](gre/kmf/completion.md#completion-26) · [29](gre/kmf/completion.md#completion-29) · [30](gre/kmf/completion.md#completion-30) · [31](gre/kmf/completion.md#completion-31) · [32](gre/kmf/completion.md#completion-32) · [34](gre/kmf/completion.md#completion-34) · [35](gre/kmf/completion.md#completion-35) · [36](gre/kmf/completion.md#completion-36) · [37](gre/kmf/completion.md#completion-37) · [38](gre/kmf/completion.md#completion-38) · [39](gre/kmf/completion.md#completion-39) · [40](gre/kmf/completion.md#completion-40)
+
+**阅读**　[01](gre/kmf/reading.md#reading-01) · [02](gre/kmf/reading.md#reading-02) · [03](gre/kmf/reading.md#reading-03) · [04](gre/kmf/reading.md#reading-04) · [09](gre/kmf/reading.md#reading-09) · [10](gre/kmf/reading.md#reading-10) · [11](gre/kmf/reading.md#reading-11) · [14](gre/kmf/reading.md#reading-14) · [15](gre/kmf/reading.md#reading-15) · [16](gre/kmf/reading.md#reading-16) · [17](gre/kmf/reading.md#reading-17) · [19](gre/kmf/reading.md#reading-19) · [20](gre/kmf/reading.md#reading-20) · [22](gre/kmf/reading.md#reading-22) · [23](gre/kmf/reading.md#reading-23) · [26](gre/kmf/reading.md#reading-26) · [27](gre/kmf/reading.md#reading-27)
+
+**数学**　[01](gre/kmf/quant.md#quant-01) · [02](gre/kmf/quant.md#quant-02) · [03](gre/kmf/quant.md#quant-03) · [05](gre/kmf/quant.md#quant-05) · [07](gre/kmf/quant.md#quant-07) · [08](gre/kmf/quant.md#quant-08) · [09](gre/kmf/quant.md#quant-09) · [10](gre/kmf/quant.md#quant-10) · [11](gre/kmf/quant.md#quant-11) · [12](gre/kmf/quant.md#quant-12) · [13](gre/kmf/quant.md#quant-13) · [14](gre/kmf/quant.md#quant-14) · [15](gre/kmf/quant.md#quant-15)
+
+</details>
+
+<details>
+<summary>2026 年 · 71 道有该年标注的题</summary>
+
+**填空**　[12](gre/kmf/completion.md#completion-12) · [13](gre/kmf/completion.md#completion-13) · [14](gre/kmf/completion.md#completion-14) · [15](gre/kmf/completion.md#completion-15) · [16](gre/kmf/completion.md#completion-16) · [17](gre/kmf/completion.md#completion-17) · [18](gre/kmf/completion.md#completion-18) · [19](gre/kmf/completion.md#completion-19) · [20](gre/kmf/completion.md#completion-20) · [21](gre/kmf/completion.md#completion-21) · [22](gre/kmf/completion.md#completion-22) · [23](gre/kmf/completion.md#completion-23) · [24](gre/kmf/completion.md#completion-24) · [25](gre/kmf/completion.md#completion-25) · [26](gre/kmf/completion.md#completion-26) · [27](gre/kmf/completion.md#completion-27) · [28](gre/kmf/completion.md#completion-28) · [29](gre/kmf/completion.md#completion-29) · [30](gre/kmf/completion.md#completion-30) · [31](gre/kmf/completion.md#completion-31) · [32](gre/kmf/completion.md#completion-32) · [33](gre/kmf/completion.md#completion-33) · [34](gre/kmf/completion.md#completion-34) · [35](gre/kmf/completion.md#completion-35) · [36](gre/kmf/completion.md#completion-36) · [37](gre/kmf/completion.md#completion-37) · [38](gre/kmf/completion.md#completion-38) · [39](gre/kmf/completion.md#completion-39) · [40](gre/kmf/completion.md#completion-40)
+
+**阅读**　[04](gre/kmf/reading.md#reading-04) · [05](gre/kmf/reading.md#reading-05) · [06](gre/kmf/reading.md#reading-06) · [07](gre/kmf/reading.md#reading-07) · [08](gre/kmf/reading.md#reading-08) · [09](gre/kmf/reading.md#reading-09) · [10](gre/kmf/reading.md#reading-10) · [11](gre/kmf/reading.md#reading-11) · [12](gre/kmf/reading.md#reading-12) · [13](gre/kmf/reading.md#reading-13) · [14](gre/kmf/reading.md#reading-14) · [15](gre/kmf/reading.md#reading-15) · [16](gre/kmf/reading.md#reading-16) · [17](gre/kmf/reading.md#reading-17) · [18](gre/kmf/reading.md#reading-18) · [19](gre/kmf/reading.md#reading-19) · [20](gre/kmf/reading.md#reading-20) · [21](gre/kmf/reading.md#reading-21) · [22](gre/kmf/reading.md#reading-22) · [23](gre/kmf/reading.md#reading-23) · [24](gre/kmf/reading.md#reading-24) · [25](gre/kmf/reading.md#reading-25) · [26](gre/kmf/reading.md#reading-26) · [27](gre/kmf/reading.md#reading-27)
+
+**数学**　[01](gre/kmf/quant.md#quant-01) · [02](gre/kmf/quant.md#quant-02) · [03](gre/kmf/quant.md#quant-03) · [04](gre/kmf/quant.md#quant-04) · [05](gre/kmf/quant.md#quant-05) · [06](gre/kmf/quant.md#quant-06) · [07](gre/kmf/quant.md#quant-07) · [08](gre/kmf/quant.md#quant-08) · [09](gre/kmf/quant.md#quant-09) · [10](gre/kmf/quant.md#quant-10) · [11](gre/kmf/quant.md#quant-11) · [12](gre/kmf/quant.md#quant-12) · [13](gre/kmf/quant.md#quant-13) · [14](gre/kmf/quant.md#quant-14) · [15](gre/kmf/quant.md#quant-15) · [16](gre/kmf/quant.md#quant-16) · [17](gre/kmf/quant.md#quant-17) · [18](gre/kmf/quant.md#quant-18)
+
+</details>
+
+数学题图已嵌入题目，也可单独查看。[01](gre/kmf/figures/quant-01.png) · [06](gre/kmf/figures/quant-06.png) · [07](gre/kmf/figures/quant-07.png) · [11](gre/kmf/figures/quant-11.png) · [12](gre/kmf/figures/quant-12.png) · [13](gre/kmf/figures/quant-13.png) · [17](gre/kmf/figures/quant-17.png) · [18](gre/kmf/figures/quant-18.png)
+
+<details>
+<summary>考满分机构例题与解析 · 90 张原图</summary>
+
+点击日期查看原文。时间对应文章所述范围，截图用于查看示例，部分只展示题目或解析的一部分。
+
+| 来源时间 | 填空 | 阅读 | 数学 | 写作 |
+| --- | --- | --- | --- | --- |
+| [2022-04](https://course.kmf.com/article/634/36/1) | [题图](gre/kmf/samples/2022-04-tc-question.png) · [解析图](gre/kmf/samples/2022-04-tc-notes.png) | [题图](gre/kmf/samples/2022-04-rc-question.png) · [解析图](gre/kmf/samples/2022-04-rc-notes.png) | [题图](gre/kmf/samples/2022-04-qr-question.png) · [解析图](gre/kmf/samples/2022-04-qr-notes.png) | [题图](gre/kmf/samples/2022-04-aw-question.png) · [解析图](gre/kmf/samples/2022-04-aw-notes.png) |
+| [2023](https://course.kmf.com/article/792/55/0) | [题图](gre/kmf/samples/2023-tc-question.webp) · [解析图](gre/kmf/samples/2023-tc-notes.webp) | [题图](gre/kmf/samples/2023-rc-question.webp) · [解析图](gre/kmf/samples/2023-rc-notes.webp) | [题图](gre/kmf/samples/2023-qr-question.webp) · [解析图](gre/kmf/samples/2023-qr-notes.webp) | [题图](gre/kmf/samples/2023-aw-question.webp) · [解析图](gre/kmf/samples/2023-aw-notes.webp) |
+| [2024-01](https://course.kmf.com/article/793/55/0) | [题图](gre/kmf/samples/2024-01-tc-question.webp) · [解析图](gre/kmf/samples/2024-01-tc-notes.webp) | [题图](gre/kmf/samples/2024-01-rc-question.webp) · [解析图](gre/kmf/samples/2024-01-rc-notes.webp) | [题图](gre/kmf/samples/2024-01-qr-question.webp) · [解析图](gre/kmf/samples/2024-01-qr-notes.webp) | [题图](gre/kmf/samples/2024-01-aw-question.webp) · [解析图](gre/kmf/samples/2024-01-aw-notes.webp) |
+| [2024-02](https://course.kmf.com/article/794/55/0) | [题图](gre/kmf/samples/2024-02-tc-question.webp) · [解析图](gre/kmf/samples/2024-02-tc-notes.webp) | [题图](gre/kmf/samples/2024-02-rc-question.webp) · [解析图](gre/kmf/samples/2024-02-rc-notes.webp) | [题图](gre/kmf/samples/2024-02-qr-question.webp) · [解析图](gre/kmf/samples/2024-02-qr-notes.webp) | — |
+| [2024-04](https://course.kmf.com/article/796/55/0) | [题图](gre/kmf/samples/2024-04-tc-question.webp) · [解析图](gre/kmf/samples/2024-04-tc-notes.webp) | [题图](gre/kmf/samples/2024-04-rc-question.webp) · [解析图](gre/kmf/samples/2024-04-rc-notes.webp) | [题图](gre/kmf/samples/2024-04-qr-question.webp) · [解析图](gre/kmf/samples/2024-04-qr-notes.webp) | [题图](gre/kmf/samples/2024-04-aw-question.webp) · [解析图](gre/kmf/samples/2024-04-aw-notes.webp) |
+| [2024 年 1 至 5 月](https://course.kmf.com/article/791/55/0) | [题图](gre/kmf/samples/2024-01-05-tc-question.webp) · [解析图](gre/kmf/samples/2024-01-05-tc-notes.webp) | [题图](gre/kmf/samples/2024-01-05-rc-question.webp) · [解析图](gre/kmf/samples/2024-01-05-rc-notes.webp) | [题图](gre/kmf/samples/2024-01-05-qr-question.webp) · [解析图](gre/kmf/samples/2024-01-05-qr-notes.webp) | [题图](gre/kmf/samples/2024-01-05-aw-question.webp) · [解析图](gre/kmf/samples/2024-01-05-aw-notes.webp) |
+| [2024-06](https://course.kmf.com/article/962/55/0) | [题图](gre/kmf/samples/2024-06-tc-question.webp) · [解析图](gre/kmf/samples/2024-06-tc-notes.webp) | [题图](gre/kmf/samples/2024-06-rc-question.webp) · [解析图](gre/kmf/samples/2024-06-rc-notes.webp) | [题图](gre/kmf/samples/2024-06-qr-question.webp) · [解析图](gre/kmf/samples/2024-06-qr-notes.webp) | — |
+| [2024-08](https://course.kmf.com/article/982/55/0) | [题图](gre/kmf/samples/2024-08-tc-question.webp) · [解析图](gre/kmf/samples/2024-08-tc-notes.webp) | [题图](gre/kmf/samples/2024-08-rc-question.webp) · [解析图](gre/kmf/samples/2024-08-rc-notes.webp) | [题图](gre/kmf/samples/2024-08-qr-question.webp) · [解析图](gre/kmf/samples/2024-08-qr-notes.webp) | [题图](gre/kmf/samples/2024-08-aw-question.webp) |
+| [2024-09](https://course.kmf.com/article/1001/55/0) | [题图](gre/kmf/samples/2024-09-tc-question.webp) · [解析图](gre/kmf/samples/2024-09-tc-notes.webp) | [题图](gre/kmf/samples/2024-09-rc-question.webp) · [解析图](gre/kmf/samples/2024-09-rc-notes.webp) | [题图](gre/kmf/samples/2024-09-qr-question.webp) · [解析图](gre/kmf/samples/2024-09-qr-notes.webp) | [题图](gre/kmf/samples/2024-09-aw-question.webp) · [解析图](gre/kmf/samples/2024-09-aw-notes.webp) |
+| [2025-01](https://course.kmf.com/article/1029/55/0) | [题图](gre/kmf/samples/2025-01-tc-question.webp) · [解析图](gre/kmf/samples/2025-01-tc-notes.webp) | [题图](gre/kmf/samples/2025-01-rc-question.webp) · [解析图](gre/kmf/samples/2025-01-rc-notes.webp) | [题图](gre/kmf/samples/2025-01-qr-question.webp) · [解析图](gre/kmf/samples/2025-01-qr-notes.webp) | [题图](gre/kmf/samples/2025-01-aw-question.webp) · [解析图](gre/kmf/samples/2025-01-aw-notes.webp) |
+| [2025-03](https://gre.kmf.com/article/detail/1039/28/0) | [题图](gre/kmf/samples/2025-03-tc-question.webp) · [解析图](gre/kmf/samples/2025-03-tc-notes.webp) | [题图](gre/kmf/samples/2025-03-rc-question.webp) · [解析图](gre/kmf/samples/2025-03-rc-notes.webp) | [题图](gre/kmf/samples/2025-03-qr-question.webp) · [解析图](gre/kmf/samples/2025-03-qr-notes.webp) | [题图](gre/kmf/samples/2025-03-aw-question.webp) · [解析图](gre/kmf/samples/2025-03-aw-notes.webp) |
+| [2025-08](https://course.kmf.com/article/1060/36/1) | [题图](gre/kmf/samples/2025-08-tc-question.webp) · [解析图](gre/kmf/samples/2025-08-tc-notes.webp) | [题图](gre/kmf/samples/2025-08-rc-question.webp) · [解析图](gre/kmf/samples/2025-08-rc-notes.webp) | [题图](gre/kmf/samples/2025-08-qr-question.webp) | [题图](gre/kmf/samples/2025-08-aw-question.webp) · [解析图](gre/kmf/samples/2025-08-aw-notes.webp) |
+
+</details>
+
+### GRE 专项练习
+
+[Issue 写作 159 条](gre/issue/README.md) · [原始 JSONL](gre/issue/issue-pool.jsonl) · [2023 年写作 PDF](gre/issue/issue-2023.pdf) · [ETS 官方题池](https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing/issue.html)
+
+写作题来自 [Zack-evo](https://github.com/Zack-evo/gre-issue-practice) 与 [wdsheng999](https://github.com/wdsheng999/gre_preparation)，两个版本可能重叠。
+
+[往月题库](gre/community/past.html) 有 4,030 条记录，包括填空 1,699、数学 1,317、阅读 1,014，按来源题号去重后为 3,236 个题号。[高频题库](gre/community/frequent.html) 有 1,187 条记录，其中 289 条无单题出处。两库来自 [wenzikang1](https://github.com/wenzikang1/gre-exercise-web)。下载 HTML 后用浏览器打开，进度保存在当前浏览器。
+
+[按年月查题 CSV](gre/community/by-date.csv) 收录两库中 1,879 条有年份的题号，2024 年 931 条，2025 年 948 条。复制题组名到对应练习页搜索，再查组内题号。题组月份和实考日期可能不同。
+
+**补充阅读**　[xiaozhima1122/GREreading](https://github.com/xiaozhima1122/GREreading) 的高宇琪阅读分册。PDF 修改于 2023 年 3 月，原题年份待确认。按 Passage 编号选读，未计入近五年实考场次。
+
+[001–010](gre/reading-collection/part-01.pdf) · [011–020](gre/reading-collection/part-02.pdf) · [021–030](gre/reading-collection/part-03.pdf) · [031–040](gre/reading-collection/part-04.pdf) · [041–050](gre/reading-collection/part-05.pdf) · [051–060](gre/reading-collection/part-06.pdf) · [061–070](gre/reading-collection/part-07.pdf) · [071–080](gre/reading-collection/part-08.pdf) · [081–090](gre/reading-collection/part-09.pdf) · [091–100](gre/reading-collection/part-10.pdf) · [101–110](gre/reading-collection/part-11.pdf)
+
+[机构网页 17 条](gre/online.md) · [资料和校验值](gre/downloads.csv) · [原有 GitHub 文件来源](gre/sources.csv)
+
+## TOEFL iBT
+
+[官方练习](#toefl-官方练习) · [历年季报](#toefl-历年季报) · [按日期查回忆题](#toefl-历年回忆题) · [专项练习](#toefl-专项练习) · [按题号选音视频](#toefl-音视频)
+
+### TOEFL 官方练习
+
+[ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。7 份 PDF 与本次从官网获取的文件 SHA256 一致。
+
+| 试卷 PDF | 配套音视频 | 阅读答案页 | 听力答案页 | 写作答案页 |
+| --- | --- | --- | --- | --- |
+| [学生卷 1](toefl/ETS-2026/full-length-1.pdf) | [43 段](#student1) | [13](toefl/ETS-2026/full-length-1.pdf#page=13) · [14](toefl/ETS-2026/full-length-1.pdf#page=14) | [25](toefl/ETS-2026/full-length-1.pdf#page=25) · [26](toefl/ETS-2026/full-length-1.pdf#page=26) | [32](toefl/ETS-2026/full-length-1.pdf#page=32) |
+| [学生卷 2](toefl/ETS-2026/full-length-2.pdf) | [43 段](#student2) | [13](toefl/ETS-2026/full-length-2.pdf#page=13) · [14](toefl/ETS-2026/full-length-2.pdf#page=14) | [26](toefl/ETS-2026/full-length-2.pdf#page=26) · [27](toefl/ETS-2026/full-length-2.pdf#page=27) | [33](toefl/ETS-2026/full-length-2.pdf#page=33) |
+| [教师卷 1](toefl/ETS-2026/teachers-resources-1.pdf) | [36 段](#teacher1) | [12](toefl/ETS-2026/teachers-resources-1.pdf#page=12) · [13](toefl/ETS-2026/teachers-resources-1.pdf#page=13) | [24](toefl/ETS-2026/teachers-resources-1.pdf#page=24) · [25](toefl/ETS-2026/teachers-resources-1.pdf#page=25) | [31](toefl/ETS-2026/teachers-resources-1.pdf#page=31) |
+| [教师卷 2](toefl/ETS-2026/teachers-resources-2.pdf) | [36 段](#teacher2) | [13](toefl/ETS-2026/teachers-resources-2.pdf#page=13) · [14](toefl/ETS-2026/teachers-resources-2.pdf#page=14) | [26](toefl/ETS-2026/teachers-resources-2.pdf#page=26) · [27](toefl/ETS-2026/teachers-resources-2.pdf#page=27) | [33](toefl/ETS-2026/teachers-resources-2.pdf#page=33) |
+| [教师卷 3](toefl/ETS-2026/teachers-resources-3.pdf) | [43 段](#teacher3) | [13](toefl/ETS-2026/teachers-resources-3.pdf#page=13) · [14](toefl/ETS-2026/teachers-resources-3.pdf#page=14) | [29](toefl/ETS-2026/teachers-resources-3.pdf#page=29) · [30](toefl/ETS-2026/teachers-resources-3.pdf#page=30) | [36](toefl/ETS-2026/teachers-resources-3.pdf#page=36) |
+| [教师卷 4](toefl/ETS-2026/teachers-resources-4.pdf) | [43 段](#teacher4) | [13](toefl/ETS-2026/teachers-resources-4.pdf#page=13) · [14](toefl/ETS-2026/teachers-resources-4.pdf#page=14) | [29](toefl/ETS-2026/teachers-resources-4.pdf#page=29) · [30](toefl/ETS-2026/teachers-resources-4.pdf#page=30) | [36](toefl/ETS-2026/teachers-resources-4.pdf#page=36) |
+| [教师卷 5](toefl/ETS-2026/teachers-resources-5.pdf) | [43 段](#teacher5) | [13](toefl/ETS-2026/teachers-resources-5.pdf#page=13) · [14](toefl/ETS-2026/teachers-resources-5.pdf#page=14) | [28](toefl/ETS-2026/teachers-resources-5.pdf#page=28) · [29](toefl/ETS-2026/teachers-resources-5.pdf#page=29) | [35](toefl/ETS-2026/teachers-resources-5.pdf#page=35) |
+
+点击段数跳转到对应音视频。页码按 PDF 阅读器计，部分预览器会忽略页码。写作答案只覆盖客观题。主观题请看 [写作评分标准](toefl/ETS-2026/writing-rubrics.pdf) 和 [口语评分标准](toefl/ETS-2026/speaking-rubrics.pdf)。
+
+原卷来自 [thomasguo42](https://github.com/thomasguo42/TOEFL)，媒体来自 [aayushapache-oss](https://github.com/aayushapache-oss/toefl)，评分标准来自 [TST Prep](https://github.com/TSTPrep/toefl-2026)。
+
+### TOEFL 历年季报
+
+[菁英国际](https://www.elite-center.com.tw/toefl-tpo) 的 19 份季报共 237 页，包含话题、回忆题和考情统计。各期详略不一，2026 年第二、三季度以考情分析为主。旧版题目适合做单项练习。
+
+| 年份 | 第一季度 | 第二季度 | 第三季度 | 第四季度 |
+| --- | --- | --- | --- | --- |
+| 2022 | [Q1 · 13 页](toefl/elite/2022-Q1.pdf) | [Q2 · 13 页](toefl/elite/2022-Q2.pdf) | [Q3 · 12 页](toefl/elite/2022-Q3.pdf) | [Q4 · 12 页](toefl/elite/2022-Q4.pdf) |
+| 2023 | [Q1 · 15 页](toefl/elite/2023-Q1.pdf) | [Q2 · 15 页](toefl/elite/2023-Q2.pdf) | [Q3 · 13 页](toefl/elite/2023-Q3.pdf) | [Q4 · 15 页](toefl/elite/2023-Q4.pdf) |
+| 2024 | [Q1 · 15 页](toefl/elite/2024-Q1.pdf) | [Q2 · 16 页](toefl/elite/2024-Q2.pdf) | [Q3 · 14 页](toefl/elite/2024-Q3.pdf) | [Q4 · 17 页](toefl/elite/2024-Q4.pdf) |
+| 2025 | [Q1 · 12 页](toefl/elite/2025-Q1.pdf) | [Q2 · 9 页](toefl/elite/2025-Q2.pdf) | [Q3 · 8 页](toefl/elite/2025-Q3.pdf) | [Q4 · 12 页](toefl/elite/2025-Q4.pdf) |
+| 2026 | [Q1 · 19 页](toefl/elite/2026-Q1.pdf) | [Q2 · 3 页](toefl/elite/2026-Q2.pdf) | [Q3 · 4 页](toefl/elite/2026-Q3.pdf) | 未找到 |
+
+### TOEFL 历年回忆题
+
+从 [新东方](https://toefl.xdf.cn/202301/12753698.html) 的 231 篇网页和 [TestDaily 在去模考发布的 31 篇回顾](https://qumokao.com/article/toefl-105135) 提取正文，整理为 96 份 Markdown。每份附原文链接，[来源表](toefl/recalls/sources.csv) 保留网页标题及校验值。部分阅读、听力资料只有话题摘要，文中未包含原网页图片。2025 年 6 月 14 日和 2026 年 8 月 19 日两篇的题名与正文日期有冲突，已标注。
+
+<details>
+<summary>2026 年 · 14 份</summary>
+
+| 日期或专题 | 来源 | 收录内容 |
+| --- | --- | --- |
+| [2026-01-07](toefl/recalls/2026/2026-01-07-td.md) | TestDaily | 考情回顾 |
+| [2026-07-29](toefl/recalls/2026/2026-07-29-td.md) | TestDaily | 考情回顾 |
+| [2026-08-12](toefl/recalls/2026/2026-08-12-td.md) | TestDaily | 考情回顾 |
+| [2026-08-19](toefl/recalls/2026/2026-08-19-td.md) | TestDaily | 日期待确认 |
+| [2026-08-22](toefl/recalls/2026/2026-08-22-td.md) | TestDaily | 考情回顾 |
+| [2026-10-31](toefl/recalls/2026/2026-10-31-td.md) | TestDaily | 考情回顾 |
+| [2026-10 月度回顾](toefl/recalls/2026/2026-10-td.md) | TestDaily | 口语与写作 |
+| [2026-11-08](toefl/recalls/2026/2026-11-08-td.md) | TestDaily | 考情回顾 |
+| [2026-11-22](toefl/recalls/2026/2026-11-22-td.md) | TestDaily | 考情回顾 |
+| [2026-11-28](toefl/recalls/2026/2026-11-28-td.md) | TestDaily | 考情回顾 |
+| [2026-11 月度回顾](toefl/recalls/2026/2026-11-td.md) | TestDaily | 口语与写作 |
+| [2026-12-06](toefl/recalls/2026/2026-12-06-td.md) | TestDaily | 考情回顾 |
+| [2026-12-12](toefl/recalls/2026/2026-12-12-td.md) | TestDaily | 考情回顾 |
+| [2026 年口语与写作专题](toefl/recalls/2026/2026-topics-td.md) | TestDaily | 口语与写作 |
+
+</details>
+
+<details>
+<summary>2025 年 · 10 份</summary>
+
+| 日期或专题 | 来源 | 收录内容 |
+| --- | --- | --- |
+| [2025-04 月度回顾](toefl/recalls/2025/2025-04-td.md) | TestDaily | 口语与写作 |
+| [2025-05-17](toefl/recalls/2025/2025-05-17-td.md) | TestDaily | 考情回顾 |
+| [2025-05-25](toefl/recalls/2025/2025-05-25-td.md) | TestDaily | 考情回顾 |
+| [2025-06-14](toefl/recalls/2025/2025-06-14-td.md) | TestDaily | 日期待确认 |
+| [2025-06-21](toefl/recalls/2025/2025-06-21-td.md) | TestDaily | 考情回顾 |
+| [2025-09-13](toefl/recalls/2025/2025-09-13-td.md) | TestDaily | 考情回顾 |
+| [2025-09-20](toefl/recalls/2025/2025-09-20-td.md) | TestDaily | 考情回顾 |
+| [2025-11-08](toefl/recalls/2025/2025-11-08-td.md) | TestDaily | 考情回顾 |
+| [2025-11-22](toefl/recalls/2025/2025-11-22-td.md) | TestDaily | 考情回顾 |
+| [2025-12-13](toefl/recalls/2025/2025-12-13-td.md) | TestDaily | 考情回顾 |
+
+</details>
+
+<details>
+<summary>2024 年 · 13 份</summary>
+
+| 日期或专题 | 来源 | 收录内容 |
+| --- | --- | --- |
+| [2024-04-27](toefl/recalls/2024/2024-04-27.md) | 新东方 | 阅读、听力、口语 |
+| [2024-05-18](toefl/recalls/2024/2024-05-18-td.md) | TestDaily | 考情回顾 |
+| [2024-06-12](toefl/recalls/2024/2024-06-12-td.md) | TestDaily | 考情回顾 |
+| [2024-07-10](toefl/recalls/2024/2024-07-10-td.md) | TestDaily | 考情回顾 |
+| [2024-07-20](toefl/recalls/2024/2024-07-20.md) | 新东方 | 考情 |
+| [2024-08-17](toefl/recalls/2024/2024-08-17.md) | 新东方 | 考情 |
+| [2024-08-21](toefl/recalls/2024/2024-08-21-td.md) | TestDaily | 考情回顾 |
+| [2024-08-26](toefl/recalls/2024/2024-08-26-td.md) | TestDaily | 考情回顾 |
+| [2024-09-04](toefl/recalls/2024/2024-09-04-td.md) | TestDaily | 考情回顾 |
+| [2024-09-07 至 09-08](toefl/recalls/2024/2024-09-07_08.md) | 新东方 | 考情 |
+| [2024-09-08](toefl/recalls/2024/2024-09-08-td.md) | TestDaily | 考情回顾 |
+| [2024-09-21](toefl/recalls/2024/2024-09-21.md) | 新东方 | 考情 |
+| [2024-09-22](toefl/recalls/2024/2024-09-22.md) | 新东方 | 考情 |
+
+</details>
+
+<details>
+<summary>2023 年 · 35 份</summary>
+
+| 日期或专题 | 来源 | 收录内容 |
+| --- | --- | --- |
+| [2023-01-07](toefl/recalls/2023/2023-01-07.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-01-14](toefl/recalls/2023/2023-01-14.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-02-07](toefl/recalls/2023/2023-02-07.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-02-11](toefl/recalls/2023/2023-02-11.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-02-15](toefl/recalls/2023/2023-02-15.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-02-25](toefl/recalls/2023/2023-02-25.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-02-26](toefl/recalls/2023/2023-02-26.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-03-04](toefl/recalls/2023/2023-03-04.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-03-08](toefl/recalls/2023/2023-03-08.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-03-18](toefl/recalls/2023/2023-03-18.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-03-19](toefl/recalls/2023/2023-03-19.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-03-22](toefl/recalls/2023/2023-03-22.md) | 新东方 | 阅读、口语 |
+| [2023-03-25](toefl/recalls/2023/2023-03-25.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-04-01](toefl/recalls/2023/2023-04-01.md) | 新东方 | 阅读、听力、口语 |
+| [2023-04-12](toefl/recalls/2023/2023-04-12.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-04-18](toefl/recalls/2023/2023-04-18.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-04-26](toefl/recalls/2023/2023-04-26.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-04-29](toefl/recalls/2023/2023-04-29.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-05-06](toefl/recalls/2023/2023-05-06.md) | 新东方 | 阅读、口语、写作 |
+| [2023-05-10](toefl/recalls/2023/2023-05-10.md) | 新东方 | 阅读、口语、写作 |
+| [2023-05-13](toefl/recalls/2023/2023-05-13.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-05-20](toefl/recalls/2023/2023-05-20.md) | 新东方 | 阅读、口语、写作 |
+| [2023-05-23](toefl/recalls/2023/2023-05-23.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-05-31](toefl/recalls/2023/2023-05-31.md) | 新东方 | 阅读、口语、写作 |
+| [2023-06-10](toefl/recalls/2023/2023-06-10.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-06-14](toefl/recalls/2023/2023-06-14.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-06-20](toefl/recalls/2023/2023-06-20.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-06-28](toefl/recalls/2023/2023-06-28.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-07-04](toefl/recalls/2023/2023-07-04.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-07-08](toefl/recalls/2023/2023-07-08.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-07-09](toefl/recalls/2023/2023-07-09.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-07-12](toefl/recalls/2023/2023-07-12.md) | 新东方 | 口语 |
+| [2023-07-15](toefl/recalls/2023/2023-07-15.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2023-07-22](toefl/recalls/2023/2023-07-22.md) | 新东方 | 阅读、口语、写作 |
+| [2023-07-23](toefl/recalls/2023/2023-07-23.md) | 新东方 | 听力 |
+
+</details>
+
+<details>
+<summary>2022 年 · 24 份</summary>
+
+| 日期或专题 | 来源 | 收录内容 |
+| --- | --- | --- |
+| [2022-09-04](toefl/recalls/2022/2022-09-04.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-09-07](toefl/recalls/2022/2022-09-07.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-09-17](toefl/recalls/2022/2022-09-17.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-09-18](toefl/recalls/2022/2022-09-18.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-09-21](toefl/recalls/2022/2022-09-21.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-09-24](toefl/recalls/2022/2022-09-24.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-09-25](toefl/recalls/2022/2022-09-25.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-10-15](toefl/recalls/2022/2022-10-15.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-10-20](toefl/recalls/2022/2022-10-20.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-10-22](toefl/recalls/2022/2022-10-22.md) | 新东方 | 阅读、口语、写作 |
+| [2022-10-29](toefl/recalls/2022/2022-10-29.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-10-30](toefl/recalls/2022/2022-10-30.md) | 新东方 | 听力、口语 |
+| [2022-11-02](toefl/recalls/2022/2022-11-02.md) | 新东方 | 阅读、口语、写作 |
+| [2022-11-05](toefl/recalls/2022/2022-11-05.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-11-16](toefl/recalls/2022/2022-11-16.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-11-19](toefl/recalls/2022/2022-11-19.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-11-20](toefl/recalls/2022/2022-11-20.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-11-27](toefl/recalls/2022/2022-11-27.md) | 新东方 | 阅读、听力、口语 |
+| [2022-12-03](toefl/recalls/2022/2022-12-03.md) | 新东方 | 阅读、口语、写作 |
+| [2022-12-07](toefl/recalls/2022/2022-12-07.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-12-10](toefl/recalls/2022/2022-12-10.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-12-11](toefl/recalls/2022/2022-12-11.md) | 新东方 | 阅读、口语、写作 |
+| [2022-12-17](toefl/recalls/2022/2022-12-17.md) | 新东方 | 阅读、听力、口语、写作 |
+| [2022-12-21](toefl/recalls/2022/2022-12-21.md) | 新东方 | 阅读、听力、口语、写作 |
+
+</details>
+
+### TOEFL 专项练习
+
+**ETS 新版课堂练习**　PDF 含教学活动与练习题。音频压缩包需先解压。
+
+| 项目 | 材料 | 配套录音 |
+| --- | --- | --- |
+| 阅读 | [练习 PDF](toefl/ETS-lessons/reading.pdf) | — |
+| 听力 | [练习 PDF](toefl/ETS-lessons/listening.pdf) | [7 段 MP3](toefl/ETS-lessons/listening-lesson-plans-audio.zip) |
+| 口语 | [练习 PDF](toefl/ETS-lessons/speaking.pdf) | [11 段 MP3](toefl/ETS-lessons/speaking-lesson-plans-audio.zip) |
+| 写作 | [练习 PDF](toefl/ETS-lessons/writing.pdf) | — |
+| 口语作答示例 | [表现等级 PDF](toefl/ETS-lessons/speaking-performance-levels.pdf) | [6 段 MP3](toefl/ETS-lessons/sample-responses-audio-files.zip) |
+
+**2026 版社区题库**　[PMZ-1028](https://github.com/PMZ-1028/toefl-2026) 的题目与答案未经 ETS 确认。即时应答是文字版，句子重组按参考答案拆词后重新打乱。下载 HTML 后在本地打开。
+
+| 题型 | 离线练习 | 原始数据 |
+| --- | --- | --- |
+| 补全单词 | [146 篇](toefl/PMZ-2026/cloze.html) | [JSON](toefl/PMZ-2026/cloze.json) |
+| 句子重组 | [405 题](toefl/PMZ-2026/writing.html) | [JSON](toefl/PMZ-2026/writing.json) |
+| 即时应答 | [92 题](toefl/PMZ-2026/listening.html) | [JSON](toefl/PMZ-2026/listening.json) |
+| 写邮件 | [77 题](toefl/PMZ-2026/email.html) | [JSON](toefl/PMZ-2026/email.json) |
+| 学术讨论 | [63 题](toefl/PMZ-2026/discussion.html) | [JSON](toefl/PMZ-2026/discussion.json) |
+| 访谈 | [46 组](toefl/PMZ-2026/interview.html) | [JSON](toefl/PMZ-2026/interview.json) |
+
+[题目解析数据](toefl/PMZ-2026/expl.json) · [词义表](toefl/PMZ-2026/gloss.json)
+
+**社区自编练习**　[Awesome TOEFL](https://github.com/WonderfulClaire/awesome-toefl) · [资源页](toefl/awesome-toefl/08-resources/resources.md) · [原许可](toefl/awesome-toefl/LICENSE)
+
+阅读　[r1](toefl/awesome-toefl/reading/r1.md) · [r2](toefl/awesome-toefl/reading/r2.md) · [r3](toefl/awesome-toefl/reading/r3.md)
+
+听力文本　[l1](toefl/awesome-toefl/listening/l1.md) · [l2](toefl/awesome-toefl/listening/l2.md) · [l3](toefl/awesome-toefl/listening/l3.md)
+
+口语　[interview](toefl/awesome-toefl/speaking/interview.md) · [repeat-sentences](toefl/awesome-toefl/speaking/repeat-sentences.md)
+
+写作　[academic-discussion](toefl/awesome-toefl/writing/academic-discussion.md) · [email](toefl/awesome-toefl/writing/email.md)
+
+**旧版写作**　[2023 年 ETS 写作练习](toefl/practice-2023/ETS-writing.pdf) · [学术讨论模考](toefl/practice-2023/academic-discussion.pdf) · [来源仓库](https://github.com/little612pea/TOEFL-Learning)
+
+[机构网页 77 条](toefl/online.md) · [资料和校验值](toefl/downloads.csv) · [原有 GitHub 文件来源](toefl/sources.csv)
+
+### TOEFL 音视频
+
+[单独打开媒体目录](toefl/ETS-2026/README.md)。每个模块重新编号，按顺序点击说明和题号打开文件。部分说明重复使用，保留原有对应关系。287 段音视频未逐题听校，浏览器无法预览时请下载播放。
+
+### student1
+
+[学生卷 1 PDF](toefl/ETS-2026/full-length-1.pdf)　｜　阅读答案 [13](toefl/ETS-2026/full-length-1.pdf#page=13) · [14](toefl/ETS-2026/full-length-1.pdf#page=14)　听力答案 [25](toefl/ETS-2026/full-length-1.pdf#page=25) · [26](toefl/ETS-2026/full-length-1.pdf#page=26)　写作答案 [32](toefl/ETS-2026/full-length-1.pdf#page=32)
+
+**听力模块 1 · 16 段**
+
+[1](toefl/ETS-2026/media/student1/Listening1_Question_Response_Question1.ogg) · [2](toefl/ETS-2026/media/student1/Listening1_Question_Response_Question2.ogg) · [3](toefl/ETS-2026/media/student1/Listening1_Question_Response_Question3.ogg) · [4](toefl/ETS-2026/media/student1/Listening1_Question_Response_Question4.ogg) · [5](toefl/ETS-2026/media/student1/Listening1_Question_Response_Question5.ogg) · [6](toefl/ETS-2026/media/student1/Listening1_Question_Response_Question6.ogg) · [7](toefl/ETS-2026/media/student1/Listening1_Question_Response_Question7.ogg) · [8](toefl/ETS-2026/media/student1/Listening1_Question_Response_Question8.ogg) · [说明 9-10](toefl/ETS-2026/media/student1/Listening1_Conversation_Directions9-10.ogg) · [9-10](toefl/ETS-2026/media/student1/Listening1_Conversation_Questions9-10.ogg) · [说明 11-12](toefl/ETS-2026/media/student1/Listening1_Conversation_Directions11-12.ogg) · [11-12](toefl/ETS-2026/media/student1/Listening1_Conversation_Questions11-12.ogg) · [说明 13-14](toefl/ETS-2026/media/student1/Listening1_Announcements_Directions13-14.ogg) · [13-14](toefl/ETS-2026/media/student1/Listening1_Announcements_Questions13-14.ogg) · [说明 15-18](toefl/ETS-2026/media/student1/Listening1_Academic_Talks_Directions15-18.ogg) · [15-18](toefl/ETS-2026/media/student1/Listening1_Academic_Talks_Questions15-18.ogg)
+
+**听力模块 2 · 14 段**
+
+[1](toefl/ETS-2026/media/student1/Listening2_Question_Response_Question1.ogg) · [2](toefl/ETS-2026/media/student1/Listening2_Question_Response_Question2.ogg) · [3](toefl/ETS-2026/media/student1/Listening2_Question_Response_Question3.ogg) · [4](toefl/ETS-2026/media/student1/Listening2_Question_Response_Question4.ogg) · [5](toefl/ETS-2026/media/student1/Listening2_Question_Response_Question5.ogg) · [6](toefl/ETS-2026/media/student1/Listening2_Question_Response_Question6.ogg) · [7](toefl/ETS-2026/media/student1/Listening2_Question_Response_Question7.ogg) · [8](toefl/ETS-2026/media/student1/Listening2_Question_Response_Question8.ogg) · [说明 9-10](toefl/ETS-2026/media/student1/Listening2_Conversation_Directions9-10.ogg) · [9-10](toefl/ETS-2026/media/student1/Listening2_Conversations_Questions9-10.ogg) · [说明 11-12](toefl/ETS-2026/media/student1/Listening2_Announcements_Directions11-12.ogg) · [11-12](toefl/ETS-2026/media/student1/Listening2_Announcements_Questions11-12.ogg) · [说明 13-16](toefl/ETS-2026/media/student1/Listening2_Academic_Talks_Directions13-16.ogg) · [13-16](toefl/ETS-2026/media/student1/Listening2_Academic_Talks_Questions13-16.ogg)
+
+**口语 · 跟读 · 8 段**
+
+[说明](toefl/ETS-2026/media/student1/Speaking_Listen_Repeat_Directions.ogg) · [1](toefl/ETS-2026/media/student1/Speaking_Listen_Repeat_Question1.ogg) · [2](toefl/ETS-2026/media/student1/Speaking_Listen_Repeat_Question2.ogg) · [3](toefl/ETS-2026/media/student1/Speaking_Listen_Repeat_Question3.ogg) · [4](toefl/ETS-2026/media/student1/Speaking_Listen_Repeat_Question4.ogg) · [5](toefl/ETS-2026/media/student1/Speaking_Listen_Repeat_Question5.ogg) · [6](toefl/ETS-2026/media/student1/Speaking_Listen_Repeat_Question6.ogg) · [7](toefl/ETS-2026/media/student1/Speaking_Listen_Repeat_Question7.ogg)
+
+**口语 · 访谈 · 5 段**
+
+[说明](toefl/ETS-2026/media/student1/Speaking_Interview_Directions.ogg) · [1](toefl/ETS-2026/media/student1/Speaking_Interview_Question1.mp4) · [2](toefl/ETS-2026/media/student1/Speaking_Interview_Question2.mp4) · [3](toefl/ETS-2026/media/student1/Speaking_Interview_Question3.mp4) · [4](toefl/ETS-2026/media/student1/Speaking_Interview_Question4.mp4)
+
+### student2
+
+[学生卷 2 PDF](toefl/ETS-2026/full-length-2.pdf)　｜　阅读答案 [13](toefl/ETS-2026/full-length-2.pdf#page=13) · [14](toefl/ETS-2026/full-length-2.pdf#page=14)　听力答案 [26](toefl/ETS-2026/full-length-2.pdf#page=26) · [27](toefl/ETS-2026/full-length-2.pdf#page=27)　写作答案 [33](toefl/ETS-2026/full-length-2.pdf#page=33)
+
+**听力模块 1 · 16 段**
+
+[1](toefl/ETS-2026/media/student2/Listening1_Question_Response_Question1.ogg) · [2](toefl/ETS-2026/media/student2/Listening1_Question_Response_Question2.ogg) · [3](toefl/ETS-2026/media/student2/Listening1_Question_Response_Question3.ogg) · [4](toefl/ETS-2026/media/student2/Listening1_Question_Response_Question4.ogg) · [5](toefl/ETS-2026/media/student2/Listening1_Question_Response_Question5.ogg) · [6](toefl/ETS-2026/media/student2/Listening1_Question_Response_Question6.ogg) · [7](toefl/ETS-2026/media/student2/Listening1_Question_Response_Question7.ogg) · [8](toefl/ETS-2026/media/student2/Listening1_Question_Response_Question8.ogg) · [说明 9-10](toefl/ETS-2026/media/student2/Listening1_Conversations_Directions9-10.ogg) · [9-10](toefl/ETS-2026/media/student2/Listening1_Conversations_Questions9-10.ogg) · [说明 11-12](toefl/ETS-2026/media/student2/Listening1_Conversations_Directions11-12.ogg) · [11-12](toefl/ETS-2026/media/student2/Listening1_Conversations_Questions11-12.ogg) · [说明 13-14](toefl/ETS-2026/media/student2/Listening1_Announcements_Directions13-14.ogg) · [13-14](toefl/ETS-2026/media/student2/Listening1_Announcements_Questions13-14.ogg) · [说明 15-18](toefl/ETS-2026/media/student2/Listening1_Academic_Talks_Directions15-18.ogg) · [15-18](toefl/ETS-2026/media/student2/Listening1_Academic_Talks_Questions15-18.ogg)
+
+**听力模块 2 · 14 段**
+
+[1](toefl/ETS-2026/media/student2/Listening2_Question_Response_Question1.ogg) · [2](toefl/ETS-2026/media/student2/Listening2_Question_Response_Question2.ogg) · [3](toefl/ETS-2026/media/student2/Listening2_Question_Response_Question3.ogg) · [4](toefl/ETS-2026/media/student2/Listening2_Question_Response_Question4.ogg) · [5](toefl/ETS-2026/media/student2/Listening2_Question_Response_Question5.ogg) · [6](toefl/ETS-2026/media/student2/Listening2_Question_Response_Question6.ogg) · [7](toefl/ETS-2026/media/student2/Listening2_Question_Response_Question7.ogg) · [8](toefl/ETS-2026/media/student2/Listening2_Question_Response_Question8.ogg) · [说明 9-10](toefl/ETS-2026/media/student2/Listening2_Conversations_Directions9-10.ogg) · [9-10](toefl/ETS-2026/media/student2/Listening2_Conversations_Questions9-10.ogg) · [说明 11-12](toefl/ETS-2026/media/student2/Listening2_Announcements_Directions11-12.ogg) · [11-12](toefl/ETS-2026/media/student2/Listening2_Announcements_Questions11-12.ogg) · [说明 13-16](toefl/ETS-2026/media/student2/Listening2_Academic_Talks_Directions13-16.ogg) · [13-16](toefl/ETS-2026/media/student2/Listening2_Academic_Talks_Questions13-16.ogg)
+
+**口语 · 跟读 · 8 段**
+
+[说明](toefl/ETS-2026/media/student2/Speaking_Listen_Repeat_Directions.ogg) · [1](toefl/ETS-2026/media/student2/Speaking_Listen_Repeat_Question1.ogg) · [2](toefl/ETS-2026/media/student2/Speaking_Listen_Repeat_Question2.ogg) · [3](toefl/ETS-2026/media/student2/Speaking_Listen_Repeat_Question3.ogg) · [4](toefl/ETS-2026/media/student2/Speaking_Listen_Repeat_Question4.ogg) · [5](toefl/ETS-2026/media/student2/Speaking_Listen_Repeat_Question5.ogg) · [6](toefl/ETS-2026/media/student2/Speaking_Listen_Repeat_Question6.ogg) · [7](toefl/ETS-2026/media/student2/Speaking_Listen_Repeat_Question7.ogg)
+
+**口语 · 访谈 · 5 段**
+
+[说明](toefl/ETS-2026/media/student2/Speaking_Interview_Directions.ogg) · [1](toefl/ETS-2026/media/student2/Speaking_Interview_Question1.mp4) · [2](toefl/ETS-2026/media/student2/Speaking_Interview_Question2.mp4) · [3](toefl/ETS-2026/media/student2/Speaking_Interview_Question3.mp4) · [4](toefl/ETS-2026/media/student2/Speaking_Interview_Question4.mp4)
+
+### teacher1
+
+[教师卷 1 PDF](toefl/ETS-2026/teachers-resources-1.pdf)　｜　阅读答案 [12](toefl/ETS-2026/teachers-resources-1.pdf#page=12) · [13](toefl/ETS-2026/teachers-resources-1.pdf#page=13)　听力答案 [24](toefl/ETS-2026/teachers-resources-1.pdf#page=24) · [25](toefl/ETS-2026/teachers-resources-1.pdf#page=25)　写作答案 [31](toefl/ETS-2026/teachers-resources-1.pdf#page=31)
+
+**听力模块 1 · 12 段**
+
+[1](toefl/ETS-2026/media/teacher1/Listening1_Listen_Response_Question1.mp3) · [2](toefl/ETS-2026/media/teacher1/Listening1_Listen_Response_Question2.mp3) · [3](toefl/ETS-2026/media/teacher1/Listening1_Listen_Response_Question3.mp3) · [4](toefl/ETS-2026/media/teacher1/Listening1_Listen_Response_Question4.mp3) · [5](toefl/ETS-2026/media/teacher1/Listening1_Listen_Response_Question5.mp3) · [6](toefl/ETS-2026/media/teacher1/Listening1_Listen_Response_Question6.mp3) · [7](toefl/ETS-2026/media/teacher1/Listening1_Listen_Response_Question7.mp3) · [8](toefl/ETS-2026/media/teacher1/Listening1_Listen_Response_Question8.mp3) · [9-10](toefl/ETS-2026/media/teacher1/Listening1_Conversation_Questions_9-10.mp3) · [11-12](toefl/ETS-2026/media/teacher1/Listening1_Conversation_Questions_11-12.mp3) · [13-14](toefl/ETS-2026/media/teacher1/Listening1_Announcement_Questions_13-14.mp3) · [15-18](toefl/ETS-2026/media/teacher1/Listening1_Academic_Talk_Questions_15-18.mp3)
+
+**听力模块 2 · 11 段**
+
+[1](toefl/ETS-2026/media/teacher1/Listening2_Listen_Response_Question1.mp3) · [2](toefl/ETS-2026/media/teacher1/Listening2_Listen_Response_Question2.mp3) · [3](toefl/ETS-2026/media/teacher1/Listening2_Listen_Response_Question3.mp3) · [4](toefl/ETS-2026/media/teacher1/Listening2_Listen_Response_Question4.mp3) · [5](toefl/ETS-2026/media/teacher1/Listening2_Listen_Response_Question5.mp3) · [6](toefl/ETS-2026/media/teacher1/Listening2_Listen_Response_Question6.mp3) · [7](toefl/ETS-2026/media/teacher1/Listening2_Listen_Response_Question7.mp3) · [8](toefl/ETS-2026/media/teacher1/Listening2_Listen_Response_Question8.mp3) · [9-10](toefl/ETS-2026/media/teacher1/Listening2_Conversation_Question_9-10.mp3) · [11-12](toefl/ETS-2026/media/teacher1/Listening2_Announcement_Questions_11-12.mp3) · [13-16](toefl/ETS-2026/media/teacher1/Listening2_Academic_Talk_Questions_13-16.mp3)
+
+**口语 · 跟读 · 8 段**
+
+[说明](toefl/ETS-2026/media/teacher1/Speaking_Listen_Repeat_Directions.mp3) · [1](toefl/ETS-2026/media/teacher1/Speaking_Listen_Repeat_Question1.mp3) · [2](toefl/ETS-2026/media/teacher1/Speaking_Listen_Repeat_Question2.mp3) · [3](toefl/ETS-2026/media/teacher1/Speaking_Listen_Repeat_Question3.mp3) · [4](toefl/ETS-2026/media/teacher1/Speaking_Listen_Repeat_Question4.mp3) · [5](toefl/ETS-2026/media/teacher1/Speaking_Listen_Repeat_Question5.mp3) · [6](toefl/ETS-2026/media/teacher1/Speaking_Listen_Repeat_Question6.mp3) · [7](toefl/ETS-2026/media/teacher1/Speaking_Listen_Repeat_Question7.mp3)
+
+**口语 · 访谈 · 5 段**
+
+[说明](toefl/ETS-2026/media/teacher1/Speaking_Interview_Directions.mp3) · [1](toefl/ETS-2026/media/teacher1/Speaking_Interview_Question1.mp3) · [2](toefl/ETS-2026/media/teacher1/Speaking_Interview_Question2.mp3) · [3](toefl/ETS-2026/media/teacher1/Speaking_Interview_Question3.mp3) · [4](toefl/ETS-2026/media/teacher1/Speaking_Interview_Question4.mp3)
+
+### teacher2
+
+[教师卷 2 PDF](toefl/ETS-2026/teachers-resources-2.pdf)　｜　阅读答案 [13](toefl/ETS-2026/teachers-resources-2.pdf#page=13) · [14](toefl/ETS-2026/teachers-resources-2.pdf#page=14)　听力答案 [26](toefl/ETS-2026/teachers-resources-2.pdf#page=26) · [27](toefl/ETS-2026/teachers-resources-2.pdf#page=27)　写作答案 [33](toefl/ETS-2026/teachers-resources-2.pdf#page=33)
+
+**听力模块 1 · 12 段**
+
+[1](toefl/ETS-2026/media/teacher2/Listening1_Listen_Response_Question1.mp3) · [2](toefl/ETS-2026/media/teacher2/Listening1_Listen_Response_Question2.mp3) · [3](toefl/ETS-2026/media/teacher2/Listening1_Listen_Response_Question3.mp3) · [4](toefl/ETS-2026/media/teacher2/Listening1_Listen_Response_Question4.mp3) · [5](toefl/ETS-2026/media/teacher2/Listening1_Listen_Response_Question5.mp3) · [6](toefl/ETS-2026/media/teacher2/Listening1_Listen_Response_Question6.mp3) · [7](toefl/ETS-2026/media/teacher2/Listening1_Listen_Response_Question7.mp3) · [8](toefl/ETS-2026/media/teacher2/Listening1_Listen_Response_Question8.mp3) · [9-10](toefl/ETS-2026/media/teacher2/Listening1_Conversation_Questions_9-10.mp3) · [11-12](toefl/ETS-2026/media/teacher2/Listening1_Conversation_Questions_11-12.mp3) · [13-14](toefl/ETS-2026/media/teacher2/Listening1_Announcement_Questions_13-14.mp3) · [15-18](toefl/ETS-2026/media/teacher2/Listening1_Academic_Talk_Questions_15-18.mp3)
+
+**听力模块 2 · 11 段**
+
+[1](toefl/ETS-2026/media/teacher2/Listening2_Listen_Response_Question1.mp3) · [2](toefl/ETS-2026/media/teacher2/Listening2_Listen_Response_Question2.mp3) · [3](toefl/ETS-2026/media/teacher2/Listening2_Listen_Response_Question3.mp3) · [4](toefl/ETS-2026/media/teacher2/Listening2_Listen_Response_Question4.mp3) · [5](toefl/ETS-2026/media/teacher2/Listening2_Listen_Response_Question5.mp3) · [6](toefl/ETS-2026/media/teacher2/Listening2_Listen_Response_Question6.mp3) · [7](toefl/ETS-2026/media/teacher2/Listening2_Listen_Response_Question7.mp3) · [8](toefl/ETS-2026/media/teacher2/Listening2_Listen_Response_Question8.mp3) · [9-10](toefl/ETS-2026/media/teacher2/Listening2_Conversation_Questions_9-10.mp3) · [11-12](toefl/ETS-2026/media/teacher2/Listening2_Announcement_Questions_11-12.mp3) · [13-16](toefl/ETS-2026/media/teacher2/Listening2_Academic_Talk_Questions_13-16.mp3)
+
+**口语 · 跟读 · 8 段**
+
+[说明](toefl/ETS-2026/media/teacher2/Speaking_Listen_Repeat_Directions.mp3) · [1](toefl/ETS-2026/media/teacher2/Speaking_Listen_Repeat_Question1.mp3) · [2](toefl/ETS-2026/media/teacher2/Speaking_Listen_Repeat_Question2.mp3) · [3](toefl/ETS-2026/media/teacher2/Speaking_Listen_Repeat_Question3.mp3) · [4](toefl/ETS-2026/media/teacher2/Speaking_Listen_Repeat_Question4.mp3) · [5](toefl/ETS-2026/media/teacher2/Speaking_Listen_Repeat_Question5.mp3) · [6](toefl/ETS-2026/media/teacher2/Speaking_Listen_Repeat_Question6.mp3) · [7](toefl/ETS-2026/media/teacher2/Speaking_Listen_Repeat_Question7.mp3)
+
+**口语 · 访谈 · 5 段**
+
+[说明](toefl/ETS-2026/media/teacher2/Speaking_Interview_Directions.mp3) · [1](toefl/ETS-2026/media/teacher2/Speaking_Interview_Question1.mp3) · [2](toefl/ETS-2026/media/teacher2/Speaking_Interview_Question2.mp3) · [3](toefl/ETS-2026/media/teacher2/Speaking_Interview_Question3.mp3) · [4](toefl/ETS-2026/media/teacher2/Speaking_Interview_Question4.mp3)
+
+### teacher3
+
+[教师卷 3 PDF](toefl/ETS-2026/teachers-resources-3.pdf)　｜　阅读答案 [13](toefl/ETS-2026/teachers-resources-3.pdf#page=13) · [14](toefl/ETS-2026/teachers-resources-3.pdf#page=14)　听力答案 [29](toefl/ETS-2026/teachers-resources-3.pdf#page=29) · [30](toefl/ETS-2026/teachers-resources-3.pdf#page=30)　写作答案 [36](toefl/ETS-2026/teachers-resources-3.pdf#page=36)
+
+**听力模块 1 · 16 段**
+
+[1](toefl/ETS-2026/media/teacher3/Listening1_Listen_Response_Question1.ogg) · [2](toefl/ETS-2026/media/teacher3/Listening1_Listen_Response_Question2.ogg) · [3](toefl/ETS-2026/media/teacher3/Listening1_Listen_Response_Question3.ogg) · [4](toefl/ETS-2026/media/teacher3/Listening1_Listen_Response_Question4.ogg) · [5](toefl/ETS-2026/media/teacher3/Listening1_Listen_Response_Question5.ogg) · [6](toefl/ETS-2026/media/teacher3/Listening1_Listen_Response_Question6.ogg) · [7](toefl/ETS-2026/media/teacher3/Listening1_Listen_Response_Question7.ogg) · [8](toefl/ETS-2026/media/teacher3/Listening1_Listen_Response_Question8.ogg) · [说明 9-10](toefl/ETS-2026/media/teacher3/Listening1_Conversation_Directions_9-10.ogg) · [9-10](toefl/ETS-2026/media/teacher3/Listening1_Conversation_Questions_9-10.ogg) · [说明 11-12](toefl/ETS-2026/media/teacher3/Listening1_Conversation_Directions_11-12.ogg) · [11-12](toefl/ETS-2026/media/teacher3/Listening1_Conversation_Questions_11-12.ogg) · [说明 13-14](toefl/ETS-2026/media/teacher3/Listening1_Announcement_Directions_13-14.ogg) · [13-14](toefl/ETS-2026/media/teacher3/Listening1_Announcement_Questions_13-14.ogg) · [说明 15-18](toefl/ETS-2026/media/teacher3/Listening1_Academic_Talk_Directions_15-18.ogg) · [15-18](toefl/ETS-2026/media/teacher3/Listening1_Academic_Talk_Questions_15-18.ogg)
+
+**听力模块 2 · 14 段**
+
+[1](toefl/ETS-2026/media/teacher3/Listening2_Listen_Response_Question1.ogg) · [2](toefl/ETS-2026/media/teacher3/Listening2_Listen_Response_Question2.ogg) · [3](toefl/ETS-2026/media/teacher3/Listening2_Listen_Response_Question3.ogg) · [4](toefl/ETS-2026/media/teacher3/Listening2_Listen_Response_Question4.ogg) · [5](toefl/ETS-2026/media/teacher3/Listening2_Listen_Response_Question5.ogg) · [6](toefl/ETS-2026/media/teacher3/Listening2_Listen_Response_Question6.ogg) · [7](toefl/ETS-2026/media/teacher3/Listening2_Listen_Response_Question7.ogg) · [8](toefl/ETS-2026/media/teacher3/Listening2_Listen_Response_Question8.ogg) · [说明 9-10](toefl/ETS-2026/media/teacher3/Listening2_Conversation_Directions_9-10.ogg) · [9-10](toefl/ETS-2026/media/teacher3/Listening2_Conversation_Questions_9-10.ogg) · [说明 11-12](toefl/ETS-2026/media/teacher3/Listening2_Announcement_Directions_11-12.ogg) · [11-12](toefl/ETS-2026/media/teacher3/Listening2_Announcement_Questions_11-12.ogg) · [说明 13-16](toefl/ETS-2026/media/teacher3/Listening2_Academic_Talk_Directions_13-16.ogg) · [13-16](toefl/ETS-2026/media/teacher3/Listening2_Academic_Talk_Questions_13-16.ogg)
+
+**口语 · 跟读 · 8 段**
+
+[说明](toefl/ETS-2026/media/teacher3/Speaking_Listen_Repeat_Directions.ogg) · [1](toefl/ETS-2026/media/teacher3/Speaking_Listen_Repeat_1.ogg) · [2](toefl/ETS-2026/media/teacher3/Speaking_Listen_Repeat_2.ogg) · [3](toefl/ETS-2026/media/teacher3/Speaking_Listen_Repeat_3.ogg) · [4](toefl/ETS-2026/media/teacher3/Speaking_Listen_Repeat_4.ogg) · [5](toefl/ETS-2026/media/teacher3/Speaking_Listen_Repeat_5.ogg) · [6](toefl/ETS-2026/media/teacher3/Speaking_Listen_Repeat_6.ogg) · [7](toefl/ETS-2026/media/teacher3/Speaking_Listen_Repeat_7.ogg)
+
+**口语 · 访谈 · 5 段**
+
+[说明](toefl/ETS-2026/media/teacher3/Speaking_Interview_Directions.ogg) · [1](toefl/ETS-2026/media/teacher3/Speaking_Interview_1.mp4) · [2](toefl/ETS-2026/media/teacher3/Speaking_Interview_2.mp4) · [3](toefl/ETS-2026/media/teacher3/Speaking_Interview_3.mp4) · [4](toefl/ETS-2026/media/teacher3/Speaking_Interview_4.mp4)
+
+### teacher4
+
+[教师卷 4 PDF](toefl/ETS-2026/teachers-resources-4.pdf)　｜　阅读答案 [13](toefl/ETS-2026/teachers-resources-4.pdf#page=13) · [14](toefl/ETS-2026/teachers-resources-4.pdf#page=14)　听力答案 [29](toefl/ETS-2026/teachers-resources-4.pdf#page=29) · [30](toefl/ETS-2026/teachers-resources-4.pdf#page=30)　写作答案 [36](toefl/ETS-2026/teachers-resources-4.pdf#page=36)
+
+**听力模块 1 · 16 段**
+
+[1](toefl/ETS-2026/media/teacher4/Listening1_Listen_Response_Question1.ogg) · [2](toefl/ETS-2026/media/teacher4/Listening1_Listen_Response_Question2.ogg) · [3](toefl/ETS-2026/media/teacher4/Listening1_Listen_Response_Question3.ogg) · [4](toefl/ETS-2026/media/teacher4/Listening1_Listen_Response_Question4.ogg) · [5](toefl/ETS-2026/media/teacher4/Listening1_Listen_Response_Question5.ogg) · [6](toefl/ETS-2026/media/teacher4/Listening1_Listen_Response_Question6.ogg) · [7](toefl/ETS-2026/media/teacher4/Listening1_Listen_Response_Question7.ogg) · [8](toefl/ETS-2026/media/teacher4/Listening1_Listen_Response_Question8.ogg) · [说明 9-10](toefl/ETS-2026/media/teacher4/Listening1_Conversation_Directions_9-10.ogg) · [9-10](toefl/ETS-2026/media/teacher4/Listening1_Conversation_Questions_9-10.ogg) · [说明 11-12](toefl/ETS-2026/media/teacher4/Listening1_Conversation_Directions_11-12.ogg) · [11-12](toefl/ETS-2026/media/teacher4/Listening1_Conversation_Questions_11-12.ogg) · [说明 13-14](toefl/ETS-2026/media/teacher4/Listening1_Announcement_Directions_13-14.ogg) · [13-14](toefl/ETS-2026/media/teacher4/Listening1_Announcement_Questions_13-14.ogg) · [说明 15-18](toefl/ETS-2026/media/teacher4/Listening1_Academic_Talk_Directions_15-18.ogg) · [15-18](toefl/ETS-2026/media/teacher4/Listening1_Academic_Talk_Questions_15-18.ogg)
+
+**听力模块 2 · 14 段**
+
+[1](toefl/ETS-2026/media/teacher4/Listening2_Listen_Response_Question1.ogg) · [2](toefl/ETS-2026/media/teacher4/Listening2_Listen_Response_Question2.ogg) · [3](toefl/ETS-2026/media/teacher4/Listening2_Listen_Response_Question3.ogg) · [4](toefl/ETS-2026/media/teacher4/Listening2_Listen_Response_Question4.ogg) · [5](toefl/ETS-2026/media/teacher4/Listening2_Listen_Response_Question5.ogg) · [6](toefl/ETS-2026/media/teacher4/Listening2_Listen_Response_Question6.ogg) · [7](toefl/ETS-2026/media/teacher4/Listening2_Listen_Response_Question7.ogg) · [8](toefl/ETS-2026/media/teacher4/Listening2_Listen_Response_Question8.ogg) · [说明 9-10](toefl/ETS-2026/media/teacher4/Listening2_Conversation_Directions_9-10.ogg) · [9-10](toefl/ETS-2026/media/teacher4/Listening2_Conversation_Questions_9-10.ogg) · [说明 11-12](toefl/ETS-2026/media/teacher4/Listening2_Announcement_Directions_11-12.ogg) · [11-12](toefl/ETS-2026/media/teacher4/Listening2_Announcement_Questions_11-12.ogg) · [说明 13-16](toefl/ETS-2026/media/teacher4/Listening2_Academic_Talk_Directions_13-16.ogg) · [13-16](toefl/ETS-2026/media/teacher4/Listening2_Academic_Talk_Questions_13-16.ogg)
+
+**口语 · 跟读 · 8 段**
+
+[说明](toefl/ETS-2026/media/teacher4/Speaking_Listen_Repeat_Directions.ogg) · [1](toefl/ETS-2026/media/teacher4/Speaking_Listen_Repeat_1.ogg) · [2](toefl/ETS-2026/media/teacher4/Speaking_Listen_Repeat_2.ogg) · [3](toefl/ETS-2026/media/teacher4/Speaking_Listen_Repeat_3.ogg) · [4](toefl/ETS-2026/media/teacher4/Speaking_Listen_Repeat_4.ogg) · [5](toefl/ETS-2026/media/teacher4/Speaking_Listen_Repeat_5.ogg) · [6](toefl/ETS-2026/media/teacher4/Speaking_Listen_Repeat_6.ogg) · [7](toefl/ETS-2026/media/teacher4/Speaking_Listen_Repeat_7.ogg)
+
+**口语 · 访谈 · 5 段**
+
+[说明](toefl/ETS-2026/media/teacher4/Speaking_Interview_Directions.ogg) · [1](toefl/ETS-2026/media/teacher4/Speaking_Interview_1.mp4) · [2](toefl/ETS-2026/media/teacher4/Speaking_Interview_2.mp4) · [3](toefl/ETS-2026/media/teacher4/Speaking_Interview_3.mp4) · [4](toefl/ETS-2026/media/teacher4/Speaking_Interview_4.mp4)
+
+### teacher5
+
+[教师卷 5 PDF](toefl/ETS-2026/teachers-resources-5.pdf)　｜　阅读答案 [13](toefl/ETS-2026/teachers-resources-5.pdf#page=13) · [14](toefl/ETS-2026/teachers-resources-5.pdf#page=14)　听力答案 [28](toefl/ETS-2026/teachers-resources-5.pdf#page=28) · [29](toefl/ETS-2026/teachers-resources-5.pdf#page=29)　写作答案 [35](toefl/ETS-2026/teachers-resources-5.pdf#page=35)
+
+**听力模块 1 · 16 段**
+
+[1](toefl/ETS-2026/media/teacher5/Listening1_Listen_Response_Question1.ogg) · [2](toefl/ETS-2026/media/teacher5/Listening1_Listen_Response_Question2.ogg) · [3](toefl/ETS-2026/media/teacher5/Listening1_Listen_Response_Question3.ogg) · [4](toefl/ETS-2026/media/teacher5/Listening1_Listen_Response_Question4.ogg) · [5](toefl/ETS-2026/media/teacher5/Listening1_Listen_Response_Question5.ogg) · [6](toefl/ETS-2026/media/teacher5/Listening1_Listen_Response_Question6.ogg) · [7](toefl/ETS-2026/media/teacher5/Listening1_Listen_Response_Question7.ogg) · [8](toefl/ETS-2026/media/teacher5/Listening1_Listen_Response_Question8.ogg) · [说明 9-10](toefl/ETS-2026/media/teacher5/Listening1_Conversation_Directions_9-10.ogg) · [9-10](toefl/ETS-2026/media/teacher5/Listening1_Conversation_Questions_9-10.ogg) · [说明 11-12](toefl/ETS-2026/media/teacher5/Listening1_Conversation_Directions_11-12.ogg) · [11-12](toefl/ETS-2026/media/teacher5/Listening1_Conversation_Questions_11-12.ogg) · [说明 13-14](toefl/ETS-2026/media/teacher5/Listening1_Announcement_Directions_13-14.ogg) · [13-14](toefl/ETS-2026/media/teacher5/Listening1_Announcement_Questions_13-14.ogg) · [说明 15-18](toefl/ETS-2026/media/teacher5/Listening1_Academic_Talk_Directions_15-18.ogg) · [15-18](toefl/ETS-2026/media/teacher5/Listening1_Academic_Talk_Questions_15-18.ogg)
+
+**听力模块 2 · 14 段**
+
+[1](toefl/ETS-2026/media/teacher5/Listening2_Listen_Response_Question1.ogg) · [2](toefl/ETS-2026/media/teacher5/Listening2_Listen_Response_Question2.ogg) · [3](toefl/ETS-2026/media/teacher5/Listening2_Listen_Response_Question3.ogg) · [4](toefl/ETS-2026/media/teacher5/Listening2_Listen_Response_Question4.ogg) · [5](toefl/ETS-2026/media/teacher5/Listening2_Listen_Response_Question5.ogg) · [6](toefl/ETS-2026/media/teacher5/Listening2_Listen_Response_Question6.ogg) · [7](toefl/ETS-2026/media/teacher5/Listening2_Listen_Response_Question7.ogg) · [8](toefl/ETS-2026/media/teacher5/Listening2_Listen_Response_Question8.ogg) · [说明 9-10](toefl/ETS-2026/media/teacher5/Listening2_Conversation_Directions_9-10.ogg) · [9-10](toefl/ETS-2026/media/teacher5/Listening2_Conversation_Questions_9-10.ogg) · [说明 11-12](toefl/ETS-2026/media/teacher5/Listening2_Announcement_Directions_11-12.ogg) · [11-12](toefl/ETS-2026/media/teacher5/Listening2_Announcement_Questions_11-12.ogg) · [说明 13-16](toefl/ETS-2026/media/teacher5/Listening2_Academic_Talk_Directions_13-16.ogg) · [13-16](toefl/ETS-2026/media/teacher5/Listening2_Academic_Talk_Questions_13-16.ogg)
+
+**口语 · 跟读 · 8 段**
+
+[说明](toefl/ETS-2026/media/teacher5/Speaking_Listen_Repeat_Directions.ogg) · [1](toefl/ETS-2026/media/teacher5/Speaking_Listen_Repeat_1.ogg) · [2](toefl/ETS-2026/media/teacher5/Speaking_Listen_Repeat_2.ogg) · [3](toefl/ETS-2026/media/teacher5/Speaking_Listen_Repeat_3.ogg) · [4](toefl/ETS-2026/media/teacher5/Speaking_Listen_Repeat_4.ogg) · [5](toefl/ETS-2026/media/teacher5/Speaking_Listen_Repeat_5.ogg) · [6](toefl/ETS-2026/media/teacher5/Speaking_Listen_Repeat_6.ogg) · [7](toefl/ETS-2026/media/teacher5/Speaking_Listen_Repeat_7.ogg)
+
+**口语 · 访谈 · 5 段**
+
+[说明](toefl/ETS-2026/media/teacher5/Speaking_Interview_Directions.ogg) · [1](toefl/ETS-2026/media/teacher5/Speaking_Interview_1.mp4) · [2](toefl/ETS-2026/media/teacher5/Speaking_Interview_2.mp4) · [3](toefl/ETS-2026/media/teacher5/Speaking_Interview_3.mp4) · [4](toefl/ETS-2026/media/teacher5/Speaking_Interview_4.mp4)
+
+## 机构网页
+
+保留原有 94 个外部入口，部分可能要求登录、扫码或已失效。可离线阅读的内容已在上方单独列出。
+
+<details>
+<summary>GRE 机构网页</summary>
+
+#### 2026
+
+- [2026-03 · 考满分 · 考情与机经](https://gre.kmf.com/practise/pre/7818/0/0/0)
+
+#### 2025
+
+- [2025-10 · 考满分 · 考情与机经](https://course.kmf.com/article/1089/36/0)
+- [2025-09 · 考满分 · 考情与机经](https://course.kmf.com/article/1090/36/1)
+- [2025-08 · 考满分 · 考情与机经](https://course.kmf.com/article/1060/36/1)
+- [2025-03 · 考满分 · 考情与机经](https://gre.kmf.com/article/detail/1039/28/0)
+- [2025-01 · 考满分 · 考情与机经](https://course.kmf.com/article/1029/55/0)
+
+#### 2024
+
+- [2024-09 · 考满分 · 考情与机经](https://course.kmf.com/article/1001/55/0)
+- [2024-08 · 考满分 · 考情与机经](https://course.kmf.com/article/982/55/0)
+- [2024-06 · 考满分 · 考情与机经](https://course.kmf.com/article/962/55/0)
+- [2024-04 · 考满分 · 考情与机经](https://course.kmf.com/article/796/55/0)
+- [2024-02 · 考满分 · 考情与机经](https://course.kmf.com/article/794/55/0)
+- [2024-01 · GRE必考题 · 考情与机经](https://www.becauseprep.com/news/747)
+- [2024-01 · 考满分 · 考情与机经](https://course.kmf.com/article/793/55/0)
+- [2024-01 至 05 · 考满分 · 考情与机经](https://course.kmf.com/article/791/55/0)
+
+#### 2023
+
+- [2023 全年 · 考满分 · 考情与机经](https://course.kmf.com/article/792/55/0)
+- [2023 · 考满分 · 考情与机经](https://course.kmf.com/article/635/1/1)
+
+#### 2022
+
+- [2022-04 · 考满分 · 考情与机经](https://course.kmf.com/article/634/36/1)
+
+
+</details>
+
+<details>
+<summary>TOEFL 机构网页</summary>
+
+#### 2026
+
+- [2026-07-05 · 环球教育 · 考情](https://nanjing.gedu.org/contents/9758/379776.html)
+- [2026-07-04 · 环球教育 · 考情](https://quyouxue.gedu.org/contents/9758/379775.html)
+- [2026-06-27 · 环球教育 · 考情](https://gedu.org/contents/9758/379774.html)
+- [2026-05-24 · 环球教育 · 考情](https://beijing.gedu.org/contents/9758/379656.html)
+- [2026-04-29 · 环球教育 · 考情](https://beijing.gedu.org/contents/9758/379653.html)
+
+#### 2025
+
+- [2025-12-13 · TestDaily · 考情与机经](https://www.testdaily.cn/104620/)
+- [2025-05-25 · TestDaily · 考情与机经](https://www.testdaily.cn/104046/)
+- [2025-05-17 · TestDaily · 考情与机经](https://www.testdaily.cn/104018/)
+- [2025-05-17 · TestDaily · 考情与机经](https://www.testdaily.cn/104131/)
+
+#### 2024
+
+- [2024-09-22 · 新东方 · 考情](https://sat.xdf.cn/202410/13933707.html)
+- [2024-09-21 · 新东方 · 考情](https://sat.xdf.cn/202410/13933717.html)
+- [2024-09-07 至 09-08 · 新东方 · 考情](https://sat.xdf.cn/202410/13933669.html)
+- [2024-08-17 · 新东方 · 考情](https://sat.xdf.cn/202410/13933686.html)
+- [2024-07-20 · 新东方 · 考情](https://sat.xdf.cn/202410/13933694.html)
+- [2024-07-10 · TestDaily · 考情与机经](https://www.testdaily.cn/99829/)
+- [2024-04-27 · 新东方 · 听力](https://toefl.xdf.cn/202405/13708719.html)
+- [2024-04-27 · 新东方 · 口语](https://toefl.xdf.cn/202405/13708721.html)
+- [2024-04-27 · 新东方 · 阅读](https://toefl.xdf.cn/202405/13708717.html)
+
+#### 2023
+
+- [2023-07-22 · 新东方 · 阅读](https://toefl.xdf.cn/202401/13611349.html)
+- [2023-07-22 · 新东方 · 写作](https://toefl.xdf.cn/202401/13611367.html)
+- [2023-07-15 · 新东方 · 阅读](https://toefl.xdf.cn/202307/13456655.html)
+- [2023-07-15 · 新东方 · 各科](https://toefl.xdf.cn/202307/13456676.html)
+- [2023-07-08 · 新东方 · 阅读](https://toefl.xdf.cn/202307/13456574.html)
+- [2023-06-28 · 新东方 · 听力](https://toefl.xdf.cn/202307/13419386.html)
+- [2023-06-28 · 新东方 · 各科](https://toefl.xdf.cn/202307/13420505.html)
+- [2023-06-20 · 新东方 · 写作](https://toefl.xdf.cn/202307/13418997.html)
+- [2023-06-14 · 新东方 · 口语](https://toefl.xdf.cn/202306/13356692.html)
+- [2023-06-14 · 新东方 · 各科](https://toefl.xdf.cn/202306/13356716.html)
+- [2023-06-10 · 新东方 · 各科](https://toefl.xdf.cn/202306/13351743.html)
+- [2023-05-31 · 新东方 · 口语](https://toefl.xdf.cn/202306/13327491.html)
+- [2023-05-31 · 新东方 · 写作](https://toefl.xdf.cn/202306/13327493.html)
+- [2023-05-23 · 新东方 · 听力](https://toefl.xdf.cn/202305/13284408.html)
+- [2023-05-23 · 新东方 · 阅读](https://toefl.xdf.cn/202305/13284394.html)
+- [2023-05-20 · 新东方 · 写作](https://toefl.xdf.cn/202305/13284030.html)
+- [2023-05-13 · 新东方 · 阅读](https://toefl.xdf.cn/202305/13244510.html)
+- [2023-04-29 · 新东方 · 口语](https://toefl.xdf.cn/202305/13198868.html)
+- [2023-04-29 · 新东方 · 阅读](https://toefl.xdf.cn/202305/13198800.html)
+- [2023-04-26 · 新东方 · 口语](https://toefl.xdf.cn/202304/13160718.html)
+- [2023-04-26 · 新东方 · 听力](https://toefl.xdf.cn/202304/13160687.html)
+- [2023-04-26 · 新东方 · 写作](https://toefl.xdf.cn/202304/13160769.html)
+- [2023-04-26 · 新东方 · 各科](https://toefl.xdf.cn/202304/13160927.html)
+- [2023-04-12 · 新东方 · 写作](https://toefl.xdf.cn/202304/13127414.html)
+- [2023-04-01 · 新东方 · 口语](https://toefl.xdf.cn/202304/13055461.html)
+- [2023-03-25 · 新东方 · 各科](https://toefl.xdf.cn/202303/13017628.html)
+- [2023-03-22 · 新东方 · 口语](https://toefl.xdf.cn/202303/12999455.html)
+- [2023-03-18 · 新东方 · 听力](https://toefl.xdf.cn/202303/12993590.html)
+- [2023-03-04 · 新东方 · 听力](https://toefl.xdf.cn/202303/12967062.html)
+- [2023-02-25 · 新东方 · 写作](https://toefl.xdf.cn/202302/12919888.html)
+- [2023-02-25 · 新东方 · 阅读](https://toefl.xdf.cn/202302/12919246.html)
+- [2023-02-11 · 新东方 · 各科](https://toefl.xdf.cn/202302/12879104.html)
+- [2023-02-07 · 新东方 · 各科](https://toefl.xdf.cn/202302/12842332.html)
+- [2023-01-14 · 新东方 · 各科](https://toefl.xdf.cn/202301/12779998.html)
+- [2023 · 新东方 · 全年](https://toefl.xdf.cn/202301/12753698.html)
+
+#### 2022
+
+- [2022-12-21 · 新东方 · 口语](https://toefl.xdf.cn/202212/12700491.html)
+- [2022-12-21 · 新东方 · 阅读](https://toefl.xdf.cn/202212/12700425.html)
+- [2022-12-21 · 新东方 · 写作](https://toefl.xdf.cn/202212/12700507.html)
+- [2022-12-17 · 新东方 · 口语](https://toefl.xdf.cn/202212/12680164.html)
+- [2022-12-17 · 新东方 · 听力](https://toefl.xdf.cn/202212/12680162.html)
+- [2022-12-17 · 新东方 · 阅读](https://toefl.xdf.cn/202212/12680158.html)
+- [2022-12-17 · 新东方 · 写作](https://toefl.xdf.cn/202212/12680167.html)
+- [2022-12-11 · 新东方 · 写作](https://toefl.xdf.cn/202212/12664569.html)
+- [2022-12-11 · 新东方 · 阅读](https://toefl.xdf.cn/202212/12664555.html)
+- [2022-12-10 · 新东方 · 口语](https://toefl.xdf.cn/202212/12664441.html)
+- [2022-12-10 · 新东方 · 写作](https://toefl.xdf.cn/202212/12664453.html)
+- [2022-12-07 · 新东方 · 口语](https://toefl.xdf.cn/202212/12642739.html)
+- [2022-12-07 · 新东方 · 写作](https://toefl.xdf.cn/202212/12642745.html)
+- [2022-12-07 · 新东方 · 各科](https://toefl.xdf.cn/202212/12642752.html)
+- [2022-12-03 · 新东方 · 口语](https://toefl.xdf.cn/202212/12638055.html)
+- [2022-12-03 · 新东方 · 写作](https://toefl.xdf.cn/202212/12638058.html)
+- [2022-12-03 · 新东方 · 阅读](https://toefl.xdf.cn/202212/12638053.html)
+- [2022-11-27 · 新东方 · 口语](https://toefl.xdf.cn/202211/12598321.html)
+- [2022-11-27 · 新东方 · 听力](https://toefl.xdf.cn/202211/12598319.html)
+- [2022-11-19 · 新东方 · 口语](https://toefl.xdf.cn/202211/12574818.html)
+- [2022-11-16 · 新东方 · 写作](https://toefl.xdf.cn/202211/12572364.html)
+- [2022-10-30 · 新东方 · 听力](https://toefl.xdf.cn/202211/12438681.html)
+- [2022-10-22 · 新东方 · 口语](https://toefl.xdf.cn/202210/12405371.html)
+- [2022-09-17 · 新东方 · 听力](https://toefl.xdf.cn/202209/12257105.html)
+
+
+</details>
+
+## 来源与校验
+
+[GRE 分目录](gre/README.md) · [TOEFL 分目录](toefl/README.md) · [仓库许可](LICENSE)
+
+两个目录的 downloads.csv 记录本地资料大小、SHA256 和下载地址或出处索引。网页整理稿的文件哈希与原网页哈希分别记录。原始 GitHub 文件另见各目录的 sources.csv。原站及第三方文件保留各自权利说明。
+
+按卷面版本、机构标注或来源说明判断年份。无法确认年份的补充题库不计入实考场次。[ERICXUCHI 的旧版汇编](https://github.com/ERICXUCHI/GRE-Resource) 和 [RuiWang6188 的历史资料](https://github.com/RuiWang6188/GRE-All-In-One) 缺少区间内实考整卷的可靠依据。另有 GitHub 上的 GRE 1,250 题、阅读 260 篇、数学 170 难题原件创建于 2018 至 2019 年，本次未收录。

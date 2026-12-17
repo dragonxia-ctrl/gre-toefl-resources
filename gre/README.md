@@ -1,31 +1,130 @@
-# GRE General Test
+# GRE
 
-[打开离线总目录](../index.html#gre) · [按年查培训机构网页](online.md) · [文件来源和哈希](sources.csv)
+[返回总目录](../README.md)
 
-检索区间为 2021-12-16 至 2026-12-16。以下按证据强弱区分整卷、单题和练习。没有找到能由 ETS 确认场次、开放下载的近五年实考整卷。需要官方模拟考试时，可使用 [ETS POWERPREP](https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html)。
+[官方练习](#gre-官方练习) · [2025 年机经](#gre-2025-年机经) · [历年回忆题](#gre-历年回忆题) · [专项练习](#gre-专项练习)
 
-## 2025 年机构机经
+### GRE 官方练习
 
-[recalls-2025](recalls-2025/) 中有 25 份不同的 PDF，共 1,433 页。每份末页为参考答案表，建议完成前不要翻到最后一页。原始文件由 [agcccompiler/GRE](https://github.com/agcccompiler/GRE) 收录，部分卷内署名逐鹿留学。文件名里的日期和套号来自上传者，考试场次、完整性和答案准确性均待确认。
+先看 [短版题型样例](ETS-2023/shorter-sample.pdf)，再分科练习。以下是 [ETS 公开的 2023 版纸笔和大字版材料](https://www.ets.org/gre/test-takers/general-test/prepare/test-prep-accessible-formats.html)。题量和计时按卷内说明，机考练习可用 [POWERPREP](https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html)。
 
-| 月份 | 份数 | 文件标注 |
-| --- | ---: | --- |
-| 1 月 | 14 | 1、2、3、5、6、7、9、11、14、15、16、22、23、24 日 |
-| 2 月 | 5 | 第 3 至 7 套 |
-| 3 月 | 5 | 第 1 至 5 套 |
-| 4 月 | 1 | 第 1 套 |
+| 大字版 | 写作 | 语文 | 数学 | 核对答案 |
+| --- | --- | --- | --- | --- |
+| Test 1 | [试题](ETS-2023/test-1-writing.pdf) | [试题](ETS-2023/test-1-verbal.pdf) | [试题](ETS-2023/test-1-quant.pdf) · [题图](ETS-2023/test-1-figures.pdf) | [答案](ETS-2023/test-1-answers.pdf) · [范文](ETS-2023/test-1-writing-responses.pdf) · [计分](ETS-2023/test-1-evaluating-performance.pdf) |
+| Test 3 | [试题](ETS-2023/test-3-writing.pdf) | [试题](ETS-2023/test-3-verbal.pdf) | [试题](ETS-2023/test-3-quant.pdf) · [题图](ETS-2023/test-3-figures.pdf) | [答案](ETS-2023/test-3-answers.pdf) · [范文](ETS-2023/test-3-writing-responses.pdf) · [计分](ETS-2023/test-3-evaluating-performance.pdf) |
 
-25 个 PDF 的哈希互不相同。全部页面均可渲染，题目之间仍可能有重复。[1 月 24 日](recalls-2025/2025-01-24.pdf) 的原文件触发 Poppler 的 KSPE128 图形状态警告，抽查可读。保留原件，未重新压缩。
+[纸笔练习册第三版](ETS-2023/paper-practice.pdf) 从 [第 9 页](ETS-2023/paper-practice.pdf#page=9) 开始练习，[第 56 页](ETS-2023/paper-practice.pdf#page=56) 有写作范文，[第 61 页](ETS-2023/paper-practice.pdf#page=61) 有答案。与大字版 Test 3 有重题，两版不重复计套。
 
-## 按题练习
+### GRE 2025 年机经
 
-- [往月题库](community/past.html) 来自 [wenzikang1/gre-exercise-web](https://github.com/wenzikang1/gre-exercise-web)。用浏览器在本地打开，进度存于当前浏览器。4,030 条题目记录含填空 1,699、数学 1,317、阅读 1,014。按来源题号去重后有 3,236 个题号。原库中部分题目的实考年份不明。
-- [高频题库](community/frequent.html) 来自同一项目，含 1,187 条记录，作为补充练习。其中 289 条没有单题来源字段。两库及 PDF 之间可能出现同题。
-- [按年查题 CSV](community/by-date.csv) 依据单题来源中的年份编制，保留原始标注。按来源题号去重后，两库合计 1,879 条带年份的记录，931 条标注 2024 年、948 条标注 2025 年。可复制表中的题组名到离线题库搜索，再找组内题号。月度题组名是编排信息，不能直接当考试日期。
-- [Issue 练习页](issue/index.html) 整理自 [Zack-evo 的社区题库](https://github.com/Zack-evo/gre-issue-practice)，含 159 条记录。另有 [2023 版写作题 PDF](issue/issue-2023.pdf)，来自 [wdsheng999](https://github.com/wdsheng999/gre_preparation)。两个版本可能重叠，请以 [ETS 公布的写作题池](https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing/issue.html) 为准。
+[agcccompiler/GRE](https://github.com/agcccompiler/GRE) 收录的 25 份 PDF 共 1,433 页，部分署名逐鹿留学。各卷末页为参考答案。日期和套号沿用上传者标记，题目可能重复。1 月 24 日原件有 Poppler 图形状态警告，抽查可读。
 
-## 筛选记录
+| 月份 | 试卷 PDF |
+| --- | --- |
+| 1 月 · 14 份 | [01 日](recalls-2025/2025-01-01.pdf) · [02 日](recalls-2025/2025-01-02.pdf) · [03 日](recalls-2025/2025-01-03.pdf) · [05 日](recalls-2025/2025-01-05.pdf) · [06 日](recalls-2025/2025-01-06.pdf) · [07 日](recalls-2025/2025-01-07.pdf) · [09 日](recalls-2025/2025-01-09.pdf) · [11 日](recalls-2025/2025-01-11.pdf) · [14 日](recalls-2025/2025-01-14.pdf) · [15 日](recalls-2025/2025-01-15.pdf) · [16 日](recalls-2025/2025-01-16.pdf) · [22 日](recalls-2025/2025-01-22.pdf) · [23 日](recalls-2025/2025-01-23.pdf) · [24 日](recalls-2025/2025-01-24.pdf) |
+| 2 月 · 5 份 | [第 03 套](recalls-2025/2025-02-set-03.pdf) · [第 04 套](recalls-2025/2025-02-set-04.pdf) · [第 05 套](recalls-2025/2025-02-set-05.pdf) · [第 06 套](recalls-2025/2025-02-set-06.pdf) · [第 07 套](recalls-2025/2025-02-set-07.pdf) |
+| 3 月 · 5 份 | [第 01 套](recalls-2025/2025-03-set-01.pdf) · [第 02 套](recalls-2025/2025-03-set-02.pdf) · [第 03 套](recalls-2025/2025-03-set-03.pdf) · [第 04 套](recalls-2025/2025-03-set-04.pdf) · [第 05 套](recalls-2025/2025-03-set-05.pdf) |
+| 4 月 · 1 份 | [第 01 套](recalls-2025/2025-04-set-01.pdf) |
 
-[ERICXUCHI/GRE-Resource](https://github.com/ERICXUCHI/GRE-Resource) 中的 330 题及解析、数学 240 套题、500 题及答案虽于 2022 年上传，五份 PDF 的创建年份分别属于 2017 至 2019 年。[RuiWang6188/GRE-All-In-One](https://github.com/RuiWang6188/GRE-All-In-One) 默认分支最后提交于 2021-12-12。两者均未找到可核实符合日期范围的整卷。未把上传日期作为实考年份。
+### GRE 历年回忆题
 
-[培训机构索引](online.md) 覆盖 2022 至 2026 年，共 17 个网页。2022、2023 年只查到机构考情、领取入口或专项资料，未收录这两年的实考整卷。
+考满分的 85 道题按题干和选项去重。每道题保留原网页、来源月份及可展开的参考答案。月份是机构记录，同一道题可能跨年出现。
+
+[填空与等价 40 题](kmf/completion.md) · [阅读与逻辑 27 题](kmf/reading.md) · [数学 18 题](kmf/quant.md) · [来源与月份 CSV](kmf/sources.csv)
+
+<details>
+<summary>2022 年 · 42 道有该年标注的题</summary>
+
+**填空**　[01](kmf/completion.md#completion-01) · [02](kmf/completion.md#completion-02) · [04](kmf/completion.md#completion-04) · [07](kmf/completion.md#completion-07) · [09](kmf/completion.md#completion-09) · [10](kmf/completion.md#completion-10) · [11](kmf/completion.md#completion-11) · [14](kmf/completion.md#completion-14) · [17](kmf/completion.md#completion-17) · [19](kmf/completion.md#completion-19) · [23](kmf/completion.md#completion-23) · [25](kmf/completion.md#completion-25) · [26](kmf/completion.md#completion-26) · [27](kmf/completion.md#completion-27) · [28](kmf/completion.md#completion-28) · [29](kmf/completion.md#completion-29) · [30](kmf/completion.md#completion-30) · [32](kmf/completion.md#completion-32) · [33](kmf/completion.md#completion-33) · [34](kmf/completion.md#completion-34)
+
+**阅读**　[01](kmf/reading.md#reading-01) · [04](kmf/reading.md#reading-04) · [06](kmf/reading.md#reading-06) · [07](kmf/reading.md#reading-07) · [09](kmf/reading.md#reading-09) · [10](kmf/reading.md#reading-10) · [11](kmf/reading.md#reading-11) · [14](kmf/reading.md#reading-14) · [16](kmf/reading.md#reading-16) · [17](kmf/reading.md#reading-17) · [19](kmf/reading.md#reading-19) · [22](kmf/reading.md#reading-22) · [24](kmf/reading.md#reading-24) · [27](kmf/reading.md#reading-27)
+
+**数学**　[01](kmf/quant.md#quant-01) · [04](kmf/quant.md#quant-04) · [05](kmf/quant.md#quant-05) · [09](kmf/quant.md#quant-09) · [10](kmf/quant.md#quant-10) · [12](kmf/quant.md#quant-12) · [14](kmf/quant.md#quant-14) · [17](kmf/quant.md#quant-17)
+
+</details>
+
+<details>
+<summary>2023 年 · 39 道有该年标注的题</summary>
+
+**填空**　[03](kmf/completion.md#completion-03) · [04](kmf/completion.md#completion-04) · [06](kmf/completion.md#completion-06) · [07](kmf/completion.md#completion-07) · [09](kmf/completion.md#completion-09) · [10](kmf/completion.md#completion-10) · [14](kmf/completion.md#completion-14) · [17](kmf/completion.md#completion-17) · [20](kmf/completion.md#completion-20) · [22](kmf/completion.md#completion-22) · [23](kmf/completion.md#completion-23) · [28](kmf/completion.md#completion-28) · [29](kmf/completion.md#completion-29) · [34](kmf/completion.md#completion-34) · [36](kmf/completion.md#completion-36) · [38](kmf/completion.md#completion-38)
+
+**阅读**　[01](kmf/reading.md#reading-01) · [04](kmf/reading.md#reading-04) · [07](kmf/reading.md#reading-07) · [10](kmf/reading.md#reading-10) · [11](kmf/reading.md#reading-11) · [12](kmf/reading.md#reading-12) · [14](kmf/reading.md#reading-14) · [16](kmf/reading.md#reading-16) · [19](kmf/reading.md#reading-19) · [22](kmf/reading.md#reading-22) · [24](kmf/reading.md#reading-24) · [26](kmf/reading.md#reading-26) · [27](kmf/reading.md#reading-27)
+
+**数学**　[01](kmf/quant.md#quant-01) · [03](kmf/quant.md#quant-03) · [04](kmf/quant.md#quant-04) · [07](kmf/quant.md#quant-07) · [08](kmf/quant.md#quant-08) · [12](kmf/quant.md#quant-12) · [13](kmf/quant.md#quant-13) · [14](kmf/quant.md#quant-14) · [15](kmf/quant.md#quant-15) · [17](kmf/quant.md#quant-17)
+
+</details>
+
+<details>
+<summary>2024 年 · 54 道有该年标注的题</summary>
+
+**填空**　[03](kmf/completion.md#completion-03) · [04](kmf/completion.md#completion-04) · [05](kmf/completion.md#completion-05) · [07](kmf/completion.md#completion-07) · [08](kmf/completion.md#completion-08) · [09](kmf/completion.md#completion-09) · [10](kmf/completion.md#completion-10) · [11](kmf/completion.md#completion-11) · [12](kmf/completion.md#completion-12) · [14](kmf/completion.md#completion-14) · [16](kmf/completion.md#completion-16) · [17](kmf/completion.md#completion-17) · [18](kmf/completion.md#completion-18) · [19](kmf/completion.md#completion-19) · [20](kmf/completion.md#completion-20) · [21](kmf/completion.md#completion-21) · [22](kmf/completion.md#completion-22) · [23](kmf/completion.md#completion-23) · [24](kmf/completion.md#completion-24) · [26](kmf/completion.md#completion-26) · [29](kmf/completion.md#completion-29) · [30](kmf/completion.md#completion-30) · [32](kmf/completion.md#completion-32) · [33](kmf/completion.md#completion-33) · [34](kmf/completion.md#completion-34) · [36](kmf/completion.md#completion-36) · [37](kmf/completion.md#completion-37) · [40](kmf/completion.md#completion-40)
+
+**阅读**　[01](kmf/reading.md#reading-01) · [02](kmf/reading.md#reading-02) · [07](kmf/reading.md#reading-07) · [09](kmf/reading.md#reading-09) · [10](kmf/reading.md#reading-10) · [11](kmf/reading.md#reading-11) · [12](kmf/reading.md#reading-12) · [14](kmf/reading.md#reading-14) · [15](kmf/reading.md#reading-15) · [16](kmf/reading.md#reading-16) · [17](kmf/reading.md#reading-17) · [18](kmf/reading.md#reading-18) · [20](kmf/reading.md#reading-20) · [22](kmf/reading.md#reading-22) · [26](kmf/reading.md#reading-26) · [27](kmf/reading.md#reading-27)
+
+**数学**　[01](kmf/quant.md#quant-01) · [03](kmf/quant.md#quant-03) · [05](kmf/quant.md#quant-05) · [08](kmf/quant.md#quant-08) · [09](kmf/quant.md#quant-09) · [10](kmf/quant.md#quant-10) · [12](kmf/quant.md#quant-12) · [13](kmf/quant.md#quant-13) · [14](kmf/quant.md#quant-14) · [15](kmf/quant.md#quant-15)
+
+</details>
+
+<details>
+<summary>2025 年 · 64 道有该年标注的题</summary>
+
+**填空**　[03](kmf/completion.md#completion-03) · [04](kmf/completion.md#completion-04) · [05](kmf/completion.md#completion-05) · [06](kmf/completion.md#completion-06) · [07](kmf/completion.md#completion-07) · [08](kmf/completion.md#completion-08) · [09](kmf/completion.md#completion-09) · [10](kmf/completion.md#completion-10) · [11](kmf/completion.md#completion-11) · [13](kmf/completion.md#completion-13) · [14](kmf/completion.md#completion-14) · [15](kmf/completion.md#completion-15) · [16](kmf/completion.md#completion-16) · [17](kmf/completion.md#completion-17) · [18](kmf/completion.md#completion-18) · [19](kmf/completion.md#completion-19) · [20](kmf/completion.md#completion-20) · [21](kmf/completion.md#completion-21) · [22](kmf/completion.md#completion-22) · [23](kmf/completion.md#completion-23) · [24](kmf/completion.md#completion-24) · [25](kmf/completion.md#completion-25) · [26](kmf/completion.md#completion-26) · [29](kmf/completion.md#completion-29) · [30](kmf/completion.md#completion-30) · [31](kmf/completion.md#completion-31) · [32](kmf/completion.md#completion-32) · [34](kmf/completion.md#completion-34) · [35](kmf/completion.md#completion-35) · [36](kmf/completion.md#completion-36) · [37](kmf/completion.md#completion-37) · [38](kmf/completion.md#completion-38) · [39](kmf/completion.md#completion-39) · [40](kmf/completion.md#completion-40)
+
+**阅读**　[01](kmf/reading.md#reading-01) · [02](kmf/reading.md#reading-02) · [03](kmf/reading.md#reading-03) · [04](kmf/reading.md#reading-04) · [09](kmf/reading.md#reading-09) · [10](kmf/reading.md#reading-10) · [11](kmf/reading.md#reading-11) · [14](kmf/reading.md#reading-14) · [15](kmf/reading.md#reading-15) · [16](kmf/reading.md#reading-16) · [17](kmf/reading.md#reading-17) · [19](kmf/reading.md#reading-19) · [20](kmf/reading.md#reading-20) · [22](kmf/reading.md#reading-22) · [23](kmf/reading.md#reading-23) · [26](kmf/reading.md#reading-26) · [27](kmf/reading.md#reading-27)
+
+**数学**　[01](kmf/quant.md#quant-01) · [02](kmf/quant.md#quant-02) · [03](kmf/quant.md#quant-03) · [05](kmf/quant.md#quant-05) · [07](kmf/quant.md#quant-07) · [08](kmf/quant.md#quant-08) · [09](kmf/quant.md#quant-09) · [10](kmf/quant.md#quant-10) · [11](kmf/quant.md#quant-11) · [12](kmf/quant.md#quant-12) · [13](kmf/quant.md#quant-13) · [14](kmf/quant.md#quant-14) · [15](kmf/quant.md#quant-15)
+
+</details>
+
+<details>
+<summary>2026 年 · 71 道有该年标注的题</summary>
+
+**填空**　[12](kmf/completion.md#completion-12) · [13](kmf/completion.md#completion-13) · [14](kmf/completion.md#completion-14) · [15](kmf/completion.md#completion-15) · [16](kmf/completion.md#completion-16) · [17](kmf/completion.md#completion-17) · [18](kmf/completion.md#completion-18) · [19](kmf/completion.md#completion-19) · [20](kmf/completion.md#completion-20) · [21](kmf/completion.md#completion-21) · [22](kmf/completion.md#completion-22) · [23](kmf/completion.md#completion-23) · [24](kmf/completion.md#completion-24) · [25](kmf/completion.md#completion-25) · [26](kmf/completion.md#completion-26) · [27](kmf/completion.md#completion-27) · [28](kmf/completion.md#completion-28) · [29](kmf/completion.md#completion-29) · [30](kmf/completion.md#completion-30) · [31](kmf/completion.md#completion-31) · [32](kmf/completion.md#completion-32) · [33](kmf/completion.md#completion-33) · [34](kmf/completion.md#completion-34) · [35](kmf/completion.md#completion-35) · [36](kmf/completion.md#completion-36) · [37](kmf/completion.md#completion-37) · [38](kmf/completion.md#completion-38) · [39](kmf/completion.md#completion-39) · [40](kmf/completion.md#completion-40)
+
+**阅读**　[04](kmf/reading.md#reading-04) · [05](kmf/reading.md#reading-05) · [06](kmf/reading.md#reading-06) · [07](kmf/reading.md#reading-07) · [08](kmf/reading.md#reading-08) · [09](kmf/reading.md#reading-09) · [10](kmf/reading.md#reading-10) · [11](kmf/reading.md#reading-11) · [12](kmf/reading.md#reading-12) · [13](kmf/reading.md#reading-13) · [14](kmf/reading.md#reading-14) · [15](kmf/reading.md#reading-15) · [16](kmf/reading.md#reading-16) · [17](kmf/reading.md#reading-17) · [18](kmf/reading.md#reading-18) · [19](kmf/reading.md#reading-19) · [20](kmf/reading.md#reading-20) · [21](kmf/reading.md#reading-21) · [22](kmf/reading.md#reading-22) · [23](kmf/reading.md#reading-23) · [24](kmf/reading.md#reading-24) · [25](kmf/reading.md#reading-25) · [26](kmf/reading.md#reading-26) · [27](kmf/reading.md#reading-27)
+
+**数学**　[01](kmf/quant.md#quant-01) · [02](kmf/quant.md#quant-02) · [03](kmf/quant.md#quant-03) · [04](kmf/quant.md#quant-04) · [05](kmf/quant.md#quant-05) · [06](kmf/quant.md#quant-06) · [07](kmf/quant.md#quant-07) · [08](kmf/quant.md#quant-08) · [09](kmf/quant.md#quant-09) · [10](kmf/quant.md#quant-10) · [11](kmf/quant.md#quant-11) · [12](kmf/quant.md#quant-12) · [13](kmf/quant.md#quant-13) · [14](kmf/quant.md#quant-14) · [15](kmf/quant.md#quant-15) · [16](kmf/quant.md#quant-16) · [17](kmf/quant.md#quant-17) · [18](kmf/quant.md#quant-18)
+
+</details>
+
+数学题图已嵌入题目，也可单独查看。[01](kmf/figures/quant-01.png) · [06](kmf/figures/quant-06.png) · [07](kmf/figures/quant-07.png) · [11](kmf/figures/quant-11.png) · [12](kmf/figures/quant-12.png) · [13](kmf/figures/quant-13.png) · [17](kmf/figures/quant-17.png) · [18](kmf/figures/quant-18.png)
+
+<details>
+<summary>考满分机构例题与解析 · 90 张原图</summary>
+
+点击日期查看原文。时间对应文章所述范围，截图用于查看示例，部分只展示题目或解析的一部分。
+
+| 来源时间 | 填空 | 阅读 | 数学 | 写作 |
+| --- | --- | --- | --- | --- |
+| [2022-04](https://course.kmf.com/article/634/36/1) | [题图](kmf/samples/2022-04-tc-question.png) · [解析图](kmf/samples/2022-04-tc-notes.png) | [题图](kmf/samples/2022-04-rc-question.png) · [解析图](kmf/samples/2022-04-rc-notes.png) | [题图](kmf/samples/2022-04-qr-question.png) · [解析图](kmf/samples/2022-04-qr-notes.png) | [题图](kmf/samples/2022-04-aw-question.png) · [解析图](kmf/samples/2022-04-aw-notes.png) |
+| [2023](https://course.kmf.com/article/792/55/0) | [题图](kmf/samples/2023-tc-question.webp) · [解析图](kmf/samples/2023-tc-notes.webp) | [题图](kmf/samples/2023-rc-question.webp) · [解析图](kmf/samples/2023-rc-notes.webp) | [题图](kmf/samples/2023-qr-question.webp) · [解析图](kmf/samples/2023-qr-notes.webp) | [题图](kmf/samples/2023-aw-question.webp) · [解析图](kmf/samples/2023-aw-notes.webp) |
+| [2024-01](https://course.kmf.com/article/793/55/0) | [题图](kmf/samples/2024-01-tc-question.webp) · [解析图](kmf/samples/2024-01-tc-notes.webp) | [题图](kmf/samples/2024-01-rc-question.webp) · [解析图](kmf/samples/2024-01-rc-notes.webp) | [题图](kmf/samples/2024-01-qr-question.webp) · [解析图](kmf/samples/2024-01-qr-notes.webp) | [题图](kmf/samples/2024-01-aw-question.webp) · [解析图](kmf/samples/2024-01-aw-notes.webp) |
+| [2024-02](https://course.kmf.com/article/794/55/0) | [题图](kmf/samples/2024-02-tc-question.webp) · [解析图](kmf/samples/2024-02-tc-notes.webp) | [题图](kmf/samples/2024-02-rc-question.webp) · [解析图](kmf/samples/2024-02-rc-notes.webp) | [题图](kmf/samples/2024-02-qr-question.webp) · [解析图](kmf/samples/2024-02-qr-notes.webp) | — |
+| [2024-04](https://course.kmf.com/article/796/55/0) | [题图](kmf/samples/2024-04-tc-question.webp) · [解析图](kmf/samples/2024-04-tc-notes.webp) | [题图](kmf/samples/2024-04-rc-question.webp) · [解析图](kmf/samples/2024-04-rc-notes.webp) | [题图](kmf/samples/2024-04-qr-question.webp) · [解析图](kmf/samples/2024-04-qr-notes.webp) | [题图](kmf/samples/2024-04-aw-question.webp) · [解析图](kmf/samples/2024-04-aw-notes.webp) |
+| [2024 年 1 至 5 月](https://course.kmf.com/article/791/55/0) | [题图](kmf/samples/2024-01-05-tc-question.webp) · [解析图](kmf/samples/2024-01-05-tc-notes.webp) | [题图](kmf/samples/2024-01-05-rc-question.webp) · [解析图](kmf/samples/2024-01-05-rc-notes.webp) | [题图](kmf/samples/2024-01-05-qr-question.webp) · [解析图](kmf/samples/2024-01-05-qr-notes.webp) | [题图](kmf/samples/2024-01-05-aw-question.webp) · [解析图](kmf/samples/2024-01-05-aw-notes.webp) |
+| [2024-06](https://course.kmf.com/article/962/55/0) | [题图](kmf/samples/2024-06-tc-question.webp) · [解析图](kmf/samples/2024-06-tc-notes.webp) | [题图](kmf/samples/2024-06-rc-question.webp) · [解析图](kmf/samples/2024-06-rc-notes.webp) | [题图](kmf/samples/2024-06-qr-question.webp) · [解析图](kmf/samples/2024-06-qr-notes.webp) | — |
+| [2024-08](https://course.kmf.com/article/982/55/0) | [题图](kmf/samples/2024-08-tc-question.webp) · [解析图](kmf/samples/2024-08-tc-notes.webp) | [题图](kmf/samples/2024-08-rc-question.webp) · [解析图](kmf/samples/2024-08-rc-notes.webp) | [题图](kmf/samples/2024-08-qr-question.webp) · [解析图](kmf/samples/2024-08-qr-notes.webp) | [题图](kmf/samples/2024-08-aw-question.webp) |
+| [2024-09](https://course.kmf.com/article/1001/55/0) | [题图](kmf/samples/2024-09-tc-question.webp) · [解析图](kmf/samples/2024-09-tc-notes.webp) | [题图](kmf/samples/2024-09-rc-question.webp) · [解析图](kmf/samples/2024-09-rc-notes.webp) | [题图](kmf/samples/2024-09-qr-question.webp) · [解析图](kmf/samples/2024-09-qr-notes.webp) | [题图](kmf/samples/2024-09-aw-question.webp) · [解析图](kmf/samples/2024-09-aw-notes.webp) |
+| [2025-01](https://course.kmf.com/article/1029/55/0) | [题图](kmf/samples/2025-01-tc-question.webp) · [解析图](kmf/samples/2025-01-tc-notes.webp) | [题图](kmf/samples/2025-01-rc-question.webp) · [解析图](kmf/samples/2025-01-rc-notes.webp) | [题图](kmf/samples/2025-01-qr-question.webp) · [解析图](kmf/samples/2025-01-qr-notes.webp) | [题图](kmf/samples/2025-01-aw-question.webp) · [解析图](kmf/samples/2025-01-aw-notes.webp) |
+| [2025-03](https://gre.kmf.com/article/detail/1039/28/0) | [题图](kmf/samples/2025-03-tc-question.webp) · [解析图](kmf/samples/2025-03-tc-notes.webp) | [题图](kmf/samples/2025-03-rc-question.webp) · [解析图](kmf/samples/2025-03-rc-notes.webp) | [题图](kmf/samples/2025-03-qr-question.webp) · [解析图](kmf/samples/2025-03-qr-notes.webp) | [题图](kmf/samples/2025-03-aw-question.webp) · [解析图](kmf/samples/2025-03-aw-notes.webp) |
+| [2025-08](https://course.kmf.com/article/1060/36/1) | [题图](kmf/samples/2025-08-tc-question.webp) · [解析图](kmf/samples/2025-08-tc-notes.webp) | [题图](kmf/samples/2025-08-rc-question.webp) · [解析图](kmf/samples/2025-08-rc-notes.webp) | [题图](kmf/samples/2025-08-qr-question.webp) | [题图](kmf/samples/2025-08-aw-question.webp) · [解析图](kmf/samples/2025-08-aw-notes.webp) |
+
+</details>
+
+### GRE 专项练习
+
+[Issue 写作 159 条](issue/README.md) · [原始 JSONL](issue/issue-pool.jsonl) · [2023 年写作 PDF](issue/issue-2023.pdf) · [ETS 官方题池](https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing/issue.html)
+
+写作题来自 [Zack-evo](https://github.com/Zack-evo/gre-issue-practice) 与 [wdsheng999](https://github.com/wdsheng999/gre_preparation)，两个版本可能重叠。
+
+[往月题库](community/past.html) 有 4,030 条记录，包括填空 1,699、数学 1,317、阅读 1,014，按来源题号去重后为 3,236 个题号。[高频题库](community/frequent.html) 有 1,187 条记录，其中 289 条无单题出处。两库来自 [wenzikang1](https://github.com/wenzikang1/gre-exercise-web)。下载 HTML 后用浏览器打开，进度保存在当前浏览器。
+
+[按年月查题 CSV](community/by-date.csv) 收录两库中 1,879 条有年份的题号，2024 年 931 条，2025 年 948 条。复制题组名到对应练习页搜索，再查组内题号。题组月份和实考日期可能不同。
+
+**补充阅读**　[xiaozhima1122/GREreading](https://github.com/xiaozhima1122/GREreading) 的高宇琪阅读分册。PDF 修改于 2023 年 3 月，原题年份待确认。按 Passage 编号选读，未计入近五年实考场次。
+
+[001–010](reading-collection/part-01.pdf) · [011–020](reading-collection/part-02.pdf) · [021–030](reading-collection/part-03.pdf) · [031–040](reading-collection/part-04.pdf) · [041–050](reading-collection/part-05.pdf) · [051–060](reading-collection/part-06.pdf) · [061–070](reading-collection/part-07.pdf) · [071–080](reading-collection/part-08.pdf) · [081–090](reading-collection/part-09.pdf) · [091–100](reading-collection/part-10.pdf) · [101–110](reading-collection/part-11.pdf)
+
+[机构网页 17 条](online.md) · [资料和校验值](downloads.csv) · [原有 GitHub 文件来源](sources.csv)
+
+[历史资料筛选记录](../README.md#来源与校验)
