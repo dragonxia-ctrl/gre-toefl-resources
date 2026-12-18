@@ -29,6 +29,8 @@ kmf/figures/quant-12.png,9626,e43d2f8312fd416911206baa99723f6cc95f3bff70aaa39e84
 kmf/figures/quant-13.png,22582,b9bbc485faabb63b82bce1c8d0ea24d142a4e7d806466350483fa672d1238dc3,原件,https://img.kmf.com/kaomanfen/img/gre/9992d2cdd36c8c5b4683fda83ea4f6b9.png,
 kmf/figures/quant-17.png,62645,03a3e6da6ee4d4e908c37e2b9938bc41f32f029d60b5d4da38e81af2ee52bd33,原件,https://img.kmf.com/kaomanfen/img/gre/22c141860b27f926ac687a14af4a97c1.png,
 kmf/figures/quant-18.png,40957,6a58ba8c43c144242a1c55672bf90b7975dbaae0ca5c3b3a77f990a41967a156,原件,https://img.kmf.com/kaomanfen/img/gre/b8a8703c533deef61df2933a7aacdc78.png,
+kmf/math-review.md,6944,f5514ded927b55267407b1ccb9cb62bf59f0ed8519f239bcc4cbdb5823ee2ef0,网页索引与练习整理,kmf/math-sources.csv,
+kmf/math-sources.csv,1321,bf83ccb54ca8504d759f0657b48ea1528583484ac39e794089d72cd11f6789b7,网页校验表,各行原网页,
 kmf/quant.md,10308,caa5e9f9232c8f605dc18eaa70f10794cf1cae9ae18c4ae32e67a10f7ab599a9,网页正文整理,kmf/sources.csv,
 kmf/reading.md,44306,3f02c26cec41718118204d620fe97ec18ecd2cb52cdfd82de92b23a0c5a66a82,网页正文整理,kmf/sources.csv,
 kmf/samples/2022-04-aw-notes.png,54440,1100bbc714a2e942c7abfd13fb17e3281a38cfbecf0f03d8c89f227f718c0372,原件,https://image.kmf.com/yunying-image/b2/37/b23797f76f88922f46b88260c68a4739.png,
@@ -157,3 +159,6 @@ recalls-2025/2025-03-set-03.pdf,4331304,9f6bc1f9a562f39203bdeff9b3337333fb1452a4
 recalls-2025/2025-03-set-04.pdf,4869802,24eed8e87136de7d3ea0ab1550f04284f35b3e1080bcdadfec6951336cab0fa5,原件,https://github.com/agcccompiler/GRE/blob/bc42f513daa5267dd8f70656a5937b23c87689e1/2025%E5%B9%B43%E6%9C%88%E4%BB%BD%E7%9C%9F%E9%A2%98%E3%80%905%E5%A5%97%E3%80%91/3%E6%9C%88%E7%AC%AC%E5%9B%9B%E5%A5%97.pdf,71404c03df0aace21af7e480cc5bb952ba9f5641
 recalls-2025/2025-03-set-05.pdf,3090997,203eaec00d2f78a72eefd30fad8f1da0dfc517472cf488629cd26eef063ab221,原件,https://github.com/agcccompiler/GRE/blob/bc42f513daa5267dd8f70656a5937b23c87689e1/2025%E5%B9%B43%E6%9C%88%E4%BB%BD%E7%9C%9F%E9%A2%98%E3%80%905%E5%A5%97%E3%80%91/3%E6%9C%88%E7%AC%AC%E4%BA%94%E5%A5%97.pdf,1153c25ac676dc2beb8990a35cf774822f7356ab
 recalls-2025/2025-04-set-01.pdf,4721159,c9635840c615b5678be353d3da35886e59b69eb8b531135f970e8c61cb1fd496,原件,https://github.com/agcccompiler/GRE/blob/bc42f513daa5267dd8f70656a5937b23c87689e1/2025%E5%B9%B44%E6%9C%88%E4%BB%BD%E7%9C%9F%E9%A2%98%E3%80%901%E5%A5%97%E3%80%91/4%E6%9C%881%E5%A5%97.pdf,a10077cbd5d1f55c2ee2c48a07fa229cc6eafd19
+verbal/README.md,42574,a94db0ad083281e8e2425fbebf4a25fc336bae49e5235593b91586af7b181f25,网页索引与练习整理,verbal/sources.csv,
+verbal/pairs.csv,27117,41498e6850eaecb6df6bd508933bf4eff9c9a8c21f0570af924fcc1b6b37c90f,网页索引与练习整理,verbal/sources.csv,
+verbal/sources.csv,12255,1b87f056a85c150d168e7c4f09a03f6340099c5ad35f8f2c0858722c8400ca63,网页校验表,各行原网页,
