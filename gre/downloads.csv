@@ -162,3 +162,11 @@ recalls-2025/2025-04-set-01.pdf,4721159,c9635840c615b5678be353d3da35886e59b69eb8
 verbal/README.md,42574,a94db0ad083281e8e2425fbebf4a25fc336bae49e5235593b91586af7b181f25,网页索引与练习整理,verbal/sources.csv,
 verbal/pairs.csv,27117,41498e6850eaecb6df6bd508933bf4eff9c9a8c21f0570af924fcc1b6b37c90f,网页索引与练习整理,verbal/sources.csv,
 verbal/sources.csv,12255,1b87f056a85c150d168e7c4f09a03f6340099c5ad35f8f2c0858722c8400ca63,网页校验表,各行原网页,
+recall-vocab/LICENSE,1080,538221a6f9cab39215fc8ab84ea44a5f04ebd962d3ff3a7df7bf603c4738dcd8,GitHub 原件,https://github.com/JiaL12/gre-recall/blob/38022579e4a53ce949c92aafdad85882f7e3a255/LICENSE,1f6a555cb8fb8cb6422194d21c170cd593f4eaab
+recall-vocab/words.json,1106086,1440f6d2a08982bfa29c867b05e52693f42267a7beb6edba93cb1c13caae6fc9,GitHub 原件,https://github.com/JiaL12/gre-recall/blob/38022579e4a53ce949c92aafdad85882f7e3a255/public/words.json,b147e87217196387be4b57ac75ed675def60b74c
+ETS-2026/bulletin.pdf,842796,f8490a5831c1e830a8908916547e98190148c174e463e889ceae9f8dc1756a13,ETS 官方原件,https://www.ets.org/pdfs/gre/gre-info-bulletin.pdf,
+ETS-2026/percentiles.pdf,161484,66c2e88217fc27d3c52665e2e1cccbe1cbdb33111b2359a86275b2b13c9d8e2f,ETS 官方原件,https://www.ets.org/pdfs/gre/gre-guide-table-1a.pdf,
+ETS-2026/score-guide.pdf,335799,ad4380aaff697ec07b87bc07e4d32c44af2fdeda11677c4e5548213044cb2f44,ETS 官方原件,https://www.ets.org/pdfs/gre/interpreting-gre-scores.pdf,
+recall-vocab/vocabulary.csv,720028,4d62b79c6279c258ed79df39687ce2ee614f8c5a796a8b66ea57732d264b4d8c,按字母排序的词表,recall-vocab/words.json,
+kmf/practice.md,11875,c149ffc8a210c3944a3505b4a30bfdd1742febe0a0ffef9d6e91b07cb068415a,网页题目改写与解法,kmf/practice-sources.csv,
+kmf/practice-sources.csv,6041,e45544a403984cf43d7e867c6629fbeac9e9502ed88a29358e806de8e8d7887e,网页校验表,各行原网页,

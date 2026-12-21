@@ -2,11 +2,13 @@
 
 [返回总目录](../README.md)
 
-[官方练习](#toefl-官方练习) · [历年季报](#toefl-历年季报) · [按日期查回忆题](by-date/README.md) · [离线回顾](#toefl-历年回忆题) · [专项练习](#toefl-专项练习) · [按题号选音视频](#toefl-音视频)
+[官方练习](#toefl-官方练习) · [社区模拟题](#toefl-社区模拟题) · [历年季报](#toefl-历年季报) · [按日期查回忆题](by-date/README.md) · [离线回顾](#toefl-历年回忆题) · [专项练习](#toefl-专项练习) · [按题号选音视频](#toefl-音视频)
 
 ### TOEFL 官方练习
 
-[ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。7 份 PDF 与本次从官网获取的文件 SHA256 一致。
+[ETS 新版考试概览](ETS-2026/overview.pdf)（2026 年版，28 页）含[阅读](ETS-2026/overview.pdf#page=5)、[听力](ETS-2026/overview.pdf#page=8)、[写作](ETS-2026/overview.pdf#page=13)和[口语](ETS-2026/overview.pdf#page=17)样题，第 21 页起介绍计分及评分标准。报名、证件和成绩寄送见 [2026–27 考生手册](ETS-2026/bulletin.pdf)（17 页）。
+
+[ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。7 份练习卷此前已与 ETS 官网文件核对 SHA256。
 
 | 试卷 PDF | 配套音视频 | 阅读答案页 | 听力答案页 | 写作答案页 |
 | --- | --- | --- | --- | --- |
@@ -22,6 +24,12 @@
 
 原卷来自 [thomasguo42](https://github.com/thomasguo42/TOEFL)，媒体来自 [aayushapache-oss](https://github.com/aayushapache-oss/toefl)，评分标准来自 [TST Prep](https://github.com/TSTPrep/toefl-2026)。
 
+### TOEFL 社区模拟题
+
+[第 1 套](fluova/pilot-01.md) · [第 2 套](fluova/practice-02.md) · [第 3 套](fluova/practice-03.md) · [第 4 套](fluova/practice-04.md) · [第 5 套](fluova/practice-05.md)
+
+[Fluova contributors](https://github.com/emrecpn/fluova) 按 2026 年题型编写，5 套均含四科，独立于上面的 ETS 练习。阅读和听力按第一模块答对的选择题数选第二模块，展开可查答案和英文解析。离线版提供听力和跟读脚本，无配套录音。每套页首附原始 JSON，改编版沿用 [CC BY-SA 4.0](fluova/LICENSE.md)。
+
 ### TOEFL 历年季报
 
 [菁英国际](https://www.elite-center.com.tw/toefl-tpo) 的 19 份季报共 237 页，包含话题、回忆题和考情统计。各期详略不一，2026 年第二、三季度以考情分析为主。旧版题目适合做单项练习。
@@ -36,14 +44,16 @@
 
 ### TOEFL 历年回忆题
 
-[按 234 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
+[2026 年 12 月 20 日上午场](recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。原文未列阅读和听力题目。[2025 学术讨论](by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](by-date/discussion-sources.csv)回查。
 
-日期索引整合下列单日回顾和 [351 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
+[按 235 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
 
-**原有 96 份离线回顾**　从 [新东方](https://toefl.xdf.cn/202301/12753698.html) 的 231 篇网页和 [TestDaily 在去模考发布的 31 篇回顾](https://qumokao.com/article/toefl-105135) 提取正文，整理为 96 份 Markdown。每份附原文链接，[来源表](recalls/sources.csv) 保留网页标题及校验值。部分阅读、听力资料只有话题摘要，文中未包含原网页图片。2025 年 6 月 14 日和 2026 年 8 月 19 日两篇的题名与正文日期有冲突，已标注。
+日期索引整合下列单日回顾和 [352 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
+
+**97 份离线回顾**　其中 96 份从 [新东方](https://toefl.xdf.cn/202301/12753698.html) 的 231 篇网页和 [TestDaily 在去模考发布的 31 篇回顾](https://qumokao.com/article/toefl-105135) 提取正文，另有 1 份按 [TestDaily 12 月 20 日考后回顾](https://www.testdaily.cn/105157/)改写。每份附原文链接，[来源表](recalls/sources.csv) 保留网页标题及校验值。部分阅读、听力资料只有话题摘要，文中未包含原网页图片。2025 年 6 月 14 日和 2026 年 8 月 19 日两篇的题名与正文日期有冲突，已标注。
 
 <details>
-<summary>2026 年 · 14 份</summary>
+<summary>2026 年 · 15 份</summary>
 
 | 日期或专题 | 来源 | 收录内容 |
 | --- | --- | --- |
@@ -60,6 +70,7 @@
 | [2026-11 月度回顾](recalls/2026/2026-11-td.md) | TestDaily | 口语与写作 |
 | [2026-12-06](recalls/2026/2026-12-06-td.md) | TestDaily | 考情回顾 |
 | [2026-12-12](recalls/2026/2026-12-12-td.md) | TestDaily | 考情回顾 |
+| [2026-12-20](recalls/2026/2026-12-20-td.md) | TestDaily | 口语与写作 |
 | [2026 年口语与写作专题](recalls/2026/2026-topics-td.md) | TestDaily | 口语与写作 |
 
 </details>
@@ -215,7 +226,7 @@
 
 **旧版写作**　[2023 年 ETS 写作练习](practice-2023/ETS-writing.pdf) · [学术讨论模考](practice-2023/academic-discussion.pdf) · [来源仓库](https://github.com/little612pea/TOEFL-Learning)
 
-[机构网页 77 条](online.md) · [资料和校验值](downloads.csv) · [原有 GitHub 文件来源](sources.csv)
+[机构网页 77 条](online.md) · [资料和校验值](downloads.csv) · [GitHub 文件来源](sources.csv)
 
 ### TOEFL 音视频
 

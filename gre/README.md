@@ -6,6 +6,8 @@
 
 ### GRE 官方练习
 
+**2026–27 考试与成绩**　[ETS 考生手册](ETS-2026/bulletin.pdf)（19 页）含报名与考试日要求。[成绩解读](ETS-2026/score-guide.pdf)（2 页）列出各专业方向的平均分。[百分位表](ETS-2026/percentiles.pdf#page=2)（2 页）可按语文、数学和写作分数查百分位，统计样本来自 2022 年 7 月至 2025 年 6 月。
+
 先看 [短版题型样例](ETS-2023/shorter-sample.pdf)，再分科练习。以下是 [ETS 公开的 2023 版纸笔和大字版材料](https://www.ets.org/gre/test-takers/general-test/prepare/test-prep-accessible-formats.html)。题量和计时按卷内说明，机考练习可用 [POWERPREP](https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html)。
 
 | 大字版 | 写作 | 语文 | 数学 | 核对答案 |
@@ -27,6 +29,8 @@
 | 4 月 · 1 份 | [第 01 套](recalls-2025/2025-04-set-01.pdf) |
 
 ### GRE 历年回忆题
+
+**2025 至 2026 年数学**　[31 题与解法](kmf/practice.md)包括 29 道比较题和 2 道改为填数的练习。可按[代数](kmf/practice.md#代数与不等式)、[数列](kmf/practice.md#整数与数列)、[统计与概率](kmf/practice.md#统计与概率)、[几何与应用](kmf/practice.md#几何与应用)选题。[来源表](kmf/practice-sources.csv)列出考满分的机经和新题标注，同题可有多个月份。
 
 **按套查语文**　[TestDaily 回顾与自测](verbal/README.md) 收录 2022 年的 26 篇解析及 2023 至 2025 年发布的 65 篇改革后分套回顾。可练习 56 道去重后的首题词义提示，或按[套号和题号查 450 条选项配对](verbal/pairs.csv)。[来源表](verbal/sources.csv) 区分场次与文章发布日期。
 
@@ -117,6 +121,8 @@
 
 ### GRE 专项练习
 
+**词汇**　[按字母排序的 3,291 个词条](recall-vocab/vocabulary.csv)含音标、双语释义和例句，下载后可在表格中隐藏释义列自测。[原始 JSON](recall-vocab/words.json)来自 [GRE Recall](https://github.com/JiaL12/gre-recall) 2026 年版本，保留[上游许可](recall-vocab/LICENSE)。词条编号对应原始数据，释义与例句未经逐条审订。
+
 [Issue 写作 159 条](issue/README.md) · [原始 JSONL](issue/issue-pool.jsonl) · [2023 年写作 PDF](issue/issue-2023.pdf) · [ETS 官方题池](https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing/issue.html)
 
 写作题来自 [Zack-evo](https://github.com/Zack-evo/gre-issue-practice) 与 [wdsheng999](https://github.com/wdsheng999/gre_preparation)，两个版本可能重叠。
@@ -129,6 +135,6 @@
 
 [001–010](reading-collection/part-01.pdf) · [011–020](reading-collection/part-02.pdf) · [021–030](reading-collection/part-03.pdf) · [031–040](reading-collection/part-04.pdf) · [041–050](reading-collection/part-05.pdf) · [051–060](reading-collection/part-06.pdf) · [061–070](reading-collection/part-07.pdf) · [071–080](reading-collection/part-08.pdf) · [081–090](reading-collection/part-09.pdf) · [091–100](reading-collection/part-10.pdf) · [101–110](reading-collection/part-11.pdf)
 
-[机构网页 17 条](online.md) · [资料和校验值](downloads.csv) · [原有 GitHub 文件来源](sources.csv)
+[机构网页 17 条](online.md) · [资料和校验值](downloads.csv) · [GitHub 文件来源](sources.csv)
 
 [历史资料筛选记录](../README.md#来源与校验)

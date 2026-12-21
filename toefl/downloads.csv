@@ -331,9 +331,9 @@ awesome-toefl/writing/academic-discussion.md,11316,7c7587a3e14aab92be2474897fa33
 awesome-toefl/writing/email.md,8366,04b67831b05b2bed6c14fb8c3c8abb70cb0e004de5395460e2d2574ce51ac6b5,原件,https://github.com/WonderfulClaire/awesome-toefl/blob/c106b8d32a35c4f3340daa678defc63641e75af0/bank/writing/email.md,d1d40a2f0774ec18ec76e73e8f576e4e5a85d5bd
 by-date/2021-12-22.md,1288,76b38561d08cdcbe494c6b5a1b7e5f9d78b250af6b88126185980ae5c50f9bfb,网页索引与练习整理,by-date/sources.csv,
 by-date/2024-09-speaking.pdf,132448,424e9c416e75b337ed918738b6f97fe20b172724206a758cbabb2dd792e4e4a5,原件,https://www.joyboom.com/static/upload/file/20240926/1727349992393545.pdf,
-by-date/README.md,35903,1b59faa3a4cbc7a49f909428bdf5334bfcd72ff9b41a99682606f3fbc81f2613,网页索引与练习整理,by-date/sources.csv,
+by-date/README.md,38497,7643cee09f9cedde0c4f0ecd4d60c11d575f76e50264571c673c5f4f769431a5,网页索引与练习整理,by-date/sources.csv,
 by-date/email.md,6751,54d107c5a62ae9981122e758070a071bba20fcb8d92ba4914ad81b2aa86f208e,网页索引与练习整理,by-date/sources.csv,
-by-date/sources.csv,48844,867b7ea425aad57c1f38fd17f5affc5b23bb45bf21306a3d18e9e90e0c34fc07,网页校验表,各行原网页,
+by-date/sources.csv,49004,0982d03bd022a360f5081ccd4bc369a93430522a47cd043534cca556a04b9179,网页校验表,各行原网页,
 by-date/talk.md,8595,d479e12b52931903650b78e20d541cc302528e4d93873fa9a3660e07757993c6,网页索引与练习整理,by-date/sources.csv,
 elite/2022-Q1.pdf,778036,288217ea0c09e818647c655e1848b31d94dc2bf5da1e1fbc4ca041ba5686fe7b,原件,https://www.elite-center.com.tw/files/2022%20TOEFL%20iBT%E7%9C%9F%E9%A1%8C%E5%AD%A3%E5%A0%B1_%E7%AC%AC%E4%B8%80%E5%AD%A3.pdf,
 elite/2022-Q2.pdf,790920,5d38c11e1e1c59a535852bd3271884d9f30b05f4ade5742bf206514ffc54f703,原件,https://www.elite-center.com.tw/files/2022%20TOEFL%20iBT%E7%9C%9F%E9%A1%8C%E5%AD%A3%E5%A0%B1_%E7%AC%AC%E4%BA%8C%E5%AD%A3.pdf,
@@ -452,3 +452,20 @@ recalls/2026/2026-11-td.md,20356,35f0d43d019eed7c9185ef8ceb0933b62606629370f835b
 recalls/2026/2026-12-06-td.md,5094,11fb2043f37ece775fb4ffeda5a9f7073cb185f3727a26f10cf464bd1caf1fc3,网页正文整理,recalls/sources.csv,
 recalls/2026/2026-12-12-td.md,6122,93b98974748a1f4adc117aedaf1c07a814375bd7d05ab723f03b47601ca4d95a,网页正文整理,recalls/sources.csv,
 recalls/2026/2026-topics-td.md,15849,28b440ca6fa3d4ccfb42bafde2267406583a4d977951e61c11745135f7c6f87d,网页正文整理,recalls/sources.csv,
+fluova/LICENSE.md,745,59ab82c238e3b26cbacffd0787326e93da45a036864dde5a8c952dc19bf964fc,GitHub 原件,https://github.com/emrecpn/fluova/blob/693d42add036d5e6903e3089c99d948a0c832503/content/LICENSE.md,d5dca450fd188930f6e7722e6644404b24b79e3a
+fluova/pilot-01.json,96121,c6af949172b357dd8f73b0e6b6846527da2c463ce47bee3d7d7f740c95face07,GitHub 原件,https://github.com/emrecpn/fluova/blob/693d42add036d5e6903e3089c99d948a0c832503/content/tests/pilot-01.json,b5172d577324756a19d908ce2a27ac03e5331dc8
+fluova/practice-02.json,105480,d358f85dd2fc9be350c2673fc542412509e6d5bf03f6753324c55976f637017b,GitHub 原件,https://github.com/emrecpn/fluova/blob/693d42add036d5e6903e3089c99d948a0c832503/content/tests/practice-02.json,b768dcf038ee451ff8c70e1fac46670d1eb77fb7
+fluova/practice-03.json,126370,404d6f77a5daa9acc8e3f3e62294756a44ca501f4cdc0edbc7445d8903f3a143,GitHub 原件,https://github.com/emrecpn/fluova/blob/693d42add036d5e6903e3089c99d948a0c832503/content/tests/practice-03.json,6887946a96630f53c674f5ac51c872eacbd69d26
+fluova/practice-04.json,136142,7dc473637bd288964c5ae75b07aece676262be8a7c9f1c8bcf939b2f0cbf1435,GitHub 原件,https://github.com/emrecpn/fluova/blob/693d42add036d5e6903e3089c99d948a0c832503/content/tests/practice-04.json,2c522ff13e7cc00f01e9fed440e450ef65728c34
+fluova/practice-05.json,127089,c16026ba92d5ddad8d4e29a339d606dcffe3e76372ff7e95a72cc231df9f5152,GitHub 原件,https://github.com/emrecpn/fluova/blob/693d42add036d5e6903e3089c99d948a0c832503/content/tests/practice-05.json,38ca31e0c0331d5ee501474fb9480350d191319b
+ETS-2026/bulletin.pdf,1043791,82a6a5dc7e3e832cbf47fc2329c60775f5f561c5a23e74913662756905222042,ETS 官方原件,https://www.ets.org/pdfs/toefl/toefl-ibt-bulletin.pdf,
+ETS-2026/overview.pdf,20834764,ce5e0eef3ea47b9964b0b1b034e96fa3b2aa0681347f17b381196cb0661249f0,ETS 官方原件,https://www.ets.org/content/dam/ets-org/pdfs/toefl/toefl-ibt-test-overview.pdf,
+by-date/discussion-sources.csv,3281,357d123fa7d1589b588b85c6c24488c9a9a2488304878fe4691917bba1f97eba,网页校验表,各行原网页,
+recalls/sources.csv,54072,48d1f1be7c9c83cf5c0eee20370aa71193a59f39961fbef7db2923d533937909,网页校验表,各行原网页,
+by-date/discussion.md,9226,0955e76fa2bf3f51485efb93193de0c1ebdce377e6e359d27e05299e9eeb1957,按主题改写,by-date/discussion-sources.csv,
+recalls/2026/2026-12-20-td.md,2614,effe597ef819213989c259d7331008e38cfe59aaa0ee0a7c1f5fa77e77eec978,网页改写与练习,recalls/sources.csv,
+fluova/practice-02.md,62367,e79884b156ad08cac5058dd6338ed92bdabfeaef96871966138d05673d2411ec,社区模拟练习 · CC BY-SA 4.0,fluova/practice-02.json,
+fluova/pilot-01.md,60920,45ad35968daa283b63627a69aee1923914fc6f5bf40fa585061e7c2a45e48df6,社区模拟练习 · CC BY-SA 4.0,fluova/pilot-01.json,
+fluova/practice-05.md,70860,d309c1147ecb4b8c284264cdb903687bd65a7b16b208cdbb0e64d7ec29a743fa,社区模拟练习 · CC BY-SA 4.0,fluova/practice-05.json,
+fluova/practice-03.md,71122,357f89c6b1ff5c599313ab738e2b25105750f01b4e2778de1d132dc103f3e2ef,社区模拟练习 · CC BY-SA 4.0,fluova/practice-03.json,
+fluova/practice-04.md,73698,6a5efcd9336bb5730cf1843606fac4f9795ecd859c710898e097756c02d64465,社区模拟练习 · CC BY-SA 4.0,fluova/practice-04.json,
