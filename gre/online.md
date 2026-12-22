@@ -12,7 +12,9 @@
 - [2025-10 · 考满分 · 考情与机经](https://course.kmf.com/article/1089/36/0)
 - [2025-09 · 考满分 · 考情与机经](https://course.kmf.com/article/1090/36/1)
 - [2025-08 · 考满分 · 考情与机经](https://course.kmf.com/article/1060/36/1)
+- [2025-03 · GRE必考题 · 回忆题第 1、2 套领取说明](https://www.becauseprep.com/news/857)
 - [2025-03 · 考满分 · 考情与机经](https://gre.kmf.com/article/detail/1039/28/0)
+- [2025-01 · GRE必考题 · 回忆题第 1 套领取说明](https://www.becauseprep.com/news/839)
 - [2025-01 · 考满分 · 考情与机经](https://course.kmf.com/article/1029/55/0)
 
 ## 2024

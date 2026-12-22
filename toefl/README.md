@@ -8,6 +8,8 @@
 
 [ETS 新版考试概览](ETS-2026/overview.pdf)（2026 年版，28 页）含[阅读](ETS-2026/overview.pdf#page=5)、[听力](ETS-2026/overview.pdf#page=8)、[写作](ETS-2026/overview.pdf#page=13)和[口语](ETS-2026/overview.pdf#page=17)样题，第 21 页起介绍计分及评分标准。报名、证件和成绩寄送见 [2026–27 考生手册](ETS-2026/bulletin.pdf)（17 页）。
 
+**新版评分与题型**　[教师问答](ETS-2026/teacher-faq.pdf)介绍考试流程和题型变化。[评分指南](ETS-2026/scoring-guide.pdf)第 4 页说明各题型怎样计分，第 6 页介绍成绩单。要查新旧分数和 CEFR 等级，可看 [2026 年 4 月研究报告的表 6 和表 7](ETS-2026/scale.pdf#page=14)，与 IELTS 的比较见[附表 B1](ETS-2026/scale.pdf#page=24)。
+
 [ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。7 份练习卷此前已与 ETS 官网文件核对 SHA256。
 
 | 试卷 PDF | 配套音视频 | 阅读答案页 | 听力答案页 | 写作答案页 |
@@ -44,11 +46,13 @@
 
 ### TOEFL 历年回忆题
 
-[2026 年 12 月 20 日上午场](recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。原文未列阅读和听力题目。[2025 学术讨论](by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](by-date/discussion-sources.csv)回查。
+[12 月 6 日、12 日和 20 日读听回忆](by-date/december.md)每场选六个话题，附自测问题和核对要点。[旧版独立口语](by-date/independent.md)覆盖 2025 年 3 月至 2026 年 1 月的 27 个日期，76 条记录合并为 60 个话题，适合练习陈述立场。
 
-[按 235 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
+[2026 年 12 月 20 日上午场](recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。读听内容另见上方「托你的福」整理稿。[2025 学术讨论](by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](by-date/discussion-sources.csv)回查。
 
-日期索引整合下列单日回顾和 [352 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
+[按 237 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
+
+日期索引整合下列单日回顾和 [380 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
 
 **97 份离线回顾**　其中 96 份从 [新东方](https://toefl.xdf.cn/202301/12753698.html) 的 231 篇网页和 [TestDaily 在去模考发布的 31 篇回顾](https://qumokao.com/article/toefl-105135) 提取正文，另有 1 份按 [TestDaily 12 月 20 日考后回顾](https://www.testdaily.cn/105157/)改写。每份附原文链接，[来源表](recalls/sources.csv) 保留网页标题及校验值。部分阅读、听力资料只有话题摘要，文中未包含原网页图片。2025 年 6 月 14 日和 2026 年 8 月 19 日两篇的题名与正文日期有冲突，已标注。
 
@@ -191,15 +195,15 @@
 
 ### TOEFL 专项练习
 
-**ETS 新版课堂练习**　PDF 含教学活动与练习题。音频压缩包需先解压。
+**ETS 新版课堂练习**　四科各有 5 课。下列页码可直接跳到练习或答案，音频压缩包需先解压。
 
-| 项目 | 材料 | 配套录音 |
+| 项目 | 练习与参考页 | 配套录音 |
 | --- | --- | --- |
-| 阅读 | [练习 PDF](ETS-lessons/reading.pdf) | — |
-| 听力 | [练习 PDF](ETS-lessons/listening.pdf) | [7 段 MP3](ETS-lessons/listening-lesson-plans-audio.zip) |
-| 口语 | [练习 PDF](ETS-lessons/speaking.pdf) | [11 段 MP3](ETS-lessons/speaking-lesson-plans-audio.zip) |
-| 写作 | [练习 PDF](ETS-lessons/writing.pdf) | — |
-| 口语作答示例 | [表现等级 PDF](ETS-lessons/speaking-performance-levels.pdf) | [6 段 MP3](ETS-lessons/sample-responses-audio-files.zip) |
+| [阅读](ETS-lessons/reading.pdf) | 主旨 [15](ETS-lessons/reading.pdf#page=15) / [答案 22](ETS-lessons/reading.pdf#page=22) · 细节 [28](ETS-lessons/reading.pdf#page=28) / [答案 35](ETS-lessons/reading.pdf#page=35) | — |
+| [听力](ETS-lessons/listening.pdf) | 宿舍对话 [14](ETS-lessons/listening.pdf#page=14) / [原文 17](ETS-lessons/listening.pdf#page=17) · 演讲选题 [24](ETS-lessons/listening.pdf#page=24) / [原文 27](ETS-lessons/listening.pdf#page=27) | [7 段 MP3](ETS-lessons/listening-lesson-plans-audio.zip) |
+| [口语](ETS-lessons/speaking.pdf) | [听后复述 9](ETS-lessons/speaking.pdf#page=9) · [互评 13](ETS-lessons/speaking.pdf#page=13) · 学生社团 [24](ETS-lessons/speaking.pdf#page=24) / [答案 29](ETS-lessons/speaking.pdf#page=29) | [11 段 MP3](ETS-lessons/speaking-lesson-plans-audio.zip) |
+| [写作](ETS-lessons/writing.pdf) | 邮件 [14](ETS-lessons/writing.pdf#page=14) / [示例 15](ETS-lessons/writing.pdf#page=15) · [学术讨论 18](ETS-lessons/writing.pdf#page=18) | — |
+| [口语作答示例](ETS-lessons/speaking-performance-levels.pdf) | 面试和复述各三段，Response 1、2、3 分别对应单题 3、4、5 分 | [6 段 MP3](ETS-lessons/sample-responses-audio-files.zip) |
 
 **2026 版社区题库**　[PMZ-1028](https://github.com/PMZ-1028/toefl-2026) 的题目与答案未经 ETS 确认。即时应答是文字版，句子重组按参考答案拆词后重新打乱。下载 HTML 后在本地打开。
 

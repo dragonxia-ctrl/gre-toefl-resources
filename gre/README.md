@@ -8,6 +8,10 @@
 
 **2026–27 考试与成绩**　[ETS 考生手册](ETS-2026/bulletin.pdf)（19 页）含报名与考试日要求。[成绩解读](ETS-2026/score-guide.pdf)（2 页）列出各专业方向的平均分。[百分位表](ETS-2026/percentiles.pdf#page=2)（2 页）可按语文、数学和写作分数查百分位，统计样本来自 2022 年 7 月至 2025 年 6 月。
 
+**按申请方向查分布**　[ETS 成绩解读页](https://www.ets.org/gre/score-users/scores/interpret-scores.html)的 [51 个专业大类](ETS-2026/fields.pdf)和[约 300 个细分专业](ETS-2026/majors.pdf)分别列出语文、数学与写作的分数分布。以[计算机科学](ETS-2026/majors.pdf#page=7)为例，先找 Computer Science 行，再看各科的样本数、平均分和标准差。样本按考生填报的意向专业分组，不能用来推断院校录取线。
+
+[专业代码](ETS-2026/major-codes.pdf) · [信度与测量标准误](ETS-2026/reliability.pdf) · [专项考试分数表](ETS-2026/subject-tests.pdf) · [2025 年考生报告](ETS-2025/snapshot.pdf)（统计期为 2020 年 7 月至 2025 年 6 月）· [2026–27 考试便利申请说明及表格](ETS-2026/accommodations.pdf)
+
 先看 [短版题型样例](ETS-2023/shorter-sample.pdf)，再分科练习。以下是 [ETS 公开的 2023 版纸笔和大字版材料](https://www.ets.org/gre/test-takers/general-test/prepare/test-prep-accessible-formats.html)。题量和计时按卷内说明，机考练习可用 [POWERPREP](https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html)。
 
 | 大字版 | 写作 | 语文 | 数学 | 核对答案 |
@@ -29,6 +33,8 @@
 | 4 月 · 1 份 | [第 01 套](recalls-2025/2025-04-set-01.pdf) |
 
 ### GRE 历年回忆题
+
+**2025 至 2026 年句子等价**　[38 道六选二练习](kmf/equivalence.md)分四组，可展开查看配对和中文解析。英文题干按考满分回忆题的考点改写。[来源表](kmf/equivalence-sources.csv)列出每题的机经月份、参考词对和原题链接。
 
 **2025 至 2026 年数学**　[31 题与解法](kmf/practice.md)包括 29 道比较题和 2 道改为填数的练习。可按[代数](kmf/practice.md#代数与不等式)、[数列](kmf/practice.md#整数与数列)、[统计与概率](kmf/practice.md#统计与概率)、[几何与应用](kmf/practice.md#几何与应用)选题。[来源表](kmf/practice-sources.csv)列出考满分的机经和新题标注，同题可有多个月份。
 
@@ -135,6 +141,6 @@
 
 [001–010](reading-collection/part-01.pdf) · [011–020](reading-collection/part-02.pdf) · [021–030](reading-collection/part-03.pdf) · [031–040](reading-collection/part-04.pdf) · [041–050](reading-collection/part-05.pdf) · [051–060](reading-collection/part-06.pdf) · [061–070](reading-collection/part-07.pdf) · [071–080](reading-collection/part-08.pdf) · [081–090](reading-collection/part-09.pdf) · [091–100](reading-collection/part-10.pdf) · [101–110](reading-collection/part-11.pdf)
 
-[机构网页 17 条](online.md) · [资料和校验值](downloads.csv) · [GitHub 文件来源](sources.csv)
+[机构网页 19 条](online.md) · [资料和校验值](downloads.csv) · [GitHub 文件来源](sources.csv)
 
 [历史资料筛选记录](../README.md#来源与校验)

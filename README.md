@@ -2,17 +2,17 @@
 
 [GRE](#gre)　·　[TOEFL iBT](#toefl-ibt)　·　[机构网页](#机构网页)　·　[来源与校验](#来源与校验)
 
-本轮检索覆盖 **2024-12-21 至 2026-12-21**，保留此前整理的历年资料。未找到由 ETS 公开发布、可核实具体考试日期的近两年实考整卷。机经和考后回忆均为第三方整理，不能据此确认实考原题或官方答案。
+本轮检索覆盖 **2024-12-22 至 2026-12-22**，保留此前整理的历年资料。未找到由 ETS 公开发布、可核实具体考试日期的近两年实考整卷。机经和考后回忆均为第三方整理，不能据此确认实考原题或官方答案。
 
 | 备考目标 | GRE General Test | TOEFL iBT |
 | --- | --- | --- |
-| 本轮新增 | [31 道数学回忆题与解法](gre/kmf/practice.md) · [3,291 个词条](gre/recall-vocab/vocabulary.csv) | [12 月 20 日口语与写作](toefl/recalls/2026/2026-12-20-td.md) · [60 个讨论话题](toefl/by-date/discussion.md) · [5 套社区模拟题](#toefl-社区模拟题) |
+| 本轮新增 | [38 道句子等价练习](gre/kmf/equivalence.md) · [按专业查成绩](gre/ETS-2026/majors.pdf) | [12 月读听回忆](toefl/by-date/december.md) · [60 个旧版口语话题](toefl/by-date/independent.md) · [新旧分数对照](toefl/ETS-2026/scale.pdf#page=14) |
 | 做官方练习 | [Test 1 和 3](#gre-官方练习) | [7 套练习和答案](#toefl-官方练习) |
-| 查考后回忆 | [25 份机经 PDF](#gre-2025-年机经) · [按年找题](#gre-历年回忆题) | [按 235 个日期找题](toefl/by-date/README.md) · [19 份季报](#toefl-历年季报) |
+| 查考后回忆 | [25 份机经 PDF](#gre-2025-年机经) · [按年找题](#gre-历年回忆题) | [按 237 个日期找题](toefl/by-date/README.md) · [19 份季报](#toefl-历年季报) |
 | 离线自测 | [语文分套自测](gre/verbal/README.md) · [数学解法](gre/kmf/math-review.md) | [邮件写作](toefl/by-date/email.md) · [独立口语](toefl/by-date/talk.md) · [97 份回顾](#toefl-历年回忆题) |
 | 分科练习 | [填空、阅读、数学与写作](#gre-专项练习) | [听说读写](#toefl-专项练习) · [音视频](#toefl-音视频) |
 
-全库共 94 份 PDF，2,987 页。点击文件名打开，折叠目录可展开查看每个文件。题量、页数和材料份数分别统计，材料之间可能有重题。
+本轮下载 10 份 ETS 文件，共 214 页，另按机构回忆整理练习。全库共 104 份 PDF，3,201 页。点击文件名打开，折叠目录可展开查看每个文件。题量、页数和材料份数分别统计，材料之间可能有重题。
 
 ## GRE
 
@@ -21,6 +21,10 @@
 ### GRE 官方练习
 
 **2026–27 考试与成绩**　[ETS 考生手册](gre/ETS-2026/bulletin.pdf)（19 页）含报名与考试日要求。[成绩解读](gre/ETS-2026/score-guide.pdf)（2 页）列出各专业方向的平均分。[百分位表](gre/ETS-2026/percentiles.pdf#page=2)（2 页）可按语文、数学和写作分数查百分位，统计样本来自 2022 年 7 月至 2025 年 6 月。
+
+**按申请方向查分布**　[ETS 成绩解读页](https://www.ets.org/gre/score-users/scores/interpret-scores.html)的 [51 个专业大类](gre/ETS-2026/fields.pdf)和[约 300 个细分专业](gre/ETS-2026/majors.pdf)分别列出语文、数学与写作的分数分布。以[计算机科学](gre/ETS-2026/majors.pdf#page=7)为例，先找 Computer Science 行，再看各科的样本数、平均分和标准差。样本按考生填报的意向专业分组，不能用来推断院校录取线。
+
+[专业代码](gre/ETS-2026/major-codes.pdf) · [信度与测量标准误](gre/ETS-2026/reliability.pdf) · [专项考试分数表](gre/ETS-2026/subject-tests.pdf) · [2025 年考生报告](gre/ETS-2025/snapshot.pdf)（统计期为 2020 年 7 月至 2025 年 6 月）· [2026–27 考试便利申请说明及表格](gre/ETS-2026/accommodations.pdf)
 
 先看 [短版题型样例](gre/ETS-2023/shorter-sample.pdf)，再分科练习。以下是 [ETS 公开的 2023 版纸笔和大字版材料](https://www.ets.org/gre/test-takers/general-test/prepare/test-prep-accessible-formats.html)。题量和计时按卷内说明，机考练习可用 [POWERPREP](https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html)。
 
@@ -43,6 +47,8 @@
 | 4 月 · 1 份 | [第 01 套](gre/recalls-2025/2025-04-set-01.pdf) |
 
 ### GRE 历年回忆题
+
+**2025 至 2026 年句子等价**　[38 道六选二练习](gre/kmf/equivalence.md)分四组，可展开查看配对和中文解析。英文题干按考满分回忆题的考点改写。[来源表](gre/kmf/equivalence-sources.csv)列出每题的机经月份、参考词对和原题链接。
 
 **2025 至 2026 年数学**　[31 题与解法](gre/kmf/practice.md)包括 29 道比较题和 2 道改为填数的练习。可按[代数](gre/kmf/practice.md#代数与不等式)、[数列](gre/kmf/practice.md#整数与数列)、[统计与概率](gre/kmf/practice.md#统计与概率)、[几何与应用](gre/kmf/practice.md#几何与应用)选题。[来源表](gre/kmf/practice-sources.csv)列出考满分的机经和新题标注，同题可有多个月份。
 
@@ -149,7 +155,7 @@
 
 [001–010](gre/reading-collection/part-01.pdf) · [011–020](gre/reading-collection/part-02.pdf) · [021–030](gre/reading-collection/part-03.pdf) · [031–040](gre/reading-collection/part-04.pdf) · [041–050](gre/reading-collection/part-05.pdf) · [051–060](gre/reading-collection/part-06.pdf) · [061–070](gre/reading-collection/part-07.pdf) · [071–080](gre/reading-collection/part-08.pdf) · [081–090](gre/reading-collection/part-09.pdf) · [091–100](gre/reading-collection/part-10.pdf) · [101–110](gre/reading-collection/part-11.pdf)
 
-[机构网页 17 条](gre/online.md) · [资料和校验值](gre/downloads.csv) · [GitHub 文件来源](gre/sources.csv)
+[机构网页 19 条](gre/online.md) · [资料和校验值](gre/downloads.csv) · [GitHub 文件来源](gre/sources.csv)
 
 ## TOEFL iBT
 
@@ -158,6 +164,8 @@
 ### TOEFL 官方练习
 
 [ETS 新版考试概览](toefl/ETS-2026/overview.pdf)（2026 年版，28 页）含[阅读](toefl/ETS-2026/overview.pdf#page=5)、[听力](toefl/ETS-2026/overview.pdf#page=8)、[写作](toefl/ETS-2026/overview.pdf#page=13)和[口语](toefl/ETS-2026/overview.pdf#page=17)样题，第 21 页起介绍计分及评分标准。报名、证件和成绩寄送见 [2026–27 考生手册](toefl/ETS-2026/bulletin.pdf)（17 页）。
+
+**新版评分与题型**　[教师问答](toefl/ETS-2026/teacher-faq.pdf)介绍考试流程和题型变化。[评分指南](toefl/ETS-2026/scoring-guide.pdf)第 4 页说明各题型怎样计分，第 6 页介绍成绩单。要查新旧分数和 CEFR 等级，可看 [2026 年 4 月研究报告的表 6 和表 7](toefl/ETS-2026/scale.pdf#page=14)，与 IELTS 的比较见[附表 B1](toefl/ETS-2026/scale.pdf#page=24)。
 
 [ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。7 份练习卷此前已与 ETS 官网文件核对 SHA256。
 
@@ -195,11 +203,13 @@
 
 ### TOEFL 历年回忆题
 
-[2026 年 12 月 20 日上午场](toefl/recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。原文未列阅读和听力题目。[2025 学术讨论](toefl/by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](toefl/by-date/discussion-sources.csv)回查。
+[12 月 6 日、12 日和 20 日读听回忆](toefl/by-date/december.md)每场选六个话题，附自测问题和核对要点。[旧版独立口语](toefl/by-date/independent.md)覆盖 2025 年 3 月至 2026 年 1 月的 27 个日期，76 条记录合并为 60 个话题，适合练习陈述立场。
 
-[按 235 个日期查找](toefl/by-date/README.md) · [2026 年邮件写作 37 条](toefl/by-date/email.md) · [2024 年 9 月口语 PDF](toefl/by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](toefl/by-date/talk.md) · [2021 年 12 月 22 日四科回顾](toefl/by-date/2021-12-22.md)
+[2026 年 12 月 20 日上午场](toefl/recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。读听内容另见上方「托你的福」整理稿。[2025 学术讨论](toefl/by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](toefl/by-date/discussion-sources.csv)回查。
 
-日期索引整合下列单日回顾和 [352 篇来源网页](toefl/by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
+[按 237 个日期查找](toefl/by-date/README.md) · [2026 年邮件写作 37 条](toefl/by-date/email.md) · [2024 年 9 月口语 PDF](toefl/by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](toefl/by-date/talk.md) · [2021 年 12 月 22 日四科回顾](toefl/by-date/2021-12-22.md)
+
+日期索引整合下列单日回顾和 [380 篇来源网页](toefl/by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
 
 **97 份离线回顾**　其中 96 份从 [新东方](https://toefl.xdf.cn/202301/12753698.html) 的 231 篇网页和 [TestDaily 在去模考发布的 31 篇回顾](https://qumokao.com/article/toefl-105135) 提取正文，另有 1 份按 [TestDaily 12 月 20 日考后回顾](https://www.testdaily.cn/105157/)改写。每份附原文链接，[来源表](toefl/recalls/sources.csv) 保留网页标题及校验值。部分阅读、听力资料只有话题摘要，文中未包含原网页图片。2025 年 6 月 14 日和 2026 年 8 月 19 日两篇的题名与正文日期有冲突，已标注。
 
@@ -342,15 +352,15 @@
 
 ### TOEFL 专项练习
 
-**ETS 新版课堂练习**　PDF 含教学活动与练习题。音频压缩包需先解压。
+**ETS 新版课堂练习**　四科各有 5 课。下列页码可直接跳到练习或答案，音频压缩包需先解压。
 
-| 项目 | 材料 | 配套录音 |
+| 项目 | 练习与参考页 | 配套录音 |
 | --- | --- | --- |
-| 阅读 | [练习 PDF](toefl/ETS-lessons/reading.pdf) | — |
-| 听力 | [练习 PDF](toefl/ETS-lessons/listening.pdf) | [7 段 MP3](toefl/ETS-lessons/listening-lesson-plans-audio.zip) |
-| 口语 | [练习 PDF](toefl/ETS-lessons/speaking.pdf) | [11 段 MP3](toefl/ETS-lessons/speaking-lesson-plans-audio.zip) |
-| 写作 | [练习 PDF](toefl/ETS-lessons/writing.pdf) | — |
-| 口语作答示例 | [表现等级 PDF](toefl/ETS-lessons/speaking-performance-levels.pdf) | [6 段 MP3](toefl/ETS-lessons/sample-responses-audio-files.zip) |
+| [阅读](toefl/ETS-lessons/reading.pdf) | 主旨 [15](toefl/ETS-lessons/reading.pdf#page=15) / [答案 22](toefl/ETS-lessons/reading.pdf#page=22) · 细节 [28](toefl/ETS-lessons/reading.pdf#page=28) / [答案 35](toefl/ETS-lessons/reading.pdf#page=35) | — |
+| [听力](toefl/ETS-lessons/listening.pdf) | 宿舍对话 [14](toefl/ETS-lessons/listening.pdf#page=14) / [原文 17](toefl/ETS-lessons/listening.pdf#page=17) · 演讲选题 [24](toefl/ETS-lessons/listening.pdf#page=24) / [原文 27](toefl/ETS-lessons/listening.pdf#page=27) | [7 段 MP3](toefl/ETS-lessons/listening-lesson-plans-audio.zip) |
+| [口语](toefl/ETS-lessons/speaking.pdf) | [听后复述 9](toefl/ETS-lessons/speaking.pdf#page=9) · [互评 13](toefl/ETS-lessons/speaking.pdf#page=13) · 学生社团 [24](toefl/ETS-lessons/speaking.pdf#page=24) / [答案 29](toefl/ETS-lessons/speaking.pdf#page=29) | [11 段 MP3](toefl/ETS-lessons/speaking-lesson-plans-audio.zip) |
+| [写作](toefl/ETS-lessons/writing.pdf) | 邮件 [14](toefl/ETS-lessons/writing.pdf#page=14) / [示例 15](toefl/ETS-lessons/writing.pdf#page=15) · [学术讨论 18](toefl/ETS-lessons/writing.pdf#page=18) | — |
+| [口语作答示例](toefl/ETS-lessons/speaking-performance-levels.pdf) | 面试和复述各三段，Response 1、2、3 分别对应单题 3、4、5 分 | [6 段 MP3](toefl/ETS-lessons/sample-responses-audio-files.zip) |
 
 **2026 版社区题库**　[PMZ-1028](https://github.com/PMZ-1028/toefl-2026) 的题目与答案未经 ETS 确认。即时应答是文字版，句子重组按参考答案拆词后重新打乱。下载 HTML 后在本地打开。
 
@@ -525,7 +535,7 @@
 
 ## 机构网页
 
-本节保留原有 94 个外部入口，部分可能要求登录、扫码或已失效。可离线阅读的内容已在上方单独列出。
+本节收录 96 个外部入口，部分可能要求登录、扫码或已失效。可离线阅读的内容已在上方单独列出。
 
 <details>
 <summary>GRE 机构网页</summary>
@@ -539,7 +549,9 @@
 - [2025-10 · 考满分 · 考情与机经](https://course.kmf.com/article/1089/36/0)
 - [2025-09 · 考满分 · 考情与机经](https://course.kmf.com/article/1090/36/1)
 - [2025-08 · 考满分 · 考情与机经](https://course.kmf.com/article/1060/36/1)
+- [2025-03 · GRE必考题 · 回忆题第 1、2 套领取说明](https://www.becauseprep.com/news/857)
 - [2025-03 · 考满分 · 考情与机经](https://gre.kmf.com/article/detail/1039/28/0)
+- [2025-01 · GRE必考题 · 回忆题第 1 套领取说明](https://www.becauseprep.com/news/839)
 - [2025-01 · 考满分 · 考情与机经](https://course.kmf.com/article/1029/55/0)
 
 #### 2024
