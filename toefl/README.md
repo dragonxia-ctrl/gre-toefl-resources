@@ -28,6 +28,22 @@
 
 ### TOEFL 社区模拟题
 
+**Reach120 可打印练习**　[2026 年 8 月版下载页](https://www.reach120.com/downloads)允许注明来源后分享。以下 12 份 PDF 共 252 页，保留 reach120.com 原件。部分题目在综合练习和专项中重复。
+
+| 用途 | 本地 PDF 与页数 |
+| --- | --- |
+| 四科体验 | [综合练习 · 22 页](reach120/test.pdf) · [阅读](reach120/test.pdf#page=3) · [听力](reach120/test.pdf#page=8) · [口语](reach120/test.pdf#page=12) · [写作](reach120/test.pdf#page=13) · [答案与解析](reach120/test.pdf#page=16) |
+| 阅读与词汇 | [阅读理解 · 11 页](reach120/reading.pdf) · [单词补全 · 10 页](reach120/words.pdf) · [词表与剪裁卡片 · 83 页](reach120/vocabulary.pdf) |
+| 听力与口语 | [听力文字稿与题目 · 13 页](reach120/listening.pdf) · [跟读 100 句 · 16 页](reach120/repeat.pdf) · [面试 · 8 页](reach120/interview.pdf) |
+| 写作 | [组句 50 题 · 18 页](reach120/build.pdf) · [邮件 · 27 页](reach120/email.pdf) · [学术讨论 · 20 页](reach120/discussion.pdf) · [写作模板 · 11 页](reach120/templates.pdf) |
+| 写作与阅读合练 | [练习包 · 13 页](reach120/writing-pack.pdf) · [第 10 页起核对](reach120/writing-pack.pdf#page=10) |
+
+**Suprasidh 四科模拟题**　按口语面试主题选卷。第 1 套是短卷，另 7 套题量较大。读听第二阶段有基础和进阶两组，可自行选做。听力和口语提供文字稿，无配套音频。各卷附[原始题库](https://github.com/suprxsidh/toefl-ibt-2026-practice/tree/924e2f09cdee62f34f7c29fec122ea7f5578c743/data/tests)对应的 JSON，沿用 [MIT 许可](suprasidh/LICENSE)。
+
+[1 学习方法（短卷）](suprasidh/test1.md) · [2 睡眠与作息](suprasidh/test2.md) · [3 工作经历](suprasidh/test3.md) · [4 饮食健康](suprasidh/test4.md) · [5 记忆](suprasidh/test5.md) · [6 阅读习惯](suprasidh/test6.md) · [7 职业准备](suprasidh/test7.md) · [8 居住选择](suprasidh/test8.md)
+
+**Fluova 四科模拟题**
+
 [第 1 套](fluova/pilot-01.md) · [第 2 套](fluova/practice-02.md) · [第 3 套](fluova/practice-03.md) · [第 4 套](fluova/practice-04.md) · [第 5 套](fluova/practice-05.md)
 
 [Fluova contributors](https://github.com/emrecpn/fluova) 按 2026 年题型编写，5 套均含四科，独立于上面的 ETS 练习。阅读和听力按第一模块答对的选择题数选第二模块，展开可查答案和英文解析。离线版提供听力和跟读脚本，无配套录音。每套页首附原始 JSON，改编版沿用 [CC BY-SA 4.0](fluova/LICENSE.md)。
@@ -45,6 +61,8 @@
 | 2026 | [Q1 · 19 页](elite/2026-Q1.pdf) | [Q2 · 3 页](elite/2026-Q2.pdf) | [Q3 · 4 页](elite/2026-Q3.pdf) | 未找到 |
 
 ### TOEFL 历年回忆题
+
+**2026 年面试口语**　[20 组 80 问](by-date/interview.md)按「托你的福」8 月 30 日至 11 月 14 日的七篇考后回忆改写，同类题合并练习。可按日期选题，逐问展开练习。另附[话题与网页校验表](by-date/interview-sources.csv)。
 
 [12 月 6 日、12 日和 20 日读听回忆](by-date/december.md)每场选六个话题，附自测问题和核对要点。[旧版独立口语](by-date/independent.md)覆盖 2025 年 3 月至 2026 年 1 月的 27 个日期，76 条记录合并为 60 个话题，适合练习陈述立场。
 

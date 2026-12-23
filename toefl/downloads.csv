@@ -331,7 +331,7 @@ awesome-toefl/writing/academic-discussion.md,11316,7c7587a3e14aab92be2474897fa33
 awesome-toefl/writing/email.md,8366,04b67831b05b2bed6c14fb8c3c8abb70cb0e004de5395460e2d2574ce51ac6b5,原件,https://github.com/WonderfulClaire/awesome-toefl/blob/c106b8d32a35c4f3340daa678defc63641e75af0/bank/writing/email.md,d1d40a2f0774ec18ec76e73e8f576e4e5a85d5bd
 by-date/2021-12-22.md,1288,76b38561d08cdcbe494c6b5a1b7e5f9d78b250af6b88126185980ae5c50f9bfb,网页索引与练习整理,by-date/sources.csv,
 by-date/2024-09-speaking.pdf,132448,424e9c416e75b337ed918738b6f97fe20b172724206a758cbabb2dd792e4e4a5,原件,https://www.joyboom.com/static/upload/file/20240926/1727349992393545.pdf,
-by-date/README.md,39877,c1c7acbd4b417bf9dd7ce652d2f05f9054ffcd9cf0a866268aa1af48fde544a0,网页索引与练习整理,by-date/sources.csv,
+by-date/README.md,40138,c9fdb0b5a7d43f0e8e398c3adfff7471fcd30d8679778367aab04f0294bdcd6e,网页索引与练习整理,by-date/sources.csv,
 by-date/email.md,6751,54d107c5a62ae9981122e758070a071bba20fcb8d92ba4914ad81b2aa86f208e,网页索引与练习整理,by-date/sources.csv,
 by-date/sources.csv,53306,8ec1c69a440ae231362733415ae6624df6e3b30afec17a930a52a5340fd7a69c,网页校验表,各行原网页,
 by-date/talk.md,8595,d479e12b52931903650b78e20d541cc302528e4d93873fa9a3660e07757993c6,网页索引与练习整理,by-date/sources.csv,
@@ -474,3 +474,34 @@ ETS-2026/teacher-faq.pdf,4514410,ba99ef594214418e7acbfa3ac6eb1717648940e396d7646
 ETS-2026/scale.pdf,503010,1a496ab2cdf0c587bf4f9a7774d5ff89674eeb964c7eda8aa70c1a258b8e6afd,ETS 原件,https://www.ets.org/content/dam/ets-org/pdfs/toefl/score-scale-update-2026.pdf,
 by-date/independent.md,10127,810f2dc1c4b955ffe11a134bcf82275ecebc28f5f86a2c56c1e38d2b0cc4f5df,机构回忆改写与练习,by-date/sources.csv,
 by-date/december.md,4742,b91856dd2c9ad6c05ea35d77ecbff912d615b01fb05ed0c9931d99a3d0c51eec,机构回忆改写与练习,by-date/sources.csv,
+suprasidh/LICENSE,1066,d2918d95f7f5de38062daa776acd63f3954006432d426213e230e883b2cef917,GitHub 原件,https://github.com/suprxsidh/toefl-ibt-2026-practice/blob/924e2f09cdee62f34f7c29fec122ea7f5578c743/LICENSE,4292a171c55b36a3f3048c114d0e319fd098a96a
+suprasidh/test1.json,44985,c6c1e950f2a88527f029278be5ea1bb579415aede50d0adc0775dab1c71c5eb8,GitHub 原件,https://github.com/suprxsidh/toefl-ibt-2026-practice/blob/924e2f09cdee62f34f7c29fec122ea7f5578c743/data/tests/test1.json,9ef1cc1a973b0768b43bd22bb3c0270e556d4fc5
+suprasidh/test1.md,32736,f6c24de00123a85f4d5cefc7d3ab6391cee24246e96d0438b431bc0b46a2db33,社区练习整理,suprasidh/test1.json,
+suprasidh/test2.json,88812,009ed4bbf846efd10de4ddbeafe7cb687d29084bb795434eae1a2a640f66d325,GitHub 原件,https://github.com/suprxsidh/toefl-ibt-2026-practice/blob/924e2f09cdee62f34f7c29fec122ea7f5578c743/data/tests/test2.json,41f631962bda5952ed82e49b8f6af506a594ecc8
+suprasidh/test2.md,62841,d428c69c8f30409c386b3aaa60cb8744da788808b4b096d297ddaa41d2472ae5,社区练习整理,suprasidh/test2.json,
+suprasidh/test3.json,83071,8e19e18f6a4e9fc56a0c4ff95435f4d2f3cf4420606110d99e26f06244233ec0,GitHub 原件,https://github.com/suprxsidh/toefl-ibt-2026-practice/blob/924e2f09cdee62f34f7c29fec122ea7f5578c743/data/tests/test3.json,03f860247895855b8245c48f644754806f10582b
+suprasidh/test3.md,71891,ab5af266935d997821fffe433ff93dd5e222f27e5ac36cd527b79c6433305792,社区练习整理,suprasidh/test3.json,
+suprasidh/test4.json,88689,1a9b787c3ac53f059a50e42b592fc6f4e22b518f34073951fcbfadb4cdb5671d,GitHub 原件,https://github.com/suprxsidh/toefl-ibt-2026-practice/blob/924e2f09cdee62f34f7c29fec122ea7f5578c743/data/tests/test4.json,8a714d9f5f9e3566f149fb0938f492cd442eaeeb
+suprasidh/test4.md,62786,ee07afa9ef69a96b60c39ed7e982dd55d30787e472cb0fd0802644cdbc06a98a,社区练习整理,suprasidh/test4.json,
+suprasidh/test5.json,88451,5d1c9929dc127e76cb899b76845c7b9a9f84e803f79553958ea8f5b3a3df21f7,GitHub 原件,https://github.com/suprxsidh/toefl-ibt-2026-practice/blob/924e2f09cdee62f34f7c29fec122ea7f5578c743/data/tests/test5.json,1de0619339a0d3d756a1a6bf1ab5fdc65b67460b
+suprasidh/test5.md,62185,237de7b2b958367c4305c32db7f54868dcc973b7779eec1d683682fecb97caa0,社区练习整理,suprasidh/test5.json,
+suprasidh/test6.json,87805,e9ed7e88d0875a6c2a4ba78aefb1f15097d83bdd820b123853fbe880ec9b9f36,GitHub 原件,https://github.com/suprxsidh/toefl-ibt-2026-practice/blob/924e2f09cdee62f34f7c29fec122ea7f5578c743/data/tests/test6.json,7d053351e0ef13a6dc9ad7b6b0cff385154b88b9
+suprasidh/test6.md,62309,70655d40d74fdf09638d38a5968b1bd98925483b21c4b1b7930a995a5c552c67,社区练习整理,suprasidh/test6.json,
+suprasidh/test7.json,86611,469c495371f8e8a4f7e8e5d212e361c748da3e00ae730a9ec00d0b56dfe0fda1,GitHub 原件,https://github.com/suprxsidh/toefl-ibt-2026-practice/blob/924e2f09cdee62f34f7c29fec122ea7f5578c743/data/tests/test7.json,fb4ddaaf4a5b53eef1284650b2d884fdbaef6bfe
+suprasidh/test7.md,60963,1cb614c691ed02d8ef5e02117510863e2da8244e8b986d8c6c67ce3f3909454a,社区练习整理,suprasidh/test7.json,
+suprasidh/test8.json,85951,f87411d237ed1a804ae47b4610b8ec45af8f43b79733307eae49136148e59975,GitHub 原件,https://github.com/suprxsidh/toefl-ibt-2026-practice/blob/924e2f09cdee62f34f7c29fec122ea7f5578c743/data/tests/test8.json,bda6df1c27863e176ed2fe1b5b85a8f74abd852a
+suprasidh/test8.md,61093,c5cb2357e889c6abd7233ae6c01229c8d215360b80175662a24d79bce008da46,社区练习整理,suprasidh/test8.json,
+reach120/test.pdf,118098,ff99750de06f82b53627dda945ce19f27a02709ab362920a875bde194794d228,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-practice-test-answer-key.pdf,
+reach120/writing-pack.pdf,92250,e9509cb7d2e714d074f8757b7fc0c2953811efbc4591af59151278fa21c84c12,Reach120 原件,https://www.reach120.com/downloads/reach120-toefl-2026-practice-pack.pdf,
+reach120/reading.pdf,54532,b08d86a6f7e6c622fdea3d002ff9e42d031f38ba7f592ba68fb2923f2cc460dd,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-reading-passages-answers.pdf,
+reach120/words.pdf,47942,34458eb415b8bcb8e7238bcd2dcbffd40e7e5652539e8a2901b5093f188c5e5d,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-complete-the-words-answers.pdf,
+reach120/listening.pdf,68652,ad98041457ae32cc49427c0e9591b95cd8476357109685b4058fa752fa7e6053,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-listening-transcripts-questions.pdf,
+reach120/repeat.pdf,86614,dd243c0527e612d0b3fc7142fe8eb383f26b66ece67e676a29c3866cd1b52bb3,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-listen-and-repeat-sentences.pdf,
+reach120/interview.pdf,56674,12b44f22219289c2c469dfc88ed884cc562c1cd09bb89afc6d9be2092588771a,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-take-an-interview-prompts.pdf,
+reach120/templates.pdf,74146,4a8da32da9242102a99b8e3e2d8b2508aa88b02ecfc821c07b30f6f6dc8d1f38,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-writing-templates.pdf,
+reach120/build.pdf,221964,2ca78cc857c767bc3db8ed53f06082cdcfb1f2d00dea503c17a3e0cd85701ba4,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-build-a-sentence-50-questions-answers.pdf,
+reach120/email.pdf,126070,b65d1c35515e4e522a239790fd25ed406c1706bb3c6450b64f31ecfbdd56e0d3,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-write-an-email-prompts.pdf,
+reach120/discussion.pdf,103611,891de010ef595a6c236f71c0fe114b64442f9f10c2de8ada67ca28bd1edaf0e9,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-academic-discussion-prompts-samples.pdf,
+reach120/vocabulary.pdf,270185,f981a26cbd2fc71cebfce3354b6c52f44c7c3877e6e5f6dffab29979351b84f5,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-vocabulary-word-lists.pdf,
+by-date/interview-sources.csv,1197,0c86cb49eccc6e09ec70d0157a58af48d18372769dab1daa71a0b04155c064f3,网页校验表,各行原网页,
+by-date/interview.md,11425,62c6e7370bcccfd1cd9f60427ab6d57da81a6d3c7219c2182e31491993d1ad1e,机构回忆改写与练习,by-date/interview-sources.csv,

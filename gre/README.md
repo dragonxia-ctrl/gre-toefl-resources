@@ -34,6 +34,8 @@
 
 ### GRE 历年回忆题
 
+**双空与三空**　[14 道双空](kmf/blanks.md#双空) · [27 道三空](kmf/blanks.md#三空) · [月份、参考词组和来源](kmf/blanks-sources.csv)。按考满分 2025 至 2026 年机经标注整理，英文题干重新编写，展开答案可看中文解题提示。
+
 **2025 至 2026 年句子等价**　[38 道六选二练习](kmf/equivalence.md)分四组，可展开查看配对和中文解析。英文题干按考满分回忆题的考点改写。[来源表](kmf/equivalence-sources.csv)列出每题的机经月份、参考词对和原题链接。
 
 **2025 至 2026 年数学**　[31 题与解法](kmf/practice.md)包括 29 道比较题和 2 道改为填数的练习。可按[代数](kmf/practice.md#代数与不等式)、[数列](kmf/practice.md#整数与数列)、[统计与概率](kmf/practice.md#统计与概率)、[几何与应用](kmf/practice.md#几何与应用)选题。[来源表](kmf/practice-sources.csv)列出考满分的机经和新题标注，同题可有多个月份。
@@ -126,6 +128,10 @@
 </details>
 
 ### GRE 专项练习
+
+**纸面模考**　[2026 年 GRE 可打印资料](print-2026/README.md)列出 TestPrepCake 与 Test Ninjas 的两套综合模拟卷、18 份专项练习及 ETS 的 2026–27 成绩使用指南。可按表内页码选第二部分和查答案。原件保存在本机，GitHub 提供[原站链接与校验清单](print-2026/files.csv)。
+
+**离线练习**　[填空 45 题](study-suite/tc.md) · [句子等价 45 题](study-suite/se.md) · [阅读 12 篇 27 题](study-suite/gre_reading.md) · [逻辑 24 题](study-suite/arguments.md) · [数学公式 52 张](study-suite/formulas.md) · [Issue 40 题及同题三篇范文](study-suite/issue.md)。取自 [Apurba94 的 2026 年 12 月版](https://github.com/Apurba94/gre-toefl-study-suite/tree/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content)，保留 [MIT 许可](study-suite/LICENSE)和原始数据。语文题已重新排列选项，可逐题展开查看参考答案及英文解析。
 
 **词汇**　[按字母排序的 3,291 个词条](recall-vocab/vocabulary.csv)含音标、双语释义和例句，下载后可在表格中隐藏释义列自测。[原始 JSON](recall-vocab/words.json)来自 [GRE Recall](https://github.com/JiaL12/gre-recall) 2026 年版本，保留[上游许可](recall-vocab/LICENSE)。词条编号对应原始数据，释义与例句未经逐条审订。
 
