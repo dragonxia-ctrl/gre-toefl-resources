@@ -28,6 +28,17 @@
 
 ### TOEFL 社区模拟题
 
+**GoodMocks 四科练习**　[2026 年 10 月版](https://goodmocks.com/toefl/practice-test-pdf)共 32 页，四份 PDF 均注明可打印和分享。听力、口语可请同伴朗读文字稿。
+
+| 练习 | 题量 | 核对页 |
+| --- | --- | --- |
+| [阅读](goodmocks/reading.pdf) | 20 题，含 10 个补词空格 | [第 6 页起](goodmocks/reading.pdf#page=6) |
+| [听力](goodmocks/listening.pdf) | 16 题 | [原文 7](goodmocks/listening.pdf#page=7) · [答案 9](goodmocks/listening.pdf#page=9) |
+| [口语](goodmocks/speaking.pdf) | 复述 7 句、面试 4 问 | [原文 4](goodmocks/speaking.pdf#page=4) · [示例 5](goodmocks/speaking.pdf#page=5) |
+| [写作](goodmocks/writing.pdf) | 组句 10 题、邮件与讨论各 1 题 | [答案 7](goodmocks/writing.pdf#page=7) · [范文 8](goodmocks/writing.pdf#page=8) |
+
+**PrepDrills 四科模拟卷**　[2026 年版原站 PDF](https://prepdrills.com/pdfs/toefl-ibt-practice-test-1-2026.pdf)共 24 页，阅读、听力、写作、口语分别从第 2、8、15、19 页开始。第 21 页起有客观题答案。转载许可未确认，已下载至本机 `toefl/print-2026/local/`，见[文件校验](print-2026/files.csv)。
+
 **Reach120 可打印练习**　[2026 年 8 月版下载页](https://www.reach120.com/downloads)允许注明来源后分享。以下 12 份 PDF 共 252 页，保留 reach120.com 原件。部分题目在综合练习和专项中重复。
 
 | 用途 | 本地 PDF 与页数 |
@@ -62,15 +73,17 @@
 
 ### TOEFL 历年回忆题
 
+**2026 年四科回忆**　[六场话题与自测](by-date/topics.md)补入 [1 月 21 日](by-date/topics.md#d-203)、[2 月 1 日](by-date/topics.md#d-193)、[9 月 13 日](by-date/topics.md#d-1084074)、[12 月 5 日](by-date/topics.md#d-1088631)四个日期，并为 10 月 25 日和 11 月 22 日增加另一来源。每场附两道自编面试题与一个邮件任务。12 月 5 日按新航道标题列出，实际场次待确认。
+
 **2026 年面试口语**　[20 组 80 问](by-date/interview.md)按「托你的福」8 月 30 日至 11 月 14 日的七篇考后回忆改写，同类题合并练习。可按日期选题，逐问展开练习。另附[话题与网页校验表](by-date/interview-sources.csv)。
 
 [12 月 6 日、12 日和 20 日读听回忆](by-date/december.md)每场选六个话题，附自测问题和核对要点。[旧版独立口语](by-date/independent.md)覆盖 2025 年 3 月至 2026 年 1 月的 27 个日期，76 条记录合并为 60 个话题，适合练习陈述立场。
 
 [2026 年 12 月 20 日上午场](recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。读听内容另见上方「托你的福」整理稿。[2025 学术讨论](by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](by-date/discussion-sources.csv)回查。
 
-[按 237 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
+[按 241 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
 
-日期索引整合下列单日回顾和 [380 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
+日期索引整合下列单日回顾和 [386 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
 
 **97 份离线回顾**　其中 96 份从 [新东方](https://toefl.xdf.cn/202301/12753698.html) 的 231 篇网页和 [TestDaily 在去模考发布的 31 篇回顾](https://qumokao.com/article/toefl-105135) 提取正文，另有 1 份按 [TestDaily 12 月 20 日考后回顾](https://www.testdaily.cn/105157/)改写。每份附原文链接，[来源表](recalls/sources.csv) 保留网页标题及校验值。部分阅读、听力资料只有话题摘要，文中未包含原网页图片。2025 年 6 月 14 日和 2026 年 8 月 19 日两篇的题名与正文日期有冲突，已标注。
 
@@ -212,6 +225,18 @@
 </details>
 
 ### TOEFL 专项练习
+
+**听力自测与口语计时**　[phenethol 的 2026 年 11 月版](https://github.com/phenethol/toefl-coach/tree/d015fbf893c824eb7122386c47eb67838eaf3f7d)提供合成语音练习，保留 [MIT 许可](coach/LICENSE)。下载 HTML 后在浏览器打开，录音已嵌入。两套听力各 30 题，分两个固定阶段，得分仅供自测。
+
+| 练习 | 内容 | 做完再看 |
+| --- | --- | --- |
+| [听力 1](coach/listening-1.html) | 18 段录音，含鸟类迁徙与定价策略 | [文字稿与答案](coach/review-1.md) |
+| [听力 2](coach/listening-2.html) | 16 段录音，含印象派、能源和语言学 | [文字稿与答案](coach/review-2.md) |
+| [口语 1 · MP4](coach/speaking-section-1.mp4) | 校园导览与休闲活动，6 分 43 秒 | [复述与面试稿](coach/speaking-section-1.json) |
+| [口语 2 · MP4](coach/speaking-section-2.mp4) | 新生周与理财，6 分 45 秒 | [复述与面试稿](coach/speaking-section-2.json) |
+| [语言学习 · MP4](coach/languages-interview.mp4) · [环境 · MP4](coach/environment-interview.mp4) | 两组独立面试，各 4 问 | [语言稿](coach/languages.txt) · [环境稿](coach/environment.txt) |
+
+另附[复述加练文字稿](coach/listen-repeat-drill-1.json)。视频按提示音留出回答时间，可用手机录下自己的回答。
 
 **ETS 新版课堂练习**　四科各有 5 课。下列页码可直接跳到练习或答案，音频压缩包需先解压。
 

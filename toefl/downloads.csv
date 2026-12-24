@@ -331,9 +331,9 @@ awesome-toefl/writing/academic-discussion.md,11316,7c7587a3e14aab92be2474897fa33
 awesome-toefl/writing/email.md,8366,04b67831b05b2bed6c14fb8c3c8abb70cb0e004de5395460e2d2574ce51ac6b5,原件,https://github.com/WonderfulClaire/awesome-toefl/blob/c106b8d32a35c4f3340daa678defc63641e75af0/bank/writing/email.md,d1d40a2f0774ec18ec76e73e8f576e4e5a85d5bd
 by-date/2021-12-22.md,1288,76b38561d08cdcbe494c6b5a1b7e5f9d78b250af6b88126185980ae5c50f9bfb,网页索引与练习整理,by-date/sources.csv,
 by-date/2024-09-speaking.pdf,132448,424e9c416e75b337ed918738b6f97fe20b172724206a758cbabb2dd792e4e4a5,原件,https://www.joyboom.com/static/upload/file/20240926/1727349992393545.pdf,
-by-date/README.md,40138,c9fdb0b5a7d43f0e8e398c3adfff7471fcd30d8679778367aab04f0294bdcd6e,网页索引与练习整理,by-date/sources.csv,
+by-date/README.md,40652,6d725f4bbc004e205fcf09a079357daab6e6415b9d9d05682dfaca59faee6a87,网页索引与练习整理,by-date/sources.csv,
 by-date/email.md,6751,54d107c5a62ae9981122e758070a071bba20fcb8d92ba4914ad81b2aa86f208e,网页索引与练习整理,by-date/sources.csv,
-by-date/sources.csv,53306,8ec1c69a440ae231362733415ae6624df6e3b30afec17a930a52a5340fd7a69c,网页校验表,各行原网页,
+by-date/sources.csv,54116,e0d1c4a356adadff22d9bf1ba1ea55ac4496d75aab96576be0d197ea2a577315,网页校验表,各行原网页,
 by-date/talk.md,8595,d479e12b52931903650b78e20d541cc302528e4d93873fa9a3660e07757993c6,网页索引与练习整理,by-date/sources.csv,
 elite/2022-Q1.pdf,778036,288217ea0c09e818647c655e1848b31d94dc2bf5da1e1fbc4ca041ba5686fe7b,原件,https://www.elite-center.com.tw/files/2022%20TOEFL%20iBT%E7%9C%9F%E9%A1%8C%E5%AD%A3%E5%A0%B1_%E7%AC%AC%E4%B8%80%E5%AD%A3.pdf,
 elite/2022-Q2.pdf,790920,5d38c11e1e1c59a535852bd3271884d9f30b05f4ade5742bf206514ffc54f703,原件,https://www.elite-center.com.tw/files/2022%20TOEFL%20iBT%E7%9C%9F%E9%A1%8C%E5%AD%A3%E5%A0%B1_%E7%AC%AC%E4%BA%8C%E5%AD%A3.pdf,
@@ -505,3 +505,23 @@ reach120/discussion.pdf,103611,891de010ef595a6c236f71c0fe114b64442f9f10c2de8ada6
 reach120/vocabulary.pdf,270185,f981a26cbd2fc71cebfce3354b6c52f44c7c3877e6e5f6dffab29979351b84f5,Reach120 原件,https://www.reach120.com/downloads/pdf/toefl-2026-vocabulary-word-lists.pdf,
 by-date/interview-sources.csv,1197,0c86cb49eccc6e09ec70d0157a58af48d18372769dab1daa71a0b04155c064f3,网页校验表,各行原网页,
 by-date/interview.md,11425,62c6e7370bcccfd1cd9f60427ab6d57da81a6d3c7219c2182e31491993d1ad1e,机构回忆改写与练习,by-date/interview-sources.csv,
+coach/LICENSE,1066,56b49ea902cf2903d473b179ce476439623602c8f75df2b9025d3ea7100b1b0c,上游原件,https://github.com/phenethol/toefl-coach/blob/d015fbf893c824eb7122386c47eb67838eaf3f7d/LICENSE,3ce5b5313308074b7344f701dbf188d683dec2df
+coach/listening-1.html,6135752,e8788637504c5647f4b052b72a3ceb53f766383a1a9fbef1034afbda862519a4,嵌入上游全部录音,https://github.com/phenethol/toefl-coach/tree/d015fbf893c824eb7122386c47eb67838eaf3f7d/listening/tests/2026-10-23-listening-1,
+coach/review-1.md,10890,92acb2434cb029221d1988ebb8cd3dad6f35ae5de6e29e192ae175a7e5e4bb73,听力文字稿与答案整理,https://github.com/phenethol/toefl-coach/tree/d015fbf893c824eb7122386c47eb67838eaf3f7d/listening/tests/2026-10-23-listening-1,
+coach/listening-2.html,7129288,7796e67abe5f5bfe9815f5ec4c7c0953e80142a2623d751abebecfcf13e0e851,嵌入上游全部录音,https://github.com/phenethol/toefl-coach/tree/d015fbf893c824eb7122386c47eb67838eaf3f7d/listening/tests/2026-10-23-listening-2,
+coach/review-2.md,12027,3a6c94c0b5553cdf879c6ba33f929a6801b9918a805f07d83aa5840dfa81ae4d,听力文字稿与答案整理,https://github.com/phenethol/toefl-coach/tree/d015fbf893c824eb7122386c47eb67838eaf3f7d/listening/tests/2026-10-23-listening-2,
+coach/speaking-section-1.mp4,4002539,7f1f41ac05b5db47e862a4a97e1e702c7920a98929c3ecdaf689a63fc23ef0f4,上游原件,https://github.com/phenethol/toefl-coach/blob/d015fbf893c824eb7122386c47eb67838eaf3f7d/speaking-audio/speaking-section-1/speaking-section-1.mp4,d4a6e08afadebce681a0b98238a6cb4e90c03285
+coach/speaking-section-2.mp4,4094781,cd17d05eb49ceddaf087af1642e9c873ff04fe6438857879784bcc38367e15cc,上游原件,https://github.com/phenethol/toefl-coach/blob/d015fbf893c824eb7122386c47eb67838eaf3f7d/speaking-audio/speaking-section-2/speaking-section-2.mp4,029b50ecdda894046399615bb44bc07d7c320276
+coach/languages-interview.mp4,2396342,f6cc791b06d182ab5b5159a4014962209be747f411b1eea6bc7a9e801ae1be83,上游原件,https://github.com/phenethol/toefl-coach/blob/d015fbf893c824eb7122386c47eb67838eaf3f7d/speaking-audio/languages-interview/languages-interview-full.mp4,c46b977287ac7fc3283180c5b1454a77365e7463
+coach/environment-interview.mp4,2282368,6b0e44048149a85ec8d52c893f439282e43872861573f2e6b7dfa08a0c3a8fd3,上游原件,https://github.com/phenethol/toefl-coach/blob/d015fbf893c824eb7122386c47eb67838eaf3f7d/speaking-audio/environment-interview/environment-interview-full.mp4,d2f9a4b4f85a9f3f72d4a1dd3298e7946275eb38
+coach/environment.txt,703,36092b237b94f783cb6fa2305637f5a23f55d73eaa02bfd0a0a598ff5fcf7888,上游原件,https://github.com/phenethol/toefl-coach/blob/d015fbf893c824eb7122386c47eb67838eaf3f7d/speaking/sets/environment.txt,6c62cd03859cd34d486b618178266cbe612401e9
+coach/languages.txt,756,8d8ce16635fa782d3373ddeca4643be4e4dbfedb20ea2b998ba267e36aeff87e,上游原件,https://github.com/phenethol/toefl-coach/blob/d015fbf893c824eb7122386c47eb67838eaf3f7d/speaking/sets/languages.txt,2074cbfc85401019ab317a3c65ef2002c69b2b9c
+coach/listen-repeat-drill-1.json,2176,4611a888089f7b54a4a58fd2f268a15d33a314a868da7cbf6f237162cc981b6a,上游原件,https://github.com/phenethol/toefl-coach/blob/d015fbf893c824eb7122386c47eb67838eaf3f7d/speaking/sets/listen-repeat-drill-1.json,7dc02b5394a1f8ef8da8a9b96c9b1912c86c5e7b
+coach/speaking-section-1.json,2359,8e9e69a5323e0376ef4b87b9cea6830df6087eeea732fcc0c857a7d3baef1eed,上游原件,https://github.com/phenethol/toefl-coach/blob/d015fbf893c824eb7122386c47eb67838eaf3f7d/speaking/sets/speaking-section-1.json,f5ed08dcf2e51428ca9c2674a38428744ebc65be
+coach/speaking-section-2.json,2386,833f9cf9e347d0340bbfb48975c67a2a3441526242d95efdd1137cb5d17398c2,上游原件,https://github.com/phenethol/toefl-coach/blob/d015fbf893c824eb7122386c47eb67838eaf3f7d/speaking/sets/speaking-section-2.json,f4adbe57b75d8f823d6e12c7035ed20c272431fe
+goodmocks/reading.pdf,373594,9e9089c94a641ed4be0d0624c7af96d7b933059085654bfa94ceb30ca118dd79,原站 PDF,https://goodmocks.com/downloads/toefl-2026-reading-practice-test.pdf,
+goodmocks/listening.pdf,437812,089f37923f783aaba2684a48aafed4a93e96c86d99f540e397a06e10ff552881,原站 PDF,https://goodmocks.com/downloads/toefl-2026-listening-practice-test.pdf,
+goodmocks/writing.pdf,353459,dd470b44f7f62465b249e767e812e1dbffc381f2f807b02f2238ace4a723034a,原站 PDF,https://goodmocks.com/downloads/toefl-2026-writing-practice-test.pdf,
+goodmocks/speaking.pdf,342480,c1f48af3a5dec625d5c9caffbb404206ab9f6acd6703340a731638dd34ed5e75,原站 PDF,https://goodmocks.com/downloads/toefl-2026-speaking-practice-test.pdf,
+by-date/topics.md,5856,69d2b2a5f123152b31abd876ab860629ca58e570a16f971f88eee7c1c329bca3,四科回忆整理及练习,by-date/sources.csv,
+print-2026/files.csv,250,a10b3e6deaa500baf816ec2fa0694a0ab91d0e38c39626001b13ee92201c76f5,本地 PDF 校验清单,各行原站链接,

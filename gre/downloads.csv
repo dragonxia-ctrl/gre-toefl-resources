@@ -193,7 +193,12 @@ study-suite/se.json,16684,d25f54fb853242a248add85275ddc273e57086078d0f8165e37a3f
 study-suite/se.md,19272,9b4da427a91033c5205c6acc2d9823d62a89e60300e7a441e4589b550cf3494f,社区练习整理,study-suite/se.json,
 study-suite/tc.json,20155,6cf564ef7e1bcd93ddd67d22a142430830d81eca989dc6d3c507106d0e239b48,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/tc.json,2d66f20d612b3c8bd4fc0f1e0a43e3954c194cd5
 study-suite/tc.md,24370,ac65707b2771905ec9b7373df6e44cd62561cba5a799ee98ec8f94ea1fe104a8,社区练习整理,study-suite/tc.json,
-print-2026/files.csv,4976,964f5196f7928f8e03ec474fbb8e255f6ca2197c4c3f5571f2aaa57486d2d3b9,本地 PDF 校验清单,各行原站链接,
-print-2026/README.md,3744,f34fea8716e809fe90ddc6852e7d3d8c8f8db3b44026b51a3489e8d9955e0f1f,原站下载索引,print-2026/files.csv,
+print-2026/files.csv,6246,495a4bb7c056370f7634fa8500842bda6c467c39be2d288d1b07cf9660da2f04,本地 PDF 校验清单,各行原站链接,
+print-2026/README.md,5595,7bfc82b514da2778db7d664d9b69a0350d9dc10d8000680796b90df02f32f33b,原站下载索引,print-2026/files.csv,
 kmf/blanks-sources.csv,7710,83eb84d739dcb7f22abf47d6fd917f9803027b32afeb6e67a826cd7a620c50dc,网页校验表,各行原网页,
 kmf/blanks.md,27206,2e3125bcd7cba92b07dce2eeb507e59d5aa3de308b2419fd235799456b44acd5,机构回忆改写与练习,kmf/blanks-sources.csv,
+centre/LICENSE,1071,a0237918426238d7d69f89aae82b9c90bc8837cf0ba45428168d4009d95cf89a,上游原件,https://github.com/prans-code/gre-practice-centre/blob/60952229ca5418102872c60867578437a4a0c1c1/LICENSE,53d56ad34d82b9aa56d12aedd370bba98477bf8d
+centre/practice.html,565034,be90831acab92b6ebfe2ed236c834b87b7fe816411b4bc73aa698d965f28908e,离线版，移除账户与联网依赖,https://github.com/prans-code/gre-practice-centre/blob/60952229ca5418102872c60867578437a4a0c1c1/index.html,
+print-2026/quant-daily.pdf,329846,19fa5307f8c820e1a314f8167fb1975bc34d4cc797b7536da1d5b3bf924cf223,原站 PDF,https://www.quantdaily.app/sample/quantdaily-gre-sample.pdf,
+kmf/rc-sources.csv,11395,fe57be173a9798fdf8f7b615bb29ed51e82c1af26db6bd9e55e616f46df319f0,阅读机经题号与网页校验,各行原网页,
+kmf/rc.md,13066,971b4fb4659d7a4e4d002d9b6e21c1118acf4d6823b273a77712cc5eb6e93b36,阅读与逻辑回忆题索引与自测,kmf/rc-sources.csv,

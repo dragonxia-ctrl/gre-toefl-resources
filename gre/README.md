@@ -34,6 +34,8 @@
 
 ### GRE 历年回忆题
 
+**2025 至 2026 年阅读与逻辑**　[36 组 65 题](kmf/rc.md)按最近一次机经月份排序，附中文思考题、原题链接和可展开的参考答案。[逐题来源表](kmf/rc-sources.csv)保留所有区间内月份。题号 101239 的答案有疑点，已单独说明。题干与选项摘录仅保存在本机 `gre/kmf/local/rc.md`。
+
 **双空与三空**　[14 道双空](kmf/blanks.md#双空) · [27 道三空](kmf/blanks.md#三空) · [月份、参考词组和来源](kmf/blanks-sources.csv)。按考满分 2025 至 2026 年机经标注整理，英文题干重新编写，展开答案可看中文解题提示。
 
 **2025 至 2026 年句子等价**　[38 道六选二练习](kmf/equivalence.md)分四组，可展开查看配对和中文解析。英文题干按考满分回忆题的考点改写。[来源表](kmf/equivalence-sources.csv)列出每题的机经月份、参考词对和原题链接。
@@ -129,7 +131,11 @@
 
 ### GRE 专项练习
 
-**纸面模考**　[2026 年 GRE 可打印资料](print-2026/README.md)列出 TestPrepCake 与 Test Ninjas 的两套综合模拟卷、18 份专项练习及 ETS 的 2026–27 成绩使用指南。可按表内页码选第二部分和查答案。原件保存在本机，GitHub 提供[原站链接与校验清单](print-2026/files.csv)。
+**计时模考**　下载 [GRE Practice Centre 离线版](centre/practice.html)，用浏览器打开。选 Start test 做三套固定卷之一，或选 Practise 练习 80 道数学和 67 道语文专项题。每卷先写 Issue，再做语文和数学各两个部分。三卷共用基础难度的第二部分，随机卷从已有题目抽取。成绩保存在本机浏览器，写作需自行评阅。
+
+原题库来自 [Prangon Sarwar 的 2026 年 12 月版](https://github.com/prans-code/gre-practice-centre/tree/60952229ca5418102872c60867578437a4a0c1c1)，保留 [MIT 许可](centre/LICENSE)。离线版去除了账户、云同步与外部字体。估分仅供练习。
+
+**纸面练习**　[Quant Daily 数学 30 题](print-2026/quant-daily.pdf)按六个专题分组，[第 15 页起有解法](print-2026/quant-daily.pdf#page=15)。[2026 年可打印资料](print-2026/README.md)另列 MiM-Essay、TestPrepCake 和 Test Ninjas 的四套综合卷、各科练习、PrepDrills 数学公式及 ETS 成绩使用指南。这 27 份 PDF 仅下载到本机，见[原站直链及校验清单](print-2026/files.csv)。
 
 **离线练习**　[填空 45 题](study-suite/tc.md) · [句子等价 45 题](study-suite/se.md) · [阅读 12 篇 27 题](study-suite/gre_reading.md) · [逻辑 24 题](study-suite/arguments.md) · [数学公式 52 张](study-suite/formulas.md) · [Issue 40 题及同题三篇范文](study-suite/issue.md)。取自 [Apurba94 的 2026 年 12 月版](https://github.com/Apurba94/gre-toefl-study-suite/tree/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content)，保留 [MIT 许可](study-suite/LICENSE)和原始数据。语文题已重新排列选项，可逐题展开查看参考答案及英文解析。
 
