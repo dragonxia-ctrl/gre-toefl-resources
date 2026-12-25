@@ -131,11 +131,15 @@
 
 ### GRE 专项练习
 
+**分级自测**　下载 [GRE Study 自测页](study/quiz.html)，用浏览器打开即可离线练习。填空 104 题、句子等价 105 题、阅读与逻辑 140 题、数学 140 题各分 5 级，另有词汇 342 题分 10 级。选择题型和难度后可跳题，核对答案后可重练本组错题。英文题目附韩文解析，作答记录保存在本机浏览器。
+
+[Jun Hur 的原始题库](https://github.com/hurjun/gre/tree/b7bb239e7e8f85b193785356e95f13413d807301/backend/app/seed/data)含 832 条客观题记录。自测版合并了第 3、4 级各出现一次的同题干填空，保留 831 题。除数量比较外，选项已重新排列。另附 [3 篇 Issue 与 3 篇旧版 Argument 练习及范文](study/writing.md) · [原始 JSON](study/data) · [MIT 许可](study/LICENSE)。题目、难度和答案由社区提供。
+
 **计时模考**　下载 [GRE Practice Centre 离线版](centre/practice.html)，用浏览器打开。选 Start test 做三套固定卷之一，或选 Practise 练习 80 道数学和 67 道语文专项题。每卷先写 Issue，再做语文和数学各两个部分。三卷共用基础难度的第二部分，随机卷从已有题目抽取。成绩保存在本机浏览器，写作需自行评阅。
 
 原题库来自 [Prangon Sarwar 的 2026 年 12 月版](https://github.com/prans-code/gre-practice-centre/tree/60952229ca5418102872c60867578437a4a0c1c1)，保留 [MIT 许可](centre/LICENSE)。离线版去除了账户、云同步与外部字体。估分仅供练习。
 
-**纸面练习**　[Quant Daily 数学 30 题](print-2026/quant-daily.pdf)按六个专题分组，[第 15 页起有解法](print-2026/quant-daily.pdf#page=15)。[2026 年可打印资料](print-2026/README.md)另列 MiM-Essay、TestPrepCake 和 Test Ninjas 的四套综合卷、各科练习、PrepDrills 数学公式及 ETS 成绩使用指南。这 27 份 PDF 仅下载到本机，见[原站直链及校验清单](print-2026/files.csv)。
+**纸面练习**　[Quant Daily 数学 30 题](print-2026/quant-daily.pdf)按六个专题分组，[第 15 页起有解法](print-2026/quant-daily.pdf#page=15)。[可打印资料](print-2026/README.md)另列 MiM-Essay、TestPrepCake 和 Test Ninjas 的四套综合卷、各科练习、PrepDrills 数学公式及 ETS 数学复习册、语文和数学样题、解题策略、计算器与成绩使用指南等。这 33 份 PDF 仅下载到本机，见[原站直链及校验清单](print-2026/files.csv)。
 
 **离线练习**　[填空 45 题](study-suite/tc.md) · [句子等价 45 题](study-suite/se.md) · [阅读 12 篇 27 题](study-suite/gre_reading.md) · [逻辑 24 题](study-suite/arguments.md) · [数学公式 52 张](study-suite/formulas.md) · [Issue 40 题及同题三篇范文](study-suite/issue.md)。取自 [Apurba94 的 2026 年 12 月版](https://github.com/Apurba94/gre-toefl-study-suite/tree/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content)，保留 [MIT 许可](study-suite/LICENSE)和原始数据。语文题已重新排列选项，可逐题展开查看参考答案及英文解析。
 

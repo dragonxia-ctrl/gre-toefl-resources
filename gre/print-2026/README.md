@@ -1,4 +1,4 @@
-# GRE 可打印资料 · 2026
+# GRE 可打印资料
 
 [返回 GRE](../README.md) · [原站下载校验清单](files.csv) · [仓库文件校验](../downloads.csv)
 
@@ -10,7 +10,7 @@
 
 ## 仅提供原站下载的资料
 
-以下 27 份 PDF 的公开转载许可尚未核实。已下载到本机的原件按清单放在本目录的 `local/` 下，不随 Git 同步。单项练习与综合卷可能有重题。估分仅供自测。
+以下 33 份 PDF 的公开转载许可尚未核实。已下载到本机的原件按清单放在本目录的 `local/` 下，不随 Git 同步。单项练习与综合卷可能有重题。估分仅供自测。
 
 ### MiM-Essay 与 PrepDrills
 
@@ -59,9 +59,26 @@
 | [几何](https://www.test-ninjas.com/free/gre/test-ninjas-gre-geometry-practice-set.pdf) | 8 | 末页查答案 |
 | [数据分析](https://www.test-ninjas.com/free/gre/test-ninjas-gre-data-analysis-practice-set.pdf) | 6 | 末页查答案 |
 
-### ETS
+### ETS 数学复习与样题
 
-面向成绩使用者的官方指南。
+以下为历年官方备考材料。下载后按 PDF 阅读器的页码查找。[数学复习册](https://www.ets.org/pdfs/gre/gre-math-review.pdf)共 198 页，封面占一页，阅读器页码比页脚大 1。每章从第 1 题重新编号，题数按大题计。
+
+| 内容 | 知识点起始页 | 练习 | 答案 |
+| --- | --- | --- | --- |
+| 算术 · 15 题 | [4](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=4) | [29](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=29) | [33](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=33) |
+| 代数 · 21 题 | [37](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=37) | [81](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=81) | [87](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=87) |
+| 几何 · 14 题 | [93](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=93) | [116](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=116) | [124](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=124) |
+| 数据分析 · 19 题 | [126](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=126) | [186](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=186) | [195](https://www.ets.org/pdfs/gre/gre-math-review.pdf#page=195) |
+
+| 原站 PDF | 页数 | 使用提示 |
+| --- | ---: | --- |
+| [数学符号与题目约定](https://www.ets.org/pdfs/gre/gre-math-conventions.pdf) | 18 | 数与量 [4](https://www.ets.org/pdfs/gre/gre-math-conventions.pdf#page=4) · 图形 [8](https://www.ets.org/pdfs/gre/gre-math-conventions.pdf#page=8) · 概率分布 [14](https://www.ets.org/pdfs/gre/gre-math-conventions.pdf#page=14) · 题意理解 [17](https://www.ets.org/pdfs/gre/gre-math-conventions.pdf#page=17) |
+| [语文与数学样题详解](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-sample-questions.pdf) | 34 | 阅读 [3](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-sample-questions.pdf#page=3) · 填空 [7](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-sample-questions.pdf#page=7) · 句子等价 [9](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-sample-questions.pdf#page=9) · 数量比较 [13](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-sample-questions.pdf#page=13) · 数值填空 [28](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-sample-questions.pdf#page=28) · 图表题 [32](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-sample-questions.pdf#page=32) |
+| [屏幕计算器指南](https://www.ets.org/content/dam/ets-org/pdfs/gre/on-screen-calculator-guidelines.pdf) | 5 | 从 [第 3 页](https://www.ets.org/content/dam/ets-org/pdfs/gre/on-screen-calculator-guidelines.pdf#page=3) 起练习输入和舍入 |
+| [14 种数学解题策略](https://www.ets.org/content/dam/ets-org/pdfs/gre/quantitative-reasoning-strategies.pdf) | 27 | 画图 [4](https://www.ets.org/content/dam/ets-org/pdfs/gre/quantitative-reasoning-strategies.pdf#page=4) · 估算 [16](https://www.ets.org/content/dam/ets-org/pdfs/gre/quantitative-reasoning-strategies.pdf#page=16) · 分类讨论 [19](https://www.ets.org/content/dam/ets-org/pdfs/gre/quantitative-reasoning-strategies.pdf#page=19) · 补充条件 [25](https://www.ets.org/content/dam/ets-org/pdfs/gre/quantitative-reasoning-strategies.pdf#page=25) |
+| [解题策略大字版](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-problem-solving-strategies-18-point.pdf) | 69 | 18 磅字体，内容与上项重叠。画图 [11](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-problem-solving-strategies-18-point.pdf#page=11) · 估算 [39](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-problem-solving-strategies-18-point.pdf#page=39) · 分类讨论 [49](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-problem-solving-strategies-18-point.pdf#page=49) · 补充条件 [65](https://www.ets.org/content/dam/ets-org/pdfs/gre/gre-problem-solving-strategies-18-point.pdf#page=65) |
+
+### ETS 成绩使用指南
 
 | 原站 PDF | 页数 | 使用提示 |
 | --- | ---: | --- |

@@ -2,17 +2,17 @@
 
 [GRE](#gre)　·　[TOEFL iBT](#toefl-ibt)　·　[机构网页](#机构网页)　·　[来源与校验](#来源与校验)
 
-本轮检索覆盖 **2024-12-24 至 2026-12-24**，保留此前整理的历年资料。未找到由 ETS 公开发布、可核实具体考试日期的近两年实考整卷。机经和考后回忆均为第三方整理，不能据此确认实考原题或官方答案。
+资料更新至 **2026-12-25**，包含历年公开练习与考后回忆。未找到由 ETS 公开发布、可核实具体考试日期的近两年实考整卷。机经和考后回忆均为第三方整理，不能据此确认实考原题或官方答案。
 
 | 备考目标 | GRE General Test | TOEFL iBT |
 | --- | --- | --- |
-| 本轮新增 | [阅读回忆 65 题](gre/kmf/rc.md) · [3 套模考和 147 道专项题](gre/centre/practice.html) · [数学 30 题](gre/print-2026/quant-daily.pdf) | [六场四科回忆](toefl/by-date/topics.md) · [听力 60 题和口语视频](#toefl-专项练习) · [四科 PDF](#toefl-社区模拟题) |
+| 本轮新增 | [分级自测 831 题](gre/study/quiz.html) · [写作与范文 6 篇](gre/study/writing.md) · [ETS 数学复习与样题](gre/print-2026/README.md#ets-数学复习与样题) | [三套四科练习](#toefl-社区模拟题) · [四科专项加练](toefl/studio/drills.md) |
 | 做官方练习 | [Test 1 和 3](#gre-官方练习) | [7 套练习和答案](#toefl-官方练习) |
 | 查考后回忆 | [25 份机经 PDF](#gre-2025-年机经) · [按年找题](#gre-历年回忆题) | [按 241 个日期找题](toefl/by-date/README.md) · [19 份季报](#toefl-历年季报) |
 | 离线自测 | [语文分套自测](gre/verbal/README.md) · [数学解法](gre/kmf/math-review.md) | [邮件写作](toefl/by-date/email.md) · [独立口语](toefl/by-date/talk.md) · [97 份回顾](#toefl-历年回忆题) |
 | 分科练习 | [填空、阅读、数学与写作](#gre-专项练习) | [听说读写](#toefl-专项练习) · [音视频](#toefl-音视频) |
 
-本轮新增 **12 份 PDF，共 171 页**。其中 5 份可分享的原件随仓库发布，另 7 份只在本机保存，见 [GRE 下载清单](gre/print-2026/README.md)和 [TOEFL 下载清单](toefl/print-2026/files.csv)。GitHub 仓库现有 121 份 PDF，共 3,505 页。材料之间可能有重题。
+本轮的 GRE 自测页和 TOEFL 练习均可下载离线使用。另下载 **6 份 ETS 备考 PDF，共 351 页**，含一份大字版。转载许可待确认，原件仅保存在本机，仓库提供[原站链接、练习及答案页](gre/print-2026/README.md#ets-数学复习与样题)和[校验清单](gre/print-2026/files.csv)。GitHub 仓库现有 121 份 PDF，共 3,505 页。
 
 ## GRE
 
@@ -145,11 +145,15 @@
 
 ### GRE 专项练习
 
+**分级自测**　下载 [GRE Study 自测页](gre/study/quiz.html)，用浏览器打开即可离线练习。填空 104 题、句子等价 105 题、阅读与逻辑 140 题、数学 140 题各分 5 级，另有词汇 342 题分 10 级。选择题型和难度后可跳题，核对答案后可重练本组错题。英文题目附韩文解析，作答记录保存在本机浏览器。
+
+[Jun Hur 的原始题库](https://github.com/hurjun/gre/tree/b7bb239e7e8f85b193785356e95f13413d807301/backend/app/seed/data)含 832 条客观题记录。自测版合并了第 3、4 级各出现一次的同题干填空，保留 831 题。除数量比较外，选项已重新排列。另附 [3 篇 Issue 与 3 篇旧版 Argument 练习及范文](gre/study/writing.md) · [原始 JSON](gre/study/data) · [MIT 许可](gre/study/LICENSE)。题目、难度和答案由社区提供。
+
 **计时模考**　下载 [GRE Practice Centre 离线版](gre/centre/practice.html)，用浏览器打开。选 Start test 做三套固定卷之一，或选 Practise 练习 80 道数学和 67 道语文专项题。每卷先写 Issue，再做语文和数学各两个部分。三卷共用基础难度的第二部分，随机卷从已有题目抽取。成绩保存在本机浏览器，写作需自行评阅。
 
 原题库来自 [Prangon Sarwar 的 2026 年 12 月版](https://github.com/prans-code/gre-practice-centre/tree/60952229ca5418102872c60867578437a4a0c1c1)，保留 [MIT 许可](gre/centre/LICENSE)。离线版去除了账户、云同步与外部字体。估分仅供练习。
 
-**纸面练习**　[Quant Daily 数学 30 题](gre/print-2026/quant-daily.pdf)按六个专题分组，[第 15 页起有解法](gre/print-2026/quant-daily.pdf#page=15)。[2026 年可打印资料](gre/print-2026/README.md)另列 MiM-Essay、TestPrepCake 和 Test Ninjas 的四套综合卷、各科练习、PrepDrills 数学公式及 ETS 成绩使用指南。这 27 份 PDF 仅下载到本机，见[原站直链及校验清单](gre/print-2026/files.csv)。
+**纸面练习**　[Quant Daily 数学 30 题](gre/print-2026/quant-daily.pdf)按六个专题分组，[第 15 页起有解法](gre/print-2026/quant-daily.pdf#page=15)。[可打印资料](gre/print-2026/README.md)另列 MiM-Essay、TestPrepCake 和 Test Ninjas 的四套综合卷、各科练习、PrepDrills 数学公式及 ETS 数学复习册、语文和数学样题、解题策略、计算器与成绩使用指南等。这 33 份 PDF 仅下载到本机，见[原站直链及校验清单](gre/print-2026/files.csv)。
 
 **离线练习**　[填空 45 题](gre/study-suite/tc.md) · [句子等价 45 题](gre/study-suite/se.md) · [阅读 12 篇 27 题](gre/study-suite/gre_reading.md) · [逻辑 24 题](gre/study-suite/arguments.md) · [数学公式 52 张](gre/study-suite/formulas.md) · [Issue 40 题及同题三篇范文](gre/study-suite/issue.md)。取自 [Apurba94 的 2026 年 12 月版](https://github.com/Apurba94/gre-toefl-study-suite/tree/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content)，保留 [MIT 许可](gre/study-suite/LICENSE)和原始数据。语文题已重新排列选项，可逐题展开查看参考答案及英文解析。
 
@@ -196,6 +200,17 @@
 原卷来自 [thomasguo42](https://github.com/thomasguo42/TOEFL)，媒体来自 [aayushapache-oss](https://github.com/aayushapache-oss/toefl)，评分标准来自 [TST Prep](https://github.com/TSTPrep/toefl-2026)。
 
 ### TOEFL 社区模拟题
+
+**TOEFL Prep Studio 四科练习**　阅读和听力做完第一阶段后，可自选基础或进阶。每套另含组句 3 题、邮件和讨论各 1 题、复述 7 句和面试 4 问。题量与正式考试有差异，听力和复述提供文字稿。选择题可展开查看英文解析。
+
+| 练习 | 阅读主题举例 | 面试 | 学术讨论 |
+| --- | --- | --- | --- |
+| [第 1 套](toefl/studio/set-1.md) | 候鸟导航、古罗马混凝土 | [实习要求](toefl/studio/set-1.md#口语) | [城市绿色融资](toefl/studio/set-1.md#写作) |
+| [第 2 套](toefl/studio/set-2.md) | 菌根网络、古代天文仪器 | [跨学科通识课](toefl/studio/set-2.md#口语) | [拥堵收费](toefl/studio/set-2.md#写作) |
+| [第 3 套](toefl/studio/set-3.md) | 系外行星光谱、鲸类交流 | [公共交通与自动驾驶](toefl/studio/set-3.md#口语) | [研究数据开放](toefl/studio/set-3.md#写作) |
+| [专项加练](toefl/studio/drills.md) | 深海生态、算法定价 | [学习工具与考核，含示例](toefl/studio/drills.md#口语) | [交通政策，附两类写作范文](toefl/studio/drills.md#写作) |
+
+计入两个难度分支和专项加练，共有 169 个补词空格、87 道阅读选择题、98 道听力选择题和 19 道组句题。部分主题重复。整理版重新排列了选项和词块，原版数据来自 [Obihang](https://github.com/Obihang/toefl-prep-studio/tree/af793650f0a0ac3d9baf04005370becdc010fe1c) 的[三套练习](toefl/studio/mockExamSetsBank.ts)与[专项题库](toefl/studio/coachCuratedBank.ts)，保留 [MIT 许可](toefl/studio/LICENSE)。
 
 **GoodMocks 四科练习**　[2026 年 10 月版](https://goodmocks.com/toefl/practice-test-pdf)共 32 页，四份 PDF 均注明可打印和分享。听力、口语可请同伴朗读文字稿。
 

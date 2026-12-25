@@ -28,6 +28,17 @@
 
 ### TOEFL 社区模拟题
 
+**TOEFL Prep Studio 四科练习**　阅读和听力做完第一阶段后，可自选基础或进阶。每套另含组句 3 题、邮件和讨论各 1 题、复述 7 句和面试 4 问。题量与正式考试有差异，听力和复述提供文字稿。选择题可展开查看英文解析。
+
+| 练习 | 阅读主题举例 | 面试 | 学术讨论 |
+| --- | --- | --- | --- |
+| [第 1 套](studio/set-1.md) | 候鸟导航、古罗马混凝土 | [实习要求](studio/set-1.md#口语) | [城市绿色融资](studio/set-1.md#写作) |
+| [第 2 套](studio/set-2.md) | 菌根网络、古代天文仪器 | [跨学科通识课](studio/set-2.md#口语) | [拥堵收费](studio/set-2.md#写作) |
+| [第 3 套](studio/set-3.md) | 系外行星光谱、鲸类交流 | [公共交通与自动驾驶](studio/set-3.md#口语) | [研究数据开放](studio/set-3.md#写作) |
+| [专项加练](studio/drills.md) | 深海生态、算法定价 | [学习工具与考核，含示例](studio/drills.md#口语) | [交通政策，附两类写作范文](studio/drills.md#写作) |
+
+计入两个难度分支和专项加练，共有 169 个补词空格、87 道阅读选择题、98 道听力选择题和 19 道组句题。部分主题重复。整理版重新排列了选项和词块，原版数据来自 [Obihang](https://github.com/Obihang/toefl-prep-studio/tree/af793650f0a0ac3d9baf04005370becdc010fe1c) 的[三套练习](studio/mockExamSetsBank.ts)与[专项题库](studio/coachCuratedBank.ts)，保留 [MIT 许可](studio/LICENSE)。
+
 **GoodMocks 四科练习**　[2026 年 10 月版](https://goodmocks.com/toefl/practice-test-pdf)共 32 页，四份 PDF 均注明可打印和分享。听力、口语可请同伴朗读文字稿。
 
 | 练习 | 题量 | 核对页 |
