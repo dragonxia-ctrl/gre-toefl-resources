@@ -34,6 +34,8 @@
 
 ### GRE 历年回忆题
 
+**2025 至 2026 年单空填空**　[53 道五选一](kmf/single.md)按最近标注月份排列，附中文线索和可展开的答案。[逐题来源](kmf/single-sources.csv)列出机经月份、参考词和原页。练习重新编写了题干与干扰项，选项字母与原站不同。其中 36 道来源题可在已有社区题库中找到相近题干，另 17 道在这两库未匹配，原页摘录存放在本机 `gre/kmf/local/single.md`。
+
 **2025 至 2026 年阅读与逻辑**　[36 组 65 题](kmf/rc.md)按最近一次机经月份排序，附中文思考题、原题链接和可展开的参考答案。[逐题来源表](kmf/rc-sources.csv)保留所有区间内月份。题号 101239 的答案有疑点，已单独说明。题干与选项摘录仅保存在本机 `gre/kmf/local/rc.md`。
 
 **双空与三空**　[14 道双空](kmf/blanks.md#双空) · [27 道三空](kmf/blanks.md#三空) · [月份、参考词组和来源](kmf/blanks-sources.csv)。按考满分 2025 至 2026 年机经标注整理，英文题干重新编写，展开答案可看中文解题提示。
@@ -131,6 +133,8 @@
 
 ### GRE 专项练习
 
+**Guha 2026 年 12 月模拟题**　[语文 100 题](guha/verbal.md) · [数学 100 题](guha/quant.md) · [Issue 5 题与提纲](guha/issue.md)。另有[物理专项 469 题](guha/README.md#physics-subject-test)，按九个主题分册。均可展开核对答案或思路。[题库来源与许可](guha/README.md)
+
 **分级自测**　下载 [GRE Study 自测页](study/quiz.html)，用浏览器打开即可离线练习。填空 104 题、句子等价 105 题、阅读与逻辑 140 题、数学 140 题各分 5 级，另有词汇 342 题分 10 级。选择题型和难度后可跳题，核对答案后可重练本组错题。英文题目附韩文解析，作答记录保存在本机浏览器。
 
 [Jun Hur 的原始题库](https://github.com/hurjun/gre/tree/b7bb239e7e8f85b193785356e95f13413d807301/backend/app/seed/data)含 832 条客观题记录。自测版合并了第 3、4 级各出现一次的同题干填空，保留 831 题。除数量比较外，选项已重新排列。另附 [3 篇 Issue 与 3 篇旧版 Argument 练习及范文](study/writing.md) · [原始 JSON](study/data) · [MIT 许可](study/LICENSE)。题目、难度和答案由社区提供。
@@ -138,6 +142,8 @@
 **计时模考**　下载 [GRE Practice Centre 离线版](centre/practice.html)，用浏览器打开。选 Start test 做三套固定卷之一，或选 Practise 练习 80 道数学和 67 道语文专项题。每卷先写 Issue，再做语文和数学各两个部分。三卷共用基础难度的第二部分，随机卷从已有题目抽取。成绩保存在本机浏览器，写作需自行评阅。
 
 原题库来自 [Prangon Sarwar 的 2026 年 12 月版](https://github.com/prans-code/gre-practice-centre/tree/60952229ca5418102872c60867578437a4a0c1c1)，保留 [MIT 许可](centre/LICENSE)。离线版去除了账户、云同步与外部字体。估分仅供练习。
+
+**ETS 数学复习**　[数学复习与样题页码](print-2026/README.md#ets-数学复习与样题) · [本机 PDF 校验表](print-2026/files.csv)
 
 **纸面练习**　[Quant Daily 数学 30 题](print-2026/quant-daily.pdf)按六个专题分组，[第 15 页起有解法](print-2026/quant-daily.pdf#page=15)。[可打印资料](print-2026/README.md)另列 MiM-Essay、TestPrepCake 和 Test Ninjas 的四套综合卷、各科练习、PrepDrills 数学公式及 ETS 数学复习册、语文和数学样题、解题策略、计算器与成绩使用指南等。这 33 份 PDF 仅下载到本机，见[原站直链及校验清单](print-2026/files.csv)。
 

@@ -331,9 +331,9 @@ awesome-toefl/writing/academic-discussion.md,11316,7c7587a3e14aab92be2474897fa33
 awesome-toefl/writing/email.md,8366,04b67831b05b2bed6c14fb8c3c8abb70cb0e004de5395460e2d2574ce51ac6b5,原件,https://github.com/WonderfulClaire/awesome-toefl/blob/c106b8d32a35c4f3340daa678defc63641e75af0/bank/writing/email.md,d1d40a2f0774ec18ec76e73e8f576e4e5a85d5bd
 by-date/2021-12-22.md,1288,76b38561d08cdcbe494c6b5a1b7e5f9d78b250af6b88126185980ae5c50f9bfb,网页索引与练习整理,by-date/sources.csv,
 by-date/2024-09-speaking.pdf,132448,424e9c416e75b337ed918738b6f97fe20b172724206a758cbabb2dd792e4e4a5,原件,https://www.joyboom.com/static/upload/file/20240926/1727349992393545.pdf,
-by-date/README.md,40652,6d725f4bbc004e205fcf09a079357daab6e6415b9d9d05682dfaca59faee6a87,网页索引与练习整理,by-date/sources.csv,
+by-date/README.md,41296,73e55213163800f5dce3b80af391a914be0f364d398eefd390bc6a97d5ba3ed8,网页索引与练习整理,by-date/sources.csv,
 by-date/email.md,6751,54d107c5a62ae9981122e758070a071bba20fcb8d92ba4914ad81b2aa86f208e,网页索引与练习整理,by-date/sources.csv,
-by-date/sources.csv,54116,e0d1c4a356adadff22d9bf1ba1ea55ac4496d75aab96576be0d197ea2a577315,网页校验表,各行原网页,
+by-date/sources.csv,54504,ba7a8fd61a0a6412ee0b5e077ce3417448d59e4ae2e73a4281c1a54d26b5e187,网页校验表,各行原网页,
 by-date/talk.md,8595,d479e12b52931903650b78e20d541cc302528e4d93873fa9a3660e07757993c6,网页索引与练习整理,by-date/sources.csv,
 elite/2022-Q1.pdf,778036,288217ea0c09e818647c655e1848b31d94dc2bf5da1e1fbc4ca041ba5686fe7b,原件,https://www.elite-center.com.tw/files/2022%20TOEFL%20iBT%E7%9C%9F%E9%A1%8C%E5%AD%A3%E5%A0%B1_%E7%AC%AC%E4%B8%80%E5%AD%A3.pdf,
 elite/2022-Q2.pdf,790920,5d38c11e1e1c59a535852bd3271884d9f30b05f4ade5742bf206514ffc54f703,原件,https://www.elite-center.com.tw/files/2022%20TOEFL%20iBT%E7%9C%9F%E9%A1%8C%E5%AD%A3%E5%A0%B1_%E7%AC%AC%E4%BA%8C%E5%AD%A3.pdf,
@@ -523,8 +523,8 @@ goodmocks/reading.pdf,373594,9e9089c94a641ed4be0d0624c7af96d7b933059085654bfa94c
 goodmocks/listening.pdf,437812,089f37923f783aaba2684a48aafed4a93e96c86d99f540e397a06e10ff552881,原站 PDF,https://goodmocks.com/downloads/toefl-2026-listening-practice-test.pdf,
 goodmocks/writing.pdf,353459,dd470b44f7f62465b249e767e812e1dbffc381f2f807b02f2238ace4a723034a,原站 PDF,https://goodmocks.com/downloads/toefl-2026-writing-practice-test.pdf,
 goodmocks/speaking.pdf,342480,c1f48af3a5dec625d5c9caffbb404206ab9f6acd6703340a731638dd34ed5e75,原站 PDF,https://goodmocks.com/downloads/toefl-2026-speaking-practice-test.pdf,
-by-date/topics.md,5856,69d2b2a5f123152b31abd876ab860629ca58e570a16f971f88eee7c1c329bca3,四科回忆整理及练习,by-date/sources.csv,
-print-2026/files.csv,250,a10b3e6deaa500baf816ec2fa0694a0ab91d0e38c39626001b13ee92201c76f5,本地 PDF 校验清单,各行原站链接,
+by-date/topics.md,7830,10559e1acbea4761ce99e4a86e689355a74fbd784bb320dc49d9a1150d4397dc,四科回忆整理及练习,by-date/sources.csv,
+print-2026/files.csv,449,d2827b449108c0937912f1b0c7c347fb1edf693d8a5d9c2b3533547d968bc4fb,本地 PDF 校验清单,各行原站链接,
 studio/LICENSE,1064,182fd85877b88b7bd2c9bfcb3264b36949dbb83c5fa90af773d1f31417a22128,上游原件,https://github.com/Obihang/toefl-prep-studio/blob/af793650f0a0ac3d9baf04005370becdc010fe1c/LICENSE,9ad8d89b8872745a0b009b7c6d3b406f76c6b755
 studio/coachCuratedBank.ts,111863,4639c43f7bc6377228d3a493bd0448f48137efdba0a772cb062f40edb2072a56,上游原件,https://github.com/Obihang/toefl-prep-studio/blob/af793650f0a0ac3d9baf04005370becdc010fe1c/src/utils/coachCuratedBank.ts,1b8ccf81e376e4ec6cbaf707b1ee5f647cafc70c
 studio/drills.md,75033,4ec3030608434aafb2a1ddd5825af277da99b73af6be3d83488c128e54108b3f,专项加练与范文,studio/coachCuratedBank.ts,
@@ -532,3 +532,14 @@ studio/mockExamSetsBank.ts,194737,34fcb2dfcb7ae33ec39d74208dfe564357031ce4e46492
 studio/set-1.md,56588,9220e30520ca07346ed308c9e00656511dae917db200c1ddd1a27386d4bd6e05,四科练习与解析,studio/mockExamSetsBank.ts,
 studio/set-2.md,53488,6f905eeee5b6bdca83ff16a4ae3b2defbfc513d11c06d352e553b06864a18a36,四科练习与解析,studio/mockExamSetsBank.ts,
 studio/set-3.md,53565,06db8288fef0987ce8300180389b499545ef091f4947a1246029584fa060495c,四科练习与解析,studio/mockExamSetsBank.ts,
+writing-lab/LICENSE,1070,852e408f0cfed5529b6ac0fc48a00f6a32c541df451d650f49c4fa61e733da04,上游原件,https://github.com/Marcuseternum/toefl-writing-lab/blob/6080e13dd38479793519eda31256e9c00c276581/LICENSE,5e03cc3eebd624ad3290b7fdbf7b207482f34e33
+writing-lab/data.js,8228,b2e3c93b867a7849289e21c4eee481d55f5bbc2bd6f29dfee5dce5d4003ce605,上游原件,https://github.com/Marcuseternum/toefl-writing-lab/blob/6080e13dd38479793519eda31256e9c00c276581/data.js,3e3432db0b40f790f44d69a4588956ed69d25e4b
+writing-lab/README.md,7485,28d877780eab0b83430d2aea53c0c6a6c5f5e32e99c90fb59612264befdeaf9f,写作专项练习,writing-lab/data.js,
+score-data/LICENSE-DATA.md,1491,fa075fb020d9b582f5267b275e0cb01db2d47bffd9b681845e6a3b81edcaca87,上游原件,https://github.com/toeflhub/toefl-2026-public-data/blob/77b5d0f61fbb50be72e453181180c9dcc2ccdf4a/LICENSE-DATA.md,55c34c8db2b19ad4aa8b67c3ba033ecfebb62ce0
+score-data/score-conversion.csv,2812,2e4e780a3375c875f2815a297a9405c9d28f81458fc43bee45840a1befca9aa2,上游原件,https://github.com/toeflhub/toefl-2026-public-data/blob/77b5d0f61fbb50be72e453181180c9dcc2ccdf4a/data/score-conversion.csv,a7ac1a7946c7648c49b2b18f1dbcd073ee8a0043
+score-data/universities.csv,22091,e2bad1533f64f0636aebaa6a47f8d9a81ccec39bc3b23478b2fb713fe9d5f633,删去引文和换算列,https://github.com/toeflhub/toefl-2026-public-data/blob/77b5d0f61fbb50be72e453181180c9dcc2ccdf4a/data/universities.csv,
+score-data/README.md,9799,d56023fe5e4baa35e6159e44a362b5f22633726db657e76873cf05ffc0ceeab2,分数与学校索引,score-data/universities.csv,
+by-date/discussion-2026-sources.csv,4397,bfdcb115c557ad60f7bfba66e4b1212e674ebf6f5bd0cfd614aafa57ba393970,学术讨论来源与网页校验,各行原网页,
+by-date/discussion-2026.md,14090,081548d1241934daffcbea4e17d07748aa5ccd03f24430ee530fd2dbec254326,学术讨论回忆话题改写,by-date/discussion-2026-sources.csv,
+print-2026/README.md,2132,dbe6a88396e5de3b43a67af7763f2559bb6c966589a970d1734459820ec2dc80,考试蓝图与打印页码,print-2026/files.csv,
+score-data/LICENSE,1065,9ca185390161ae325316bd63a247a4e85f0e9a910c687f5fbd19f23cb840c918,上游原件,https://github.com/toeflhub/toefl-2026-public-data/blob/77b5d0f61fbb50be72e453181180c9dcc2ccdf4a/LICENSE,b2288624c5ef9ca5806b5de2d1172530025d494c

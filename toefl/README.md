@@ -6,6 +6,8 @@
 
 ### TOEFL 官方练习
 
+[ETS 2026 考试蓝图与规格](print-2026/README.md)按页列出四科题型、计时和能力要求。原件仅存本机，索引含 ETS 下载地址。
+
 [ETS 新版考试概览](ETS-2026/overview.pdf)（2026 年版，28 页）含[阅读](ETS-2026/overview.pdf#page=5)、[听力](ETS-2026/overview.pdf#page=8)、[写作](ETS-2026/overview.pdf#page=13)和[口语](ETS-2026/overview.pdf#page=17)样题，第 21 页起介绍计分及评分标准。报名、证件和成绩寄送见 [2026–27 考生手册](ETS-2026/bulletin.pdf)（17 页）。
 
 **新版评分与题型**　[教师问答](ETS-2026/teacher-faq.pdf)介绍考试流程和题型变化。[评分指南](ETS-2026/scoring-guide.pdf)第 4 页说明各题型怎样计分，第 6 页介绍成绩单。要查新旧分数和 CEFR 等级，可看 [2026 年 4 月研究报告的表 6 和表 7](ETS-2026/scale.pdf#page=14)，与 IELTS 的比较见[附表 B1](ETS-2026/scale.pdf#page=24)。
@@ -84,7 +86,9 @@
 
 ### TOEFL 历年回忆题
 
-**2026 年四科回忆**　[六场话题与自测](by-date/topics.md)补入 [1 月 21 日](by-date/topics.md#d-203)、[2 月 1 日](by-date/topics.md#d-193)、[9 月 13 日](by-date/topics.md#d-1084074)、[12 月 5 日](by-date/topics.md#d-1088631)四个日期，并为 10 月 25 日和 11 月 22 日增加另一来源。每场附两道自编面试题与一个邮件任务。12 月 5 日按新航道标题列出，实际场次待确认。
+**2026 年学术讨论**　[6 月至 7 月的 32 题](by-date/discussion-2026.md)按「托你的福」9 个日期的[回忆记录](by-date/discussion-2026-sources.csv)改写，每题附两种立场和可展开的构思提示。同日邮件可交叉练习。本机另存话题摘录 `toefl/by-date/local/discussion-2026.txt`。
+
+**2026 年四科回忆**　[八篇回顾与自测](by-date/topics.md)覆盖 1、2、5、9、10、11、12 月，每篇附两道面试题与一个邮件任务。新增[5 月 24 日](by-date/topics.md#d-1639618)和[5 月 30 日](by-date/topics.md#d-1640442)两篇。后者标题与结尾日期冲突，5 月 30 日与 12 月 5 日的实际场次待确认。
 
 **2026 年面试口语**　[20 组 80 问](by-date/interview.md)按「托你的福」8 月 30 日至 11 月 14 日的七篇考后回忆改写，同类题合并练习。可按日期选题，逐问展开练习。另附[话题与网页校验表](by-date/interview-sources.csv)。
 
@@ -236,6 +240,10 @@
 </details>
 
 ### TOEFL 专项练习
+
+**2026 年写作练习**　[组句 5 题](writing-lab/README.md#组句)附答案与语法提示，另有[邮件 4 题](writing-lab/README.md#邮件)和[学术讨论 4 题](writing-lab/README.md#学术讨论)。题目为 TOEFL Writing Lab 原创模拟。
+
+**成绩与选校**　[11 档分数对照与院校查询](score-data/README.md)含 ToeflHub 2026 年 11 月整理的 24 所学校、71 条项目记录。区分最低分、建议分和竞争性分数，申请以项目官网为准。
 
 **听力自测与口语计时**　[phenethol 的 2026 年 11 月版](https://github.com/phenethol/toefl-coach/tree/d015fbf893c824eb7122386c47eb67838eaf3f7d)提供合成语音练习，保留 [MIT 许可](coach/LICENSE)。下载 HTML 后在浏览器打开，录音已嵌入。两套听力各 30 题，分两个固定阶段，得分仅供自测。
 
