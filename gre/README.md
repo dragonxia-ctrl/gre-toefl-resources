@@ -34,6 +34,8 @@
 
 ### GRE 历年回忆题
 
+**数学机经加练**　[24 题与中文解法](kmf/quant-extra.md)取材于考满分 2025 年 1 月至 2026 年 12 月的标注，分为[整数与代数](kmf/quant-extra.md#整数与代数)、[比较与统计](kmf/quant-extra.md#比较与统计)、[计数与概率](kmf/quant-extra.md#计数与概率)和[几何](kmf/quant-extra.md#平面与立体几何)。练习按考点改写，数值与问法有变化。[来源表](kmf/quant-extra-sources.csv)中的答案对应原页。原题摘录与 3 张题图仅存本机 `gre/kmf/local/quant-extra/`。
+
 **2025 至 2026 年单空填空**　[53 道五选一](kmf/single.md)按最近标注月份排列，附中文线索和可展开的答案。[逐题来源](kmf/single-sources.csv)列出机经月份、参考词和原页。练习重新编写了题干与干扰项，选项字母与原站不同。其中 36 道来源题可在已有社区题库中找到相近题干，另 17 道在这两库未匹配，原页摘录存放在本机 `gre/kmf/local/single.md`。
 
 **2025 至 2026 年阅读与逻辑**　[36 组 65 题](kmf/rc.md)按最近一次机经月份排序，附中文思考题、原题链接和可展开的参考答案。[逐题来源表](kmf/rc-sources.csv)保留所有区间内月份。题号 101239 的答案有疑点，已单独说明。题干与选项摘录仅保存在本机 `gre/kmf/local/rc.md`。
@@ -132,6 +134,8 @@
 </details>
 
 ### GRE 专项练习
+
+**GRE Quant Trainer**　[按 48 个考点选题](trainer/README.md) · [下载离线练习页](trainer/practice.html)。2026 年 10 月版覆盖算术、代数、几何和数据分析，405 个模板可生成不同数值或条件的模拟题。打开 HTML 后选 **Strategies** 看例题与策略，选 **Section test** 做 12 题和 15 题两节计时练习。进度保存在浏览器。[上游许可](trainer/LICENSE)
 
 **Guha 2026 年 12 月模拟题**　[语文 100 题](guha/verbal.md) · [数学 100 题](guha/quant.md) · [Issue 5 题与提纲](guha/issue.md)。另有[物理专项 469 题](guha/README.md#physics-subject-test)，按九个主题分册。均可展开核对答案或思路。[题库来源与许可](guha/README.md)
 

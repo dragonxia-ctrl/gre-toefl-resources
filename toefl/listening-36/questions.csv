@@ -1,0 +1,1658 @@
+﻿套号,模块,题号,题型,段落起点（秒）,段落终点（秒）,同题首次位置,本机音频
+1,M1,1,BR,52.7,55.1,,local/audio/t1/M1.mp3
+1,M1,2,BR,57.3,59.8,,local/audio/t1/M1.mp3
+1,M1,3,BR,63.1,66.2,,local/audio/t1/M1.mp3
+1,M1,4,BR,68.7,71.0,,local/audio/t1/M1.mp3
+1,M1,5,BR,75.5,78.5,,local/audio/t1/M1.mp3
+1,M1,6,BR,81.4,83.6,,local/audio/t1/M1.mp3
+1,M1,7,BR,88.0,91.9,,local/audio/t1/M1.mp3
+1,M1,8,BR,94.2,97.0,,local/audio/t1/M1.mp3
+1,M1,9,BR,99.5,103.5,,local/audio/t1/M1.mp3
+1,M1,10,BR,106.0,108.6,,local/audio/t1/M1.mp3
+1,M1,11,BR,111.3,113.5,,local/audio/t1/M1.mp3
+1,M1,12,BR,117.6,119.6,,local/audio/t1/M1.mp3
+1,M1,13,CON,136.4,163.2,,local/audio/t1/M1.mp3
+1,M1,14,CON,136.4,163.2,,local/audio/t1/M1.mp3
+1,M1,15,CON,168.0,188.2,,local/audio/t1/M1.mp3
+1,M1,16,CON,168.0,188.2,,local/audio/t1/M1.mp3
+1,M1,17,CON,203.5,234.2,,local/audio/t1/M1.mp3
+1,M1,18,CON,203.5,234.2,,local/audio/t1/M1.mp3
+1,M1,19,ANN,238.0,270.5,,local/audio/t1/M1.mp3
+1,M1,20,ANN,238.0,270.5,,local/audio/t1/M1.mp3
+1,M1,21,ANN,273.5,307.5,,local/audio/t1/M1.mp3
+1,M1,22,ANN,273.5,307.5,,local/audio/t1/M1.mp3
+1,M1,23,ANN,312.0,351.8,,local/audio/t1/M1.mp3
+1,M1,24,ANN,312.0,351.8,,local/audio/t1/M1.mp3
+1,M1,25,Talk,351.8,448.0,,local/audio/t1/M1.mp3
+1,M1,26,Talk,351.8,448.0,,local/audio/t1/M1.mp3
+1,M1,27,Talk,351.8,448.0,,local/audio/t1/M1.mp3
+1,M1,28,Talk,351.8,448.0,,local/audio/t1/M1.mp3
+1,M1,29,Talk,451.0,575.5,,local/audio/t1/M1.mp3
+1,M1,30,Talk,451.0,575.5,,local/audio/t1/M1.mp3
+1,M1,31,Talk,451.0,575.5,,local/audio/t1/M1.mp3
+1,M1,32,Talk,451.0,575.5,,local/audio/t1/M1.mp3
+1,M2,1,BR,50.1,52.3,,local/audio/t1/M2.mp3
+1,M2,2,BR,55.1,58.4,,local/audio/t1/M2.mp3
+1,M2,3,BR,61.2,63.7,,local/audio/t1/M2.mp3
+1,M2,4,CON,80.8,111.5,,local/audio/t1/M2.mp3
+1,M2,5,CON,80.8,111.5,,local/audio/t1/M2.mp3
+1,M2,6,CON,124.8,168.0,,local/audio/t1/M2.mp3
+1,M2,7,CON,124.8,168.0,,local/audio/t1/M2.mp3
+1,M2,8,Talk,177.5,295.5,,local/audio/t1/M2.mp3
+1,M2,9,Talk,177.5,295.5,,local/audio/t1/M2.mp3
+1,M2,10,Talk,177.5,295.5,,local/audio/t1/M2.mp3
+1,M2,11,Talk,177.5,295.5,,local/audio/t1/M2.mp3
+1,M2,12,Talk,304.4,450.5,,local/audio/t1/M2.mp3
+1,M2,13,Talk,304.4,450.5,,local/audio/t1/M2.mp3
+1,M2,14,Talk,304.4,450.5,,local/audio/t1/M2.mp3
+1,M2,15,Talk,304.4,450.5,,local/audio/t1/M2.mp3
+2,M1,1,BR,40.44,42.8,,local/audio/t2/M1.mp3
+2,M1,2,BR,44.19,46.48,,local/audio/t2/M1.mp3
+2,M1,3,BR,48.12,51.19,T1 M1 Q3,local/audio/t2/M1.mp3
+2,M1,4,BR,52.5,54.81,T1 M1 Q4,local/audio/t2/M1.mp3
+2,M1,5,BR,56.02,60.01,,local/audio/t2/M1.mp3
+2,M1,6,BR,61.46,63.14,,local/audio/t2/M1.mp3
+2,M1,7,BR,64.36,66.82,,local/audio/t2/M1.mp3
+2,M1,8,BR,68.01,70.64,T1 M1 Q8,local/audio/t2/M1.mp3
+2,M1,9,BR,71.93,74.1,,local/audio/t2/M1.mp3
+2,M1,10,BR,75.0,76.83,,local/audio/t2/M1.mp3
+2,M1,11,BR,77.6,79.61,,local/audio/t2/M1.mp3
+2,M1,12,BR,80.32,83.53,,local/audio/t2/M1.mp3
+2,M1,13,CON,97.66,134.11,,local/audio/t2/M1.mp3
+2,M1,14,CON,97.66,134.11,,local/audio/t2/M1.mp3
+2,M1,15,CON,135.8,168.71,,local/audio/t2/M1.mp3
+2,M1,16,CON,135.8,168.71,,local/audio/t2/M1.mp3
+2,M1,17,CON,170.61,203.88,,local/audio/t2/M1.mp3
+2,M1,18,CON,170.61,203.88,,local/audio/t2/M1.mp3
+2,M1,19,ANN,205.72,244.06,,local/audio/t2/M1.mp3
+2,M1,20,ANN,205.72,244.06,,local/audio/t2/M1.mp3
+2,M1,21,ANN,245.98,278.33,T1 M1 Q19,local/audio/t2/M1.mp3
+2,M1,22,ANN,245.98,278.33,T1 M1 Q20,local/audio/t2/M1.mp3
+2,M1,23,ANN,281.56,318.04,,local/audio/t2/M1.mp3
+2,M1,24,ANN,281.56,318.04,,local/audio/t2/M1.mp3
+2,M1,25,Talk,321.76,430.49,,local/audio/t2/M1.mp3
+2,M1,26,Talk,321.76,430.49,,local/audio/t2/M1.mp3
+2,M1,27,Talk,321.76,430.49,,local/audio/t2/M1.mp3
+2,M1,28,Talk,321.76,430.49,,local/audio/t2/M1.mp3
+2,M1,29,Talk,430.93,516.89,,local/audio/t2/M1.mp3
+2,M1,30,Talk,430.93,516.89,,local/audio/t2/M1.mp3
+2,M1,31,Talk,430.93,516.89,,local/audio/t2/M1.mp3
+2,M1,32,Talk,430.93,516.89,,local/audio/t2/M1.mp3
+2,M2,1,BR,41.07,44.34,,local/audio/t2/M2.mp3
+2,M2,2,BR,46.8,49.74,,local/audio/t2/M2.mp3
+2,M2,3,BR,51.58,54.73,,local/audio/t2/M2.mp3
+2,M2,4,CON,69.2,135.94,,local/audio/t2/M2.mp3
+2,M2,5,CON,69.2,135.94,,local/audio/t2/M2.mp3
+2,M2,6,CON,139.1,175.92,,local/audio/t2/M2.mp3
+2,M2,7,CON,139.1,175.92,,local/audio/t2/M2.mp3
+2,M2,8,Talk,176.36,278.62,,local/audio/t2/M2.mp3
+2,M2,9,Talk,176.36,278.62,,local/audio/t2/M2.mp3
+2,M2,10,Talk,176.36,278.62,,local/audio/t2/M2.mp3
+2,M2,11,Talk,176.36,278.62,,local/audio/t2/M2.mp3
+2,M2,12,Talk,280.29,380.64,,local/audio/t2/M2.mp3
+2,M2,13,Talk,280.29,380.64,,local/audio/t2/M2.mp3
+2,M2,14,Talk,280.29,380.64,,local/audio/t2/M2.mp3
+2,M2,15,Talk,280.29,380.64,,local/audio/t2/M2.mp3
+3,M1,1,BR,41.99,43.81,,local/audio/t3/M1.mp3
+3,M1,2,BR,46.56,48.29,,local/audio/t3/M1.mp3
+3,M1,3,BR,50.89,53.98,T1 M1 Q3,local/audio/t3/M1.mp3
+3,M1,4,BR,55.72,58.02,T1 M1 Q4,local/audio/t3/M1.mp3
+3,M1,5,BR,61.41,64.48,,local/audio/t3/M1.mp3
+3,M1,6,BR,68.32,70.17,,local/audio/t3/M1.mp3
+3,M1,7,BR,75.09,76.8,,local/audio/t3/M1.mp3
+3,M1,8,BR,80.15,82.73,T1 M1 Q8,local/audio/t3/M1.mp3
+3,M1,9,BR,85.79,88.4,,local/audio/t3/M1.mp3
+3,M1,10,BR,92.22,94.52,,local/audio/t3/M1.mp3
+3,M1,11,BR,98.31,100.31,T2 M1 Q11,local/audio/t3/M1.mp3
+3,M1,12,BR,103.77,106.88,,local/audio/t3/M1.mp3
+3,M1,13,CON,123.52,155.84,,local/audio/t3/M1.mp3
+3,M1,14,CON,123.52,155.84,,local/audio/t3/M1.mp3
+3,M1,15,CON,161.82,204.31,,local/audio/t3/M1.mp3
+3,M1,16,CON,161.82,204.31,,local/audio/t3/M1.mp3
+3,M1,17,CON,204.74,240.36,,local/audio/t3/M1.mp3
+3,M1,18,CON,204.74,240.36,,local/audio/t3/M1.mp3
+3,M1,19,ANN,242.29,277.38,,local/audio/t3/M1.mp3
+3,M1,20,ANN,242.29,277.38,,local/audio/t3/M1.mp3
+3,M1,21,ANN,279.24,314.12,,local/audio/t3/M1.mp3
+3,M1,22,ANN,279.24,314.12,,local/audio/t3/M1.mp3
+3,M1,23,ANN,321.21,353.38,T1 M1 Q19,local/audio/t3/M1.mp3
+3,M1,24,ANN,321.21,353.38,T1 M1 Q20,local/audio/t3/M1.mp3
+3,M1,25,Talk,365.32,466.29,,local/audio/t3/M1.mp3
+3,M1,26,Talk,365.32,466.29,,local/audio/t3/M1.mp3
+3,M1,27,Talk,365.32,466.29,,local/audio/t3/M1.mp3
+3,M1,28,Talk,365.32,466.29,,local/audio/t3/M1.mp3
+3,M1,29,Talk,468.2,549.28,T2 M1 Q25,local/audio/t3/M1.mp3
+3,M1,30,Talk,468.2,549.28,T2 M1 Q26,local/audio/t3/M1.mp3
+3,M1,31,Talk,468.2,549.28,T2 M1 Q27,local/audio/t3/M1.mp3
+3,M1,32,Talk,468.2,549.28,T2 M1 Q28,local/audio/t3/M1.mp3
+3,M2,1,BR,43.2,45.72,,local/audio/t3/M2.mp3
+3,M2,2,BR,47.96,50.07,,local/audio/t3/M2.mp3
+3,M2,3,BR,52.06,54.03,,local/audio/t3/M2.mp3
+3,M2,4,BR,55.9,58.28,,local/audio/t3/M2.mp3
+3,M2,5,BR,60.41,63.22,,local/audio/t3/M2.mp3
+3,M2,6,BR,65.45,68.41,,local/audio/t3/M2.mp3
+3,M2,7,BR,69.93,73.11,,local/audio/t3/M2.mp3
+3,M2,8,CON,87.94,125.55,,local/audio/t3/M2.mp3
+3,M2,9,CON,87.94,125.55,,local/audio/t3/M2.mp3
+3,M2,10,CON,127.27,153.57,,local/audio/t3/M2.mp3
+3,M2,11,CON,127.27,153.57,,local/audio/t3/M2.mp3
+3,M2,12,ANN,155.63,182.77,,local/audio/t3/M2.mp3
+3,M2,13,ANN,155.63,182.77,,local/audio/t3/M2.mp3
+3,M2,14,ANN,185.58,218.18,,local/audio/t3/M2.mp3
+3,M2,15,ANN,185.58,218.18,,local/audio/t3/M2.mp3
+4,M1,1,BR,41.13,43.65,,local/audio/t4/M1.mp3
+4,M1,2,BR,45.86,48.91,,local/audio/t4/M1.mp3
+4,M1,3,BR,50.41,52.75,,local/audio/t4/M1.mp3
+4,M1,4,BR,53.83,56.85,,local/audio/t4/M1.mp3
+4,M1,5,BR,58.08,60.55,,local/audio/t4/M1.mp3
+4,M1,6,BR,61.17,63.48,,local/audio/t4/M1.mp3
+4,M1,7,BR,64.27,65.88,,local/audio/t4/M1.mp3
+4,M1,8,BR,66.55,71.67,,local/audio/t4/M1.mp3
+4,M1,9,BR,72.29,74.12,,local/audio/t4/M1.mp3
+4,M1,10,BR,75.17,77.77,,local/audio/t4/M1.mp3
+4,M1,11,BR,78.93,82.32,,local/audio/t4/M1.mp3
+4,M1,12,BR,83.25,95.37,,local/audio/t4/M1.mp3
+4,M1,13,CON,100.13,127.18,,local/audio/t4/M1.mp3
+4,M1,14,CON,100.13,127.18,,local/audio/t4/M1.mp3
+4,M1,15,CON,128.89,156.83,,local/audio/t4/M1.mp3
+4,M1,16,CON,128.89,156.83,,local/audio/t4/M1.mp3
+4,M1,17,CON,158.44,189.94,,local/audio/t4/M1.mp3
+4,M1,18,CON,158.44,189.94,,local/audio/t4/M1.mp3
+4,M1,19,ANN,191.83,226.19,,local/audio/t4/M1.mp3
+4,M1,20,ANN,191.83,226.19,,local/audio/t4/M1.mp3
+4,M1,21,ANN,228.31,261.08,,local/audio/t4/M1.mp3
+4,M1,22,ANN,228.31,261.08,,local/audio/t4/M1.mp3
+4,M1,23,ANN,262.64,294.43,,local/audio/t4/M1.mp3
+4,M1,24,ANN,262.64,294.43,,local/audio/t4/M1.mp3
+4,M1,25,Talk,294.87,399.84,,local/audio/t4/M1.mp3
+4,M1,26,Talk,294.87,399.84,,local/audio/t4/M1.mp3
+4,M1,27,Talk,294.87,399.84,,local/audio/t4/M1.mp3
+4,M1,28,Talk,294.87,399.84,,local/audio/t4/M1.mp3
+4,M1,29,Talk,400.28,520.79,,local/audio/t4/M1.mp3
+4,M1,30,Talk,400.28,520.79,,local/audio/t4/M1.mp3
+4,M1,31,Talk,400.28,520.79,,local/audio/t4/M1.mp3
+4,M1,32,Talk,400.28,520.79,,local/audio/t4/M1.mp3
+4,M2,1,BR,42.0,44.58,,local/audio/t4/M2.mp3
+4,M2,2,BR,46.1,50.08,,local/audio/t4/M2.mp3
+4,M2,3,BR,51.37,53.42,,local/audio/t4/M2.mp3
+4,M2,4,CON,66.96,108.42,,local/audio/t4/M2.mp3
+4,M2,5,CON,66.96,108.42,,local/audio/t4/M2.mp3
+4,M2,6,CON,110.06,141.23,,local/audio/t4/M2.mp3
+4,M2,7,CON,110.06,141.23,,local/audio/t4/M2.mp3
+4,M2,8,Talk,142.85,245.92,,local/audio/t4/M2.mp3
+4,M2,9,Talk,142.85,245.92,,local/audio/t4/M2.mp3
+4,M2,10,Talk,142.85,245.92,,local/audio/t4/M2.mp3
+4,M2,11,Talk,142.85,245.92,,local/audio/t4/M2.mp3
+4,M2,12,Talk,248.99,357.4,,local/audio/t4/M2.mp3
+4,M2,13,Talk,248.99,357.4,,local/audio/t4/M2.mp3
+4,M2,14,Talk,248.99,357.4,,local/audio/t4/M2.mp3
+4,M2,15,Talk,248.99,357.4,,local/audio/t4/M2.mp3
+5,M1,1,BR,43.08,45.69,,local/audio/t5/M1.mp3
+5,M1,2,BR,48.32,49.93,,local/audio/t5/M1.mp3
+5,M1,3,BR,52.4,54.7,T4 M1 Q3,local/audio/t5/M1.mp3
+5,M1,4,BR,58.13,61.17,T4 M1 Q4,local/audio/t5/M1.mp3
+5,M1,5,BR,63.23,65.78,,local/audio/t5/M1.mp3
+5,M1,6,BR,69.09,72.06,,local/audio/t5/M1.mp3
+5,M1,7,BR,74.2,75.97,,local/audio/t5/M1.mp3
+5,M1,8,BR,78.93,81.73,T4 M1 Q8,local/audio/t5/M1.mp3
+5,M1,9,BR,84.51,86.4,,local/audio/t5/M1.mp3
+5,M1,10,BR,89.86,93.02,,local/audio/t5/M1.mp3
+5,M1,11,BR,96.29,98.89,T4 M1 Q11,local/audio/t5/M1.mp3
+5,M1,12,BR,101.7,104.28,,local/audio/t5/M1.mp3
+5,M1,13,CON,121.45,161.12,,local/audio/t5/M1.mp3
+5,M1,14,CON,121.45,161.12,,local/audio/t5/M1.mp3
+5,M1,15,CON,162.94,198.67,,local/audio/t5/M1.mp3
+5,M1,16,CON,162.94,198.67,,local/audio/t5/M1.mp3
+5,M1,17,CON,200.05,233.05,T4 M1 Q17,local/audio/t5/M1.mp3
+5,M1,18,CON,200.05,233.05,T4 M1 Q18,local/audio/t5/M1.mp3
+5,M1,19,ANN,234.95,270.47,,local/audio/t5/M1.mp3
+5,M1,20,ANN,234.95,270.47,,local/audio/t5/M1.mp3
+5,M1,21,ANN,272.34,316.06,,local/audio/t5/M1.mp3
+5,M1,22,ANN,272.34,316.06,,local/audio/t5/M1.mp3
+5,M1,23,ANN,317.81,358.48,,local/audio/t5/M1.mp3
+5,M1,24,ANN,317.81,358.48,,local/audio/t5/M1.mp3
+5,M1,25,Talk,360.13,456.84,,local/audio/t5/M1.mp3
+5,M1,26,Talk,360.13,456.84,,local/audio/t5/M1.mp3
+5,M1,27,Talk,360.13,456.84,,local/audio/t5/M1.mp3
+5,M1,28,Talk,360.13,456.84,,local/audio/t5/M1.mp3
+5,M1,29,Talk,462.42,551.61,T4 M1 Q29,local/audio/t5/M1.mp3
+5,M1,30,Talk,462.42,551.61,T4 M1 Q30,local/audio/t5/M1.mp3
+5,M1,31,Talk,462.42,551.61,T4 M1 Q31,local/audio/t5/M1.mp3
+5,M1,32,Talk,462.42,551.61,T4 M1 Q32,local/audio/t5/M1.mp3
+5,M2,1,BR,42.53,47.76,,local/audio/t5/M2.mp3
+5,M2,2,BR,48.47,50.89,,local/audio/t5/M2.mp3
+5,M2,3,BR,51.85,55.12,,local/audio/t5/M2.mp3
+5,M2,4,CON,70.41,111.42,,local/audio/t5/M2.mp3
+5,M2,5,CON,70.41,111.42,,local/audio/t5/M2.mp3
+5,M2,6,CON,113.16,158.52,,local/audio/t5/M2.mp3
+5,M2,7,CON,113.16,158.52,,local/audio/t5/M2.mp3
+5,M2,8,Talk,160.43,257.25,,local/audio/t5/M2.mp3
+5,M2,9,Talk,160.43,257.25,,local/audio/t5/M2.mp3
+5,M2,10,Talk,160.43,257.25,,local/audio/t5/M2.mp3
+5,M2,11,Talk,160.43,257.25,,local/audio/t5/M2.mp3
+5,M2,12,Talk,257.65,390.15,,local/audio/t5/M2.mp3
+5,M2,13,Talk,257.65,390.15,,local/audio/t5/M2.mp3
+5,M2,14,Talk,257.65,390.15,,local/audio/t5/M2.mp3
+5,M2,15,Talk,257.65,390.15,,local/audio/t5/M2.mp3
+6,M1,1,BR,40.55,42.48,,local/audio/t6/M1.mp3
+6,M1,2,BR,43.35,44.76,,local/audio/t6/M1.mp3
+6,M1,3,BR,46.32,49.2,,local/audio/t6/M1.mp3
+6,M1,4,BR,50.14,53.46,,local/audio/t6/M1.mp3
+6,M1,5,BR,54.47,57.5,,local/audio/t6/M1.mp3
+6,M1,6,BR,58.61,61.52,,local/audio/t6/M1.mp3
+6,M1,7,BR,62.12,63.83,,local/audio/t6/M1.mp3
+6,M1,8,BR,65.67,68.16,,local/audio/t6/M1.mp3
+6,M1,9,BR,69.24,71.13,,local/audio/t6/M1.mp3
+6,M1,10,BR,72.28,74.09,,local/audio/t6/M1.mp3
+6,M1,11,BR,75.41,78.8,,local/audio/t6/M1.mp3
+6,M1,12,BR,79.86,81.66,,local/audio/t6/M1.mp3
+6,M1,13,CON,95.86,133.18,,local/audio/t6/M1.mp3
+6,M1,14,CON,95.86,133.18,,local/audio/t6/M1.mp3
+6,M1,15,CON,135.12,160.03,,local/audio/t6/M1.mp3
+6,M1,16,CON,135.12,160.03,,local/audio/t6/M1.mp3
+6,M1,17,CON,161.74,187.61,,local/audio/t6/M1.mp3
+6,M1,18,CON,161.74,187.61,,local/audio/t6/M1.mp3
+6,M1,19,ANN,189.26,219.11,,local/audio/t6/M1.mp3
+6,M1,20,ANN,189.26,219.11,,local/audio/t6/M1.mp3
+6,M1,21,ANN,220.84,245.04,,local/audio/t6/M1.mp3
+6,M1,22,ANN,220.84,245.04,,local/audio/t6/M1.mp3
+6,M1,23,ANN,247.03,280.01,,local/audio/t6/M1.mp3
+6,M1,24,ANN,247.03,280.01,,local/audio/t6/M1.mp3
+6,M1,25,Talk,281.38,379.97,,local/audio/t6/M1.mp3
+6,M1,26,Talk,281.38,379.97,,local/audio/t6/M1.mp3
+6,M1,27,Talk,281.38,379.97,,local/audio/t6/M1.mp3
+6,M1,28,Talk,281.38,379.97,,local/audio/t6/M1.mp3
+6,M1,29,Talk,381.6,476.33,,local/audio/t6/M1.mp3
+6,M1,30,Talk,381.6,476.33,,local/audio/t6/M1.mp3
+6,M1,31,Talk,381.6,476.33,,local/audio/t6/M1.mp3
+6,M1,32,Talk,381.6,476.33,,local/audio/t6/M1.mp3
+6,M2,1,BR,41.61,44.07,,local/audio/t6/M2.mp3
+6,M2,2,BR,46.01,48.77,,local/audio/t6/M2.mp3
+6,M2,3,BR,50.1,51.96,,local/audio/t6/M2.mp3
+6,M2,4,CON,65.85,107.44,,local/audio/t6/M2.mp3
+6,M2,5,CON,65.85,107.44,,local/audio/t6/M2.mp3
+6,M2,6,CON,109.41,173.3,,local/audio/t6/M2.mp3
+6,M2,7,CON,109.41,173.3,,local/audio/t6/M2.mp3
+6,M2,8,Talk,173.85,289.15,,local/audio/t6/M2.mp3
+6,M2,9,Talk,173.85,289.15,,local/audio/t6/M2.mp3
+6,M2,10,Talk,173.85,289.15,,local/audio/t6/M2.mp3
+6,M2,11,Talk,173.85,289.15,,local/audio/t6/M2.mp3
+6,M2,12,Talk,290.27,410.05,,local/audio/t6/M2.mp3
+6,M2,13,Talk,290.27,410.05,,local/audio/t6/M2.mp3
+6,M2,14,Talk,290.27,410.05,,local/audio/t6/M2.mp3
+6,M2,15,Talk,290.27,410.05,,local/audio/t6/M2.mp3
+7,M1,1,BR,42.87,45.84,,local/audio/t7/M1.mp3
+7,M1,2,BR,46.54,52.44,,local/audio/t7/M1.mp3
+7,M1,3,BR,53.19,59.39,,local/audio/t7/M1.mp3
+7,M1,4,BR,60.02,61.91,,local/audio/t7/M1.mp3
+7,M1,5,BR,62.76,66.24,,local/audio/t7/M1.mp3
+7,M1,6,BR,67.03,80.74,,local/audio/t7/M1.mp3
+7,M1,7,BR,81.49,84.62,,local/audio/t7/M1.mp3
+7,M1,8,BR,85.42,97.54,,local/audio/t7/M1.mp3
+7,M1,9,BR,98.57,100.44,,local/audio/t7/M1.mp3
+7,M1,10,BR,102.23,130.09,,local/audio/t7/M1.mp3
+7,M1,11,BR,133.65,135.31,,local/audio/t7/M1.mp3
+7,M1,12,BR,137.25,140.88,,local/audio/t7/M1.mp3
+7,M1,13,CON,151.07,167.7,,local/audio/t7/M1.mp3
+7,M1,14,CON,151.07,167.7,,local/audio/t7/M1.mp3
+7,M1,15,CON,169.57,206.37,,local/audio/t7/M1.mp3
+7,M1,16,CON,169.57,206.37,,local/audio/t7/M1.mp3
+7,M1,17,CON,208.18,244.09,,local/audio/t7/M1.mp3
+7,M1,18,CON,208.18,244.09,,local/audio/t7/M1.mp3
+7,M1,19,ANN,246.82,250.15,,local/audio/t7/M1.mp3
+7,M1,20,ANN,246.82,250.15,,local/audio/t7/M1.mp3
+7,M1,21,ANN,252.02,280.3,,local/audio/t7/M1.mp3
+7,M1,22,ANN,252.02,280.3,,local/audio/t7/M1.mp3
+7,M1,23,ANN,281.96,320.27,,local/audio/t7/M1.mp3
+7,M1,24,ANN,281.96,320.27,,local/audio/t7/M1.mp3
+7,M1,25,Talk,322.22,415.41,,local/audio/t7/M1.mp3
+7,M1,26,Talk,322.22,415.41,,local/audio/t7/M1.mp3
+7,M1,27,Talk,322.22,415.41,,local/audio/t7/M1.mp3
+7,M1,28,Talk,322.22,415.41,,local/audio/t7/M1.mp3
+7,M1,29,Talk,417.03,491.86,,local/audio/t7/M1.mp3
+7,M1,30,Talk,417.03,491.86,,local/audio/t7/M1.mp3
+7,M1,31,Talk,417.03,491.86,,local/audio/t7/M1.mp3
+7,M1,32,Talk,417.03,491.86,,local/audio/t7/M1.mp3
+7,M2,1,BR,108.5,113.66,,local/audio/t7/M2.mp3
+7,M2,2,BR,114.4,119.53,,local/audio/t7/M2.mp3
+7,M2,3,BR,120.37,126.43,,local/audio/t7/M2.mp3
+7,M2,4,CON,144.25,177.63,,local/audio/t7/M2.mp3
+7,M2,5,CON,144.25,177.63,,local/audio/t7/M2.mp3
+7,M2,6,CON,177.63,207.05,,local/audio/t7/M2.mp3
+7,M2,7,CON,177.63,207.05,,local/audio/t7/M2.mp3
+7,M2,8,Talk,207.05,288.03,,local/audio/t7/M2.mp3
+7,M2,9,Talk,207.05,288.03,,local/audio/t7/M2.mp3
+7,M2,10,Talk,207.05,288.03,,local/audio/t7/M2.mp3
+7,M2,11,Talk,207.05,288.03,,local/audio/t7/M2.mp3
+7,M2,12,Talk,288.03,371.0,,local/audio/t7/M2.mp3
+7,M2,13,Talk,288.03,371.0,,local/audio/t7/M2.mp3
+7,M2,14,Talk,288.03,371.0,,local/audio/t7/M2.mp3
+7,M2,15,Talk,288.03,371.0,,local/audio/t7/M2.mp3
+8,M1,1,BR,42.29,75.49,,local/audio/t8/M1.mp3
+8,M1,2,BR,76.19,88.3,T7 M1 Q2,local/audio/t8/M1.mp3
+8,M1,3,BR,91.0,92.69,,local/audio/t8/M1.mp3
+8,M1,4,BR,94.6,120.92,T7 M1 Q4,local/audio/t8/M1.mp3
+8,M1,5,BR,124.13,125.66,,local/audio/t8/M1.mp3
+8,M1,6,BR,127.74,132.04,T7 M1 Q6,local/audio/t8/M1.mp3
+8,M1,7,BR,132.67,152.23,,local/audio/t8/M1.mp3
+8,M1,8,BR,154.17,155.83,,local/audio/t8/M1.mp3
+8,M1,9,BR,157.71,184.55,,local/audio/t8/M1.mp3
+8,M1,10,BR,187.43,189.66,T7 M1 Q10,local/audio/t8/M1.mp3
+8,M1,11,BR,191.78,208.82,T6 M1 Q12,local/audio/t8/M1.mp3
+8,M1,12,BR,209.73,218.99,,local/audio/t8/M1.mp3
+8,M1,13,CON,238.82,274.47,,local/audio/t8/M1.mp3
+8,M1,14,CON,238.82,274.47,,local/audio/t8/M1.mp3
+8,M1,15,CON,276.09,313.29,,local/audio/t8/M1.mp3
+8,M1,16,CON,276.09,313.29,,local/audio/t8/M1.mp3
+8,M1,17,CON,314.9,342.39,,local/audio/t8/M1.mp3
+8,M1,18,CON,314.9,342.39,,local/audio/t8/M1.mp3
+8,M1,19,ANN,342.83,378.06,,local/audio/t8/M1.mp3
+8,M1,20,ANN,342.83,378.06,,local/audio/t8/M1.mp3
+8,M1,21,ANN,378.73,406.43,,local/audio/t8/M1.mp3
+8,M1,22,ANN,378.73,406.43,,local/audio/t8/M1.mp3
+8,M1,23,ANN,406.89,440.8,,local/audio/t8/M1.mp3
+8,M1,24,ANN,406.89,440.8,,local/audio/t8/M1.mp3
+8,M1,25,Talk,442.86,534.26,,local/audio/t8/M1.mp3
+8,M1,26,Talk,442.86,534.26,,local/audio/t8/M1.mp3
+8,M1,27,Talk,442.86,534.26,,local/audio/t8/M1.mp3
+8,M1,28,Talk,442.86,534.26,,local/audio/t8/M1.mp3
+8,M1,29,Talk,534.67,566.86,,local/audio/t8/M1.mp3
+8,M1,30,Talk,534.67,566.86,,local/audio/t8/M1.mp3
+8,M1,31,Talk,534.67,566.86,,local/audio/t8/M1.mp3
+8,M1,32,Talk,534.67,566.86,,local/audio/t8/M1.mp3
+8,M2,1,BR,42.02,47.57,,local/audio/t8/M2.mp3
+8,M2,2,BR,48.27,52.21,,local/audio/t8/M2.mp3
+8,M2,3,BR,52.83,64.95,,local/audio/t8/M2.mp3
+8,M2,4,CON,69.55,103.97,,local/audio/t8/M2.mp3
+8,M2,5,CON,69.55,103.97,,local/audio/t8/M2.mp3
+8,M2,6,CON,105.76,142.05,,local/audio/t8/M2.mp3
+8,M2,7,CON,105.76,142.05,,local/audio/t8/M2.mp3
+8,M2,8,Talk,143.98,237.48,,local/audio/t8/M2.mp3
+8,M2,9,Talk,143.98,237.48,,local/audio/t8/M2.mp3
+8,M2,10,Talk,143.98,237.48,,local/audio/t8/M2.mp3
+8,M2,11,Talk,143.98,237.48,,local/audio/t8/M2.mp3
+8,M2,12,Talk,239.21,373.24,,local/audio/t8/M2.mp3
+8,M2,13,Talk,239.21,373.24,,local/audio/t8/M2.mp3
+8,M2,14,Talk,239.21,373.24,,local/audio/t8/M2.mp3
+8,M2,15,Talk,239.21,373.24,,local/audio/t8/M2.mp3
+9,M1,1,BR,46.51,48.86,,local/audio/t9/M1.mp3
+9,M1,2,BR,49.94,51.6,,local/audio/t9/M1.mp3
+9,M1,3,BR,53.34,55.66,,local/audio/t9/M1.mp3
+9,M1,4,BR,58.08,61.14,T4 M1 Q4,local/audio/t9/M1.mp3
+9,M1,5,BR,63.42,65.03,,local/audio/t9/M1.mp3
+9,M1,6,BR,66.91,68.84,,local/audio/t9/M1.mp3
+9,M1,7,BR,70.61,73.77,,local/audio/t9/M1.mp3
+9,M1,8,BR,75.3,77.94,,local/audio/t9/M1.mp3
+9,M1,9,BR,80.22,83.0,T4 M1 Q8,local/audio/t9/M1.mp3
+9,M1,10,BR,86.44,88.96,,local/audio/t9/M1.mp3
+9,M1,11,BR,91.44,94.04,T4 M1 Q11,local/audio/t9/M1.mp3
+9,M1,12,BR,95.96,98.95,,local/audio/t9/M1.mp3
+9,M1,13,CON,115.22,162.0,,local/audio/t9/M1.mp3
+9,M1,14,CON,115.22,162.0,,local/audio/t9/M1.mp3
+9,M1,15,CON,163.79,196.3,,local/audio/t9/M1.mp3
+9,M1,16,CON,163.79,196.3,,local/audio/t9/M1.mp3
+9,M1,17,CON,197.99,229.65,,local/audio/t9/M1.mp3
+9,M1,18,CON,197.99,229.65,,local/audio/t9/M1.mp3
+9,M1,19,ANN,231.36,263.8,,local/audio/t9/M1.mp3
+9,M1,20,ANN,231.36,263.8,,local/audio/t9/M1.mp3
+9,M1,21,ANN,267.11,306.42,,local/audio/t9/M1.mp3
+9,M1,22,ANN,267.11,306.42,,local/audio/t9/M1.mp3
+9,M1,23,ANN,317.35,359.08,,local/audio/t9/M1.mp3
+9,M1,24,ANN,317.35,359.08,,local/audio/t9/M1.mp3
+9,M1,25,Talk,360.8,480.84,,local/audio/t9/M1.mp3
+9,M1,26,Talk,360.8,480.84,,local/audio/t9/M1.mp3
+9,M1,27,Talk,360.8,480.84,,local/audio/t9/M1.mp3
+9,M1,28,Talk,360.8,480.84,,local/audio/t9/M1.mp3
+9,M1,29,Talk,489.21,599.35,,local/audio/t9/M1.mp3
+9,M1,30,Talk,489.21,599.35,,local/audio/t9/M1.mp3
+9,M1,31,Talk,489.21,599.35,,local/audio/t9/M1.mp3
+9,M1,32,Talk,489.21,599.35,,local/audio/t9/M1.mp3
+9,M2,1,BR,52.19,53.86,,local/audio/t9/M2.mp3
+9,M2,2,BR,57.05,59.56,T6 M2 Q1,local/audio/t9/M2.mp3
+9,M2,3,BR,61.33,63.96,,local/audio/t9/M2.mp3
+9,M2,4,CON,79.99,164.29,,local/audio/t9/M2.mp3
+9,M2,5,CON,79.99,164.29,,local/audio/t9/M2.mp3
+9,M2,6,CON,167.98,212.05,,local/audio/t9/M2.mp3
+9,M2,7,CON,167.98,212.05,,local/audio/t9/M2.mp3
+9,M2,8,Talk,212.46,325.99,,local/audio/t9/M2.mp3
+9,M2,9,Talk,212.46,325.99,,local/audio/t9/M2.mp3
+9,M2,10,Talk,212.46,325.99,,local/audio/t9/M2.mp3
+9,M2,11,Talk,212.46,325.99,,local/audio/t9/M2.mp3
+9,M2,12,Talk,326.72,430.02,,local/audio/t9/M2.mp3
+9,M2,13,Talk,326.72,430.02,,local/audio/t9/M2.mp3
+9,M2,14,Talk,326.72,430.02,,local/audio/t9/M2.mp3
+9,M2,15,Talk,326.72,430.02,,local/audio/t9/M2.mp3
+10,M1,1,BR,42.43,44.5,,local/audio/t10/M1.mp3
+10,M1,2,BR,45.6,47.14,,local/audio/t10/M1.mp3
+10,M1,3,BR,48.36,50.99,,local/audio/t10/M1.mp3
+10,M1,4,BR,52.08,56.45,,local/audio/t10/M1.mp3
+10,M1,5,BR,57.11,60.56,,local/audio/t10/M1.mp3
+10,M1,6,BR,61.5,63.27,,local/audio/t10/M1.mp3
+10,M1,7,BR,63.99,77.76,,local/audio/t10/M1.mp3
+10,M1,8,BR,78.4,81.55,,local/audio/t10/M1.mp3
+10,M1,9,BR,82.22,84.44,,local/audio/t10/M1.mp3
+10,M1,10,BR,85.2,97.32,,local/audio/t10/M1.mp3
+10,M1,11,BR,98.44,100.25,,local/audio/t10/M1.mp3
+10,M1,12,BR,102.11,130.17,,local/audio/t10/M1.mp3
+10,M1,13,CON,138.25,170.66,,local/audio/t10/M1.mp3
+10,M1,14,CON,138.25,170.66,,local/audio/t10/M1.mp3
+10,M1,15,CON,172.4,215.16,,local/audio/t10/M1.mp3
+10,M1,16,CON,172.4,215.16,,local/audio/t10/M1.mp3
+10,M1,17,CON,216.11,248.31,,local/audio/t10/M1.mp3
+10,M1,18,CON,216.11,248.31,,local/audio/t10/M1.mp3
+10,M1,19,ANN,249.45,278.66,,local/audio/t10/M1.mp3
+10,M1,20,ANN,249.45,278.66,,local/audio/t10/M1.mp3
+10,M1,21,ANN,279.14,298.53,,local/audio/t10/M1.mp3
+10,M1,22,ANN,279.14,298.53,,local/audio/t10/M1.mp3
+10,M1,23,ANN,300.24,335.49,,local/audio/t10/M1.mp3
+10,M1,24,ANN,300.24,335.49,,local/audio/t10/M1.mp3
+10,M1,25,Talk,337.4,441.46,,local/audio/t10/M1.mp3
+10,M1,26,Talk,337.4,441.46,,local/audio/t10/M1.mp3
+10,M1,27,Talk,337.4,441.46,,local/audio/t10/M1.mp3
+10,M1,28,Talk,337.4,441.46,,local/audio/t10/M1.mp3
+10,M1,29,Talk,445.44,547.68,,local/audio/t10/M1.mp3
+10,M1,30,Talk,445.44,547.68,,local/audio/t10/M1.mp3
+10,M1,31,Talk,445.44,547.68,,local/audio/t10/M1.mp3
+10,M1,32,Talk,445.44,547.68,,local/audio/t10/M1.mp3
+10,M2,1,BR,41.32,44.84,,local/audio/t10/M2.mp3
+10,M2,2,BR,45.91,48.44,,local/audio/t10/M2.mp3
+10,M2,3,BR,49.13,50.85,,local/audio/t10/M2.mp3
+10,M2,4,CON,66.01,105.0,,local/audio/t10/M2.mp3
+10,M2,5,CON,66.01,105.0,,local/audio/t10/M2.mp3
+10,M2,6,CON,106.77,140.41,,local/audio/t10/M2.mp3
+10,M2,7,CON,106.77,140.41,,local/audio/t10/M2.mp3
+10,M2,8,Talk,142.11,248.32,,local/audio/t10/M2.mp3
+10,M2,9,Talk,142.11,248.32,,local/audio/t10/M2.mp3
+10,M2,10,Talk,142.11,248.32,,local/audio/t10/M2.mp3
+10,M2,11,Talk,142.11,248.32,,local/audio/t10/M2.mp3
+10,M2,12,Talk,250.27,380.03,T9 M2 Q12,local/audio/t10/M2.mp3
+10,M2,13,Talk,250.27,380.03,T9 M2 Q13,local/audio/t10/M2.mp3
+10,M2,14,Talk,250.27,380.03,T9 M2 Q14,local/audio/t10/M2.mp3
+10,M2,15,Talk,250.27,380.03,T9 M2 Q15,local/audio/t10/M2.mp3
+11,M1,1,BR,49.64,53.49,,local/audio/t11/M1.mp3
+11,M1,2,BR,62.03,64.81,,local/audio/t11/M1.mp3
+11,M1,3,BR,74.74,77.05,,local/audio/t11/M1.mp3
+11,M1,4,BR,99.3,101.39,,local/audio/t11/M1.mp3
+11,M1,5,BR,114.38,117.0,,local/audio/t11/M1.mp3
+11,M1,6,BR,126.45,128.43,T2 M1 Q2,local/audio/t11/M1.mp3
+11,M1,7,BR,138.05,139.96,T3 M1 Q6,local/audio/t11/M1.mp3
+11,M1,8,BR,150.52,153.58,,local/audio/t11/M1.mp3
+11,M1,9,BR,163.43,164.95,T6 M1 Q7,local/audio/t11/M1.mp3
+11,M1,10,BR,173.57,175.55,,local/audio/t11/M1.mp3
+11,M1,11,BR,177.48,202.82,,local/audio/t11/M1.mp3
+11,M1,12,BR,217.84,219.48,,local/audio/t11/M1.mp3
+11,M1,13,CON,237.37,270.38,,local/audio/t11/M1.mp3
+11,M1,14,CON,237.37,270.38,,local/audio/t11/M1.mp3
+11,M1,15,CON,271.93,295.69,,local/audio/t11/M1.mp3
+11,M1,16,CON,271.93,295.69,,local/audio/t11/M1.mp3
+11,M1,17,CON,317.11,349.21,,local/audio/t11/M1.mp3
+11,M1,18,CON,317.11,349.21,,local/audio/t11/M1.mp3
+11,M1,19,ANN,377.29,415.6,,local/audio/t11/M1.mp3
+11,M1,20,ANN,377.29,415.6,,local/audio/t11/M1.mp3
+11,M1,21,ANN,433.86,466.42,,local/audio/t11/M1.mp3
+11,M1,22,ANN,433.86,466.42,,local/audio/t11/M1.mp3
+11,M1,23,ANN,481.89,511.38,,local/audio/t11/M1.mp3
+11,M1,24,ANN,481.89,511.38,,local/audio/t11/M1.mp3
+11,M1,25,Talk,511.84,604.89,,local/audio/t11/M1.mp3
+11,M1,26,Talk,511.84,604.89,,local/audio/t11/M1.mp3
+11,M1,27,Talk,511.84,604.89,,local/audio/t11/M1.mp3
+11,M1,28,Talk,511.84,604.89,,local/audio/t11/M1.mp3
+11,M1,29,Talk,672.06,761.51,,local/audio/t11/M1.mp3
+11,M1,30,Talk,672.06,761.51,,local/audio/t11/M1.mp3
+11,M1,31,Talk,672.06,761.51,,local/audio/t11/M1.mp3
+11,M1,32,Talk,672.06,761.51,,local/audio/t11/M1.mp3
+11,M2,1,BR,41.26,43.04,,local/audio/t11/M2.mp3
+11,M2,2,BR,44.88,75.04,,local/audio/t11/M2.mp3
+11,M2,3,BR,97.05,98.7,,local/audio/t11/M2.mp3
+11,M2,4,CON,108.58,137.12,,local/audio/t11/M2.mp3
+11,M2,5,CON,108.58,137.12,,local/audio/t11/M2.mp3
+11,M2,6,CON,160.57,162.97,,local/audio/t11/M2.mp3
+11,M2,7,CON,160.57,162.97,,local/audio/t11/M2.mp3
+11,M2,8,Talk,164.7,260.93,,local/audio/t11/M2.mp3
+11,M2,9,Talk,164.7,260.93,,local/audio/t11/M2.mp3
+11,M2,10,Talk,164.7,260.93,,local/audio/t11/M2.mp3
+11,M2,11,Talk,164.7,260.93,,local/audio/t11/M2.mp3
+11,M2,12,Talk,325.05,461.11,,local/audio/t11/M2.mp3
+11,M2,13,Talk,325.05,461.11,,local/audio/t11/M2.mp3
+11,M2,14,Talk,325.05,461.11,,local/audio/t11/M2.mp3
+11,M2,15,Talk,325.05,461.11,,local/audio/t11/M2.mp3
+12,M1,1,BR,42.82,45.69,,local/audio/t12/M1.mp3
+12,M1,2,BR,59.39,62.24,,local/audio/t12/M1.mp3
+12,M1,3,BR,75.45,78.08,,local/audio/t12/M1.mp3
+12,M1,4,BR,92.07,94.76,,local/audio/t12/M1.mp3
+12,M1,5,BR,109.4,110.9,,local/audio/t12/M1.mp3
+12,M1,6,BR,125.52,127.8,,local/audio/t12/M1.mp3
+12,M1,7,BR,141.95,144.43,,local/audio/t12/M1.mp3
+12,M1,8,BR,159.07,161.97,,local/audio/t12/M1.mp3
+12,M1,9,BR,177.03,178.86,,local/audio/t12/M1.mp3
+12,M1,10,BR,192.62,196.9,,local/audio/t12/M1.mp3
+12,M1,11,BR,210.74,213.4,,local/audio/t12/M1.mp3
+12,M1,12,BR,227.15,229.12,,local/audio/t12/M1.mp3
+12,M1,13,CON,303.29,327.24,,local/audio/t12/M1.mp3
+12,M1,14,CON,303.29,327.24,,local/audio/t12/M1.mp3
+12,M1,15,CON,349.82,379.54,,local/audio/t12/M1.mp3
+12,M1,16,CON,349.82,379.54,,local/audio/t12/M1.mp3
+12,M1,17,CON,400.94,435.85,,local/audio/t12/M1.mp3
+12,M1,18,CON,400.94,435.85,,local/audio/t12/M1.mp3
+12,M1,19,ANN,460.03,496.03,,local/audio/t12/M1.mp3
+12,M1,20,ANN,460.03,496.03,,local/audio/t12/M1.mp3
+12,M1,21,ANN,522.11,554.04,,local/audio/t12/M1.mp3
+12,M1,22,ANN,522.11,554.04,,local/audio/t12/M1.mp3
+12,M1,23,ANN,613.37,643.41,,local/audio/t12/M1.mp3
+12,M1,24,ANN,613.37,643.41,,local/audio/t12/M1.mp3
+12,M1,25,Talk,671.27,780.34,,local/audio/t12/M1.mp3
+12,M1,26,Talk,671.27,780.34,,local/audio/t12/M1.mp3
+12,M1,27,Talk,671.27,780.34,,local/audio/t12/M1.mp3
+12,M1,28,Talk,671.27,780.34,,local/audio/t12/M1.mp3
+12,M1,29,Talk,875.32,990.8,,local/audio/t12/M1.mp3
+12,M1,30,Talk,875.32,990.8,,local/audio/t12/M1.mp3
+12,M1,31,Talk,875.32,990.8,,local/audio/t12/M1.mp3
+12,M1,32,Talk,875.32,990.8,,local/audio/t12/M1.mp3
+12,M2,1,BR,54.96,58.29,,local/audio/t12/M2.mp3
+12,M2,2,BR,73.3,74.82,,local/audio/t12/M2.mp3
+12,M2,3,BR,76.43,85.63,,local/audio/t12/M2.mp3
+12,M2,4,CON,86.26,108.34,,local/audio/t12/M2.mp3
+12,M2,5,CON,86.26,108.34,,local/audio/t12/M2.mp3
+12,M2,6,CON,152.57,189.28,,local/audio/t12/M2.mp3
+12,M2,7,CON,152.57,189.28,,local/audio/t12/M2.mp3
+12,M2,8,Talk,230.6,336.85,,local/audio/t12/M2.mp3
+12,M2,9,Talk,230.6,336.85,,local/audio/t12/M2.mp3
+12,M2,10,Talk,230.6,336.85,,local/audio/t12/M2.mp3
+12,M2,11,Talk,230.6,336.85,,local/audio/t12/M2.mp3
+12,M2,12,Talk,425.95,521.41,,local/audio/t12/M2.mp3
+12,M2,13,Talk,425.95,521.41,,local/audio/t12/M2.mp3
+12,M2,14,Talk,425.95,521.41,,local/audio/t12/M2.mp3
+12,M2,15,Talk,425.95,521.41,,local/audio/t12/M2.mp3
+13,M1,1,BR,42.91,46.3,,local/audio/t13/M1.mp3
+13,M1,2,BR,47.45,51.96,,local/audio/t13/M1.mp3
+13,M1,3,BR,52.61,61.75,,local/audio/t13/M1.mp3
+13,M1,4,BR,62.43,65.22,,local/audio/t13/M1.mp3
+13,M1,5,BR,65.83,70.56,,local/audio/t13/M1.mp3
+13,M1,6,BR,71.29,74.4,,local/audio/t13/M1.mp3
+13,M1,7,BR,75.06,80.7,,local/audio/t13/M1.mp3
+13,M1,8,BR,81.42,93.53,,local/audio/t13/M1.mp3
+13,M1,9,BR,94.35,120.55,,local/audio/t13/M1.mp3
+13,M1,10,BR,123.26,125.05,,local/audio/t13/M1.mp3
+13,M1,11,BR,127.15,149.3,,local/audio/t13/M1.mp3
+13,M1,12,BR,151.43,153.2,,local/audio/t13/M1.mp3
+13,M1,13,CON,177.94,199.39,,local/audio/t13/M1.mp3
+13,M1,14,CON,177.94,199.39,,local/audio/t13/M1.mp3
+13,M1,15,CON,199.79,204.19,,local/audio/t13/M1.mp3
+13,M1,16,CON,199.79,204.19,,local/audio/t13/M1.mp3
+13,M1,17,CON,204.63,217.62,,local/audio/t13/M1.mp3
+13,M1,18,CON,204.63,217.62,,local/audio/t13/M1.mp3
+13,M1,19,ANN,219.11,257.75,,local/audio/t13/M1.mp3
+13,M1,20,ANN,219.11,257.75,,local/audio/t13/M1.mp3
+13,M1,21,ANN,259.94,293.15,,local/audio/t13/M1.mp3
+13,M1,22,ANN,259.94,293.15,,local/audio/t13/M1.mp3
+13,M1,23,ANN,296.34,298.78,,local/audio/t13/M1.mp3
+13,M1,24,ANN,296.34,298.78,,local/audio/t13/M1.mp3
+13,M1,25,Talk,300.71,410.17,,local/audio/t13/M1.mp3
+13,M1,26,Talk,300.71,410.17,,local/audio/t13/M1.mp3
+13,M1,27,Talk,300.71,410.17,,local/audio/t13/M1.mp3
+13,M1,28,Talk,300.71,410.17,,local/audio/t13/M1.mp3
+13,M1,29,Talk,411.84,530.78,,local/audio/t13/M1.mp3
+13,M1,30,Talk,411.84,530.78,,local/audio/t13/M1.mp3
+13,M1,31,Talk,411.84,530.78,,local/audio/t13/M1.mp3
+13,M1,32,Talk,411.84,530.78,,local/audio/t13/M1.mp3
+13,M2,1,BR,42.84,45.83,,local/audio/t13/M2.mp3
+13,M2,2,BR,47.15,49.37,,local/audio/t13/M2.mp3
+13,M2,3,BR,50.63,52.87,,local/audio/t13/M2.mp3
+13,M2,4,CON,66.62,96.43,,local/audio/t13/M2.mp3
+13,M2,5,CON,66.62,96.43,,local/audio/t13/M2.mp3
+13,M2,6,CON,99.37,136.1,,local/audio/t13/M2.mp3
+13,M2,7,CON,99.37,136.1,,local/audio/t13/M2.mp3
+13,M2,8,Talk,137.99,245.2,,local/audio/t13/M2.mp3
+13,M2,9,Talk,137.99,245.2,,local/audio/t13/M2.mp3
+13,M2,10,Talk,137.99,245.2,,local/audio/t13/M2.mp3
+13,M2,11,Talk,137.99,245.2,,local/audio/t13/M2.mp3
+13,M2,12,Talk,247.11,371.53,,local/audio/t13/M2.mp3
+13,M2,13,Talk,247.11,371.53,,local/audio/t13/M2.mp3
+13,M2,14,Talk,247.11,371.53,,local/audio/t13/M2.mp3
+13,M2,15,Talk,247.11,371.53,,local/audio/t13/M2.mp3
+14,M1,1,BR,42.49,44.48,T5 M1 Q1,local/audio/t14/M1.mp3
+14,M1,2,BR,55.33,58.67,,local/audio/t14/M1.mp3
+14,M1,3,BR,68.57,70.29,T3 M1 Q2,local/audio/t14/M1.mp3
+14,M1,4,BR,82.28,84.08,T1 M1 Q6,local/audio/t14/M1.mp3
+14,M1,5,BR,94.33,96.97,,local/audio/t14/M1.mp3
+14,M1,6,BR,107.16,111.43,T3 M1 Q7,local/audio/t14/M1.mp3
+14,M1,7,BR,120.45,122.74,T6 M1 Q10,local/audio/t14/M1.mp3
+14,M1,8,BR,136.89,140.27,,local/audio/t14/M1.mp3
+14,M1,9,BR,151.0,153.44,,local/audio/t14/M1.mp3
+14,M1,10,BR,159.21,160.01,,local/audio/t14/M1.mp3
+14,M1,11,BR,165.54,167.22,T6 M1 Q11,local/audio/t14/M1.mp3
+14,M1,12,BR,169.25,171.68,,local/audio/t14/M1.mp3
+14,M1,13,CON,185.13,224.11,,local/audio/t14/M1.mp3
+14,M1,14,CON,185.13,224.11,,local/audio/t14/M1.mp3
+14,M1,15,CON,226.23,265.97,,local/audio/t14/M1.mp3
+14,M1,16,CON,226.23,265.97,,local/audio/t14/M1.mp3
+14,M1,17,CON,285.9,310.78,,local/audio/t14/M1.mp3
+14,M1,18,CON,285.9,310.78,,local/audio/t14/M1.mp3
+14,M1,19,ANN,335.63,376.36,,local/audio/t14/M1.mp3
+14,M1,20,ANN,335.63,376.36,,local/audio/t14/M1.mp3
+14,M1,21,ANN,406.35,440.77,,local/audio/t14/M1.mp3
+14,M1,22,ANN,406.35,440.77,,local/audio/t14/M1.mp3
+14,M1,23,ANN,469.03,504.7,,local/audio/t14/M1.mp3
+14,M1,24,ANN,469.03,504.7,,local/audio/t14/M1.mp3
+14,M1,25,Talk,531.88,647.22,,local/audio/t14/M1.mp3
+14,M1,26,Talk,531.88,647.22,,local/audio/t14/M1.mp3
+14,M1,27,Talk,531.88,647.22,,local/audio/t14/M1.mp3
+14,M1,28,Talk,531.88,647.22,,local/audio/t14/M1.mp3
+14,M1,29,Talk,723.84,834.12,,local/audio/t14/M1.mp3
+14,M1,30,Talk,723.84,834.12,,local/audio/t14/M1.mp3
+14,M1,31,Talk,723.84,834.12,,local/audio/t14/M1.mp3
+14,M1,32,Talk,723.84,834.12,,local/audio/t14/M1.mp3
+14,M2,1,BR,442.96,445.79,T13 M1 Q12,local/audio/t14/M2.mp3
+14,M2,2,BR,446.71,453.04,,local/audio/t14/M2.mp3
+14,M2,3,BR,453.8,455.44,,local/audio/t14/M2.mp3
+14,M2,4,CON,467.98,476.02,,local/audio/t14/M2.mp3
+14,M2,5,CON,467.98,476.02,,local/audio/t14/M2.mp3
+14,M2,6,CON,476.02,483.34,,local/audio/t14/M2.mp3
+14,M2,7,CON,476.02,483.34,,local/audio/t14/M2.mp3
+14,M2,8,Talk,483.34,502.49,,local/audio/t14/M2.mp3
+14,M2,9,Talk,483.34,502.49,,local/audio/t14/M2.mp3
+14,M2,10,Talk,483.34,502.49,,local/audio/t14/M2.mp3
+14,M2,11,Talk,483.34,502.49,,local/audio/t14/M2.mp3
+14,M2,12,Talk,502.49,521.24,,local/audio/t14/M2.mp3
+14,M2,13,Talk,502.49,521.24,,local/audio/t14/M2.mp3
+14,M2,14,Talk,502.49,521.24,,local/audio/t14/M2.mp3
+14,M2,15,Talk,502.49,521.24,,local/audio/t14/M2.mp3
+15,M1,1,BR,45.78,47.95,,local/audio/t15/M1.mp3
+15,M1,2,BR,71.31,73.64,,local/audio/t15/M1.mp3
+15,M1,3,BR,97.78,100.33,,local/audio/t15/M1.mp3
+15,M1,4,BR,124.45,126.78,,local/audio/t15/M1.mp3
+15,M1,5,BR,150.88,153.67,,local/audio/t15/M1.mp3
+15,M1,6,BR,177.64,180.2,,local/audio/t15/M1.mp3
+15,M1,7,BR,203.58,205.41,,local/audio/t15/M1.mp3
+15,M1,8,BR,214.23,215.39,,local/audio/t15/M1.mp3
+15,M1,9,BR,228.79,231.46,,local/audio/t15/M1.mp3
+15,M1,10,CON,263.91,294.54,,local/audio/t15/M1.mp3
+15,M1,11,CON,263.91,294.54,,local/audio/t15/M1.mp3
+15,M1,12,CON,325.22,357.58,,local/audio/t15/M1.mp3
+15,M1,13,CON,325.22,357.58,,local/audio/t15/M1.mp3
+15,M1,14,CON,390.9,416.74,,local/audio/t15/M1.mp3
+15,M1,15,CON,390.9,416.74,,local/audio/t15/M1.mp3
+15,M1,16,ANN,441.93,475.49,,local/audio/t15/M1.mp3
+15,M1,17,ANN,441.93,475.49,,local/audio/t15/M1.mp3
+15,M1,18,ANN,516.74,558.06,,local/audio/t15/M1.mp3
+15,M1,19,ANN,516.74,558.06,,local/audio/t15/M1.mp3
+15,M1,20,ANN,599.46,631.7,,local/audio/t15/M1.mp3
+15,M1,21,ANN,599.46,631.7,,local/audio/t15/M1.mp3
+15,M1,22,Talk,662.21,770.13,,local/audio/t15/M1.mp3
+15,M1,23,Talk,662.21,770.13,,local/audio/t15/M1.mp3
+15,M1,24,Talk,662.21,770.13,,local/audio/t15/M1.mp3
+15,M1,25,Talk,662.21,770.13,,local/audio/t15/M1.mp3
+15,M1,26,Talk,867.72,985.2,,local/audio/t15/M1.mp3
+15,M1,27,Talk,867.72,985.2,,local/audio/t15/M1.mp3
+15,M1,28,Talk,867.72,985.2,,local/audio/t15/M1.mp3
+15,M1,29,Talk,867.72,985.2,,local/audio/t15/M1.mp3
+15,M2,1,BR,90.45,95.83,,local/audio/t15/M2.mp3
+15,M2,2,BR,96.81,103.67,,local/audio/t15/M2.mp3
+15,M2,3,BR,104.79,106.75,,local/audio/t15/M2.mp3
+15,M2,4,CON,142.03,174.34,,local/audio/t15/M2.mp3
+15,M2,5,CON,142.03,174.34,,local/audio/t15/M2.mp3
+15,M2,6,CON,174.82,225.41,,local/audio/t15/M2.mp3
+15,M2,7,CON,174.82,225.41,,local/audio/t15/M2.mp3
+15,M2,8,Talk,227.54,445.61,,local/audio/t15/M2.mp3
+15,M2,9,Talk,227.54,445.61,,local/audio/t15/M2.mp3
+15,M2,10,Talk,227.54,445.61,,local/audio/t15/M2.mp3
+15,M2,11,Talk,227.54,445.61,,local/audio/t15/M2.mp3
+15,M2,12,Talk,446.03,558.81,,local/audio/t15/M2.mp3
+15,M2,13,Talk,446.03,558.81,,local/audio/t15/M2.mp3
+15,M2,14,Talk,446.03,558.81,,local/audio/t15/M2.mp3
+15,M2,15,Talk,446.03,558.81,,local/audio/t15/M2.mp3
+16,M1,1,BR,41.62,43.82,,local/audio/t16/M1.mp3
+16,M1,2,BR,65.92,68.07,,local/audio/t16/M1.mp3
+16,M1,3,BR,93.31,95.64,,local/audio/t16/M1.mp3
+16,M1,4,BR,113.4,115.69,,local/audio/t16/M1.mp3
+16,M1,5,BR,135.12,137.78,T9 M1 Q10,local/audio/t16/M1.mp3
+16,M1,6,BR,155.51,157.83,,local/audio/t16/M1.mp3
+16,M1,7,BR,175.24,177.81,T3 M1 Q10,local/audio/t16/M1.mp3
+16,M1,8,BR,194.69,198.11,T6 M1 Q11,local/audio/t16/M1.mp3
+16,M1,9,BR,214.42,218.29,,local/audio/t16/M1.mp3
+16,M1,10,BR,236.89,239.85,,local/audio/t16/M1.mp3
+16,M1,11,BR,256.96,260.26,,local/audio/t16/M1.mp3
+16,M1,12,BR,280.49,283.03,,local/audio/t16/M1.mp3
+16,M1,13,CON,318.12,344.46,,local/audio/t16/M1.mp3
+16,M1,14,CON,318.12,344.46,,local/audio/t16/M1.mp3
+16,M1,15,CON,380.91,400.4,,local/audio/t16/M1.mp3
+16,M1,16,CON,380.91,400.4,,local/audio/t16/M1.mp3
+16,M1,17,CON,432.11,458.6,,local/audio/t16/M1.mp3
+16,M1,18,CON,432.11,458.6,,local/audio/t16/M1.mp3
+16,M1,19,ANN,486.42,520.05,,local/audio/t16/M1.mp3
+16,M1,20,ANN,486.42,520.05,,local/audio/t16/M1.mp3
+16,M1,21,ANN,554.43,588.31,,local/audio/t16/M1.mp3
+16,M1,22,ANN,554.43,588.31,,local/audio/t16/M1.mp3
+16,M1,23,ANN,620.88,652.14,,local/audio/t16/M1.mp3
+16,M1,24,ANN,620.88,652.14,,local/audio/t16/M1.mp3
+16,M1,25,Talk,685.97,792.23,,local/audio/t16/M1.mp3
+16,M1,26,Talk,685.97,792.23,,local/audio/t16/M1.mp3
+16,M1,27,Talk,685.97,792.23,,local/audio/t16/M1.mp3
+16,M1,28,Talk,685.97,792.23,,local/audio/t16/M1.mp3
+16,M1,29,Talk,896.91,1016.22,,local/audio/t16/M1.mp3
+16,M1,30,Talk,896.91,1016.22,,local/audio/t16/M1.mp3
+16,M1,31,Talk,896.91,1016.22,,local/audio/t16/M1.mp3
+16,M1,32,Talk,896.91,1016.22,,local/audio/t16/M1.mp3
+16,M2,1,BR,429.45,432.0,,local/audio/t16/M2.mp3
+16,M2,2,BR,433.96,440.03,,local/audio/t16/M2.mp3
+16,M2,3,BR,440.66,443.19,,local/audio/t16/M2.mp3
+16,M2,4,CON,454.66,479.05,,local/audio/t16/M2.mp3
+16,M2,5,CON,454.66,479.05,,local/audio/t16/M2.mp3
+16,M2,6,CON,479.53,519.69,,local/audio/t16/M2.mp3
+16,M2,7,CON,479.53,519.69,,local/audio/t16/M2.mp3
+16,M2,8,Talk,520.1,542.13,,local/audio/t16/M2.mp3
+16,M2,9,Talk,520.1,542.13,,local/audio/t16/M2.mp3
+16,M2,10,Talk,520.1,542.13,,local/audio/t16/M2.mp3
+16,M2,11,Talk,520.1,542.13,,local/audio/t16/M2.mp3
+16,M2,12,Talk,542.62,564.15,,local/audio/t16/M2.mp3
+16,M2,13,Talk,542.62,564.15,,local/audio/t16/M2.mp3
+16,M2,14,Talk,542.62,564.15,,local/audio/t16/M2.mp3
+16,M2,15,Talk,542.62,564.15,,local/audio/t16/M2.mp3
+17,M1,1,BR,44.64,46.99,,local/audio/t17/M1.mp3
+17,M1,2,BR,50.21,52.12,,local/audio/t17/M1.mp3
+17,M1,3,BR,53.45,55.31,,local/audio/t17/M1.mp3
+17,M1,4,BR,56.37,58.57,,local/audio/t17/M1.mp3
+17,M1,5,BR,60.75,63.64,T11 M1 Q5,local/audio/t17/M1.mp3
+17,M1,6,BR,66.22,68.3,,local/audio/t17/M1.mp3
+17,M1,7,BR,71.35,74.96,,local/audio/t17/M1.mp3
+17,M1,8,BR,78.35,80.13,,local/audio/t17/M1.mp3
+17,M1,9,BR,81.71,83.33,,local/audio/t17/M1.mp3
+17,M1,10,BR,84.55,87.92,T14 M1 Q5,local/audio/t17/M1.mp3
+17,M1,11,BR,88.67,91.38,T14 M1 Q8,local/audio/t17/M1.mp3
+17,M1,12,BR,92.58,96.59,T14 M1 Q9,local/audio/t17/M1.mp3
+17,M1,13,CON,110.52,164.14,,local/audio/t17/M1.mp3
+17,M1,14,CON,110.52,164.14,,local/audio/t17/M1.mp3
+17,M1,15,CON,164.7,216.09,,local/audio/t17/M1.mp3
+17,M1,16,CON,164.7,216.09,,local/audio/t17/M1.mp3
+17,M1,17,CON,218.02,248.78,,local/audio/t17/M1.mp3
+17,M1,18,CON,218.02,248.78,,local/audio/t17/M1.mp3
+17,M1,19,ANN,253.23,287.23,,local/audio/t17/M1.mp3
+17,M1,20,ANN,253.23,287.23,,local/audio/t17/M1.mp3
+17,M1,21,ANN,293.84,329.15,,local/audio/t17/M1.mp3
+17,M1,22,ANN,293.84,329.15,,local/audio/t17/M1.mp3
+17,M1,23,ANN,329.58,376.24,,local/audio/t17/M1.mp3
+17,M1,24,ANN,329.58,376.24,,local/audio/t17/M1.mp3
+17,M1,25,Talk,376.64,491.0,,local/audio/t17/M1.mp3
+17,M1,26,Talk,376.64,491.0,,local/audio/t17/M1.mp3
+17,M1,27,Talk,376.64,491.0,,local/audio/t17/M1.mp3
+17,M1,28,Talk,376.64,491.0,,local/audio/t17/M1.mp3
+17,M1,29,Talk,491.7,579.29,,local/audio/t17/M1.mp3
+17,M1,30,Talk,491.7,579.29,,local/audio/t17/M1.mp3
+17,M1,31,Talk,491.7,579.29,,local/audio/t17/M1.mp3
+17,M1,32,Talk,491.7,579.29,,local/audio/t17/M1.mp3
+17,M2,1,BR,45.2,48.24,,local/audio/t17/M2.mp3
+17,M2,2,BR,50.98,52.93,,local/audio/t17/M2.mp3
+17,M2,3,BR,56.37,58.72,,local/audio/t17/M2.mp3
+17,M2,4,CON,73.59,149.28,,local/audio/t17/M2.mp3
+17,M2,5,CON,73.59,149.28,,local/audio/t17/M2.mp3
+17,M2,6,CON,154.35,219.7,,local/audio/t17/M2.mp3
+17,M2,7,CON,154.35,219.7,,local/audio/t17/M2.mp3
+17,M2,8,Talk,220.28,323.03,,local/audio/t17/M2.mp3
+17,M2,9,Talk,220.28,323.03,,local/audio/t17/M2.mp3
+17,M2,10,Talk,220.28,323.03,,local/audio/t17/M2.mp3
+17,M2,11,Talk,220.28,323.03,,local/audio/t17/M2.mp3
+17,M2,12,Talk,323.76,431.38,T14 M2 Q12,local/audio/t17/M2.mp3
+17,M2,13,Talk,323.76,431.38,T14 M2 Q13,local/audio/t17/M2.mp3
+17,M2,14,Talk,323.76,431.38,T14 M2 Q14,local/audio/t17/M2.mp3
+17,M2,15,Talk,323.76,431.38,T14 M2 Q15,local/audio/t17/M2.mp3
+18,M2,1,BR,138.14,142.38,,local/audio/t18/M2.mp3
+18,M2,2,BR,143.21,145.88,,local/audio/t18/M2.mp3
+18,M2,3,BR,149.92,152.81,,local/audio/t18/M2.mp3
+18,M2,4,CON,155.53,260.46,,local/audio/t18/M2.mp3
+18,M2,5,CON,155.53,260.46,,local/audio/t18/M2.mp3
+18,M2,6,CON,263.07,286.11,,local/audio/t18/M2.mp3
+18,M2,7,CON,263.07,286.11,,local/audio/t18/M2.mp3
+18,M2,8,Talk,286.66,317.97,,local/audio/t18/M2.mp3
+18,M2,9,Talk,286.66,317.97,,local/audio/t18/M2.mp3
+18,M2,10,Talk,286.66,317.97,,local/audio/t18/M2.mp3
+18,M2,11,Talk,286.66,317.97,,local/audio/t18/M2.mp3
+18,M2,12,Talk,318.55,385.69,,local/audio/t18/M2.mp3
+18,M2,13,Talk,318.55,385.69,,local/audio/t18/M2.mp3
+18,M2,14,Talk,318.55,385.69,,local/audio/t18/M2.mp3
+18,M2,15,Talk,318.55,385.69,,local/audio/t18/M2.mp3
+19,M1,1,BR,427.09,432.17,,local/audio/t19/M1.mp3
+19,M1,2,BR,432.88,440.91,T2 M1 Q11,local/audio/t19/M1.mp3
+19,M1,3,BR,441.62,447.6,,local/audio/t19/M1.mp3
+19,M1,4,BR,448.34,454.04,,local/audio/t19/M1.mp3
+19,M1,5,BR,454.72,457.74,,local/audio/t19/M1.mp3
+19,M1,6,BR,458.53,463.97,T10 M1 Q6,local/audio/t19/M1.mp3
+19,M1,7,BR,467.3,469.98,,local/audio/t19/M1.mp3
+19,M1,8,BR,473.49,480.81,T1 M1 Q2,local/audio/t19/M1.mp3
+19,M1,9,BR,481.65,484.35,,local/audio/t19/M1.mp3
+19,M1,10,BR,485.21,488.62,,local/audio/t19/M1.mp3
+19,M1,11,BR,489.34,491.91,T6 M1 Q9,local/audio/t19/M1.mp3
+19,M1,12,BR,492.71,497.64,,local/audio/t19/M1.mp3
+19,M1,13,CON,511.15,516.01,,local/audio/t19/M1.mp3
+19,M1,14,CON,511.15,516.01,,local/audio/t19/M1.mp3
+19,M1,15,CON,516.61,523.07,T15 M1 Q10,local/audio/t19/M1.mp3
+19,M1,16,CON,516.61,523.07,,local/audio/t19/M1.mp3
+19,M1,17,CON,523.69,529.38,,local/audio/t19/M1.mp3
+19,M1,18,CON,523.69,529.38,,local/audio/t19/M1.mp3
+19,M1,19,ANN,529.97,536.83,,local/audio/t19/M1.mp3
+19,M1,20,ANN,529.97,536.83,,local/audio/t19/M1.mp3
+19,M1,21,ANN,537.43,541.58,,local/audio/t19/M1.mp3
+19,M1,22,ANN,537.43,541.58,,local/audio/t19/M1.mp3
+19,M1,23,ANN,542.18,556.99,,local/audio/t19/M1.mp3
+19,M1,24,ANN,542.18,556.99,,local/audio/t19/M1.mp3
+19,M1,25,Talk,557.59,579.46,,local/audio/t19/M1.mp3
+19,M1,26,Talk,557.59,579.46,,local/audio/t19/M1.mp3
+19,M1,27,Talk,557.59,579.46,,local/audio/t19/M1.mp3
+19,M1,28,Talk,557.59,579.46,,local/audio/t19/M1.mp3
+19,M1,29,Talk,582.02,683.89,,local/audio/t19/M1.mp3
+19,M1,30,Talk,582.02,683.89,,local/audio/t19/M1.mp3
+19,M1,31,Talk,582.02,683.89,,local/audio/t19/M1.mp3
+19,M1,32,Talk,582.02,683.89,,local/audio/t19/M1.mp3
+19,M2,1,BR,53.8,56.73,,local/audio/t19/M2.mp3
+19,M2,2,BR,58.25,60.57,,local/audio/t19/M2.mp3
+19,M2,3,BR,61.59,65.85,,local/audio/t19/M2.mp3
+19,M2,4,CON,76.71,122.92,,local/audio/t19/M2.mp3
+19,M2,5,CON,76.71,122.92,,local/audio/t19/M2.mp3
+19,M2,6,CON,124.31,156.0,,local/audio/t19/M2.mp3
+19,M2,7,CON,124.31,156.0,,local/audio/t19/M2.mp3
+19,M2,8,Talk,158.67,260.17,,local/audio/t19/M2.mp3
+19,M2,9,Talk,158.67,260.17,,local/audio/t19/M2.mp3
+19,M2,10,Talk,158.67,260.17,,local/audio/t19/M2.mp3
+19,M2,11,Talk,158.67,260.17,,local/audio/t19/M2.mp3
+19,M2,12,Talk,262.75,376.44,,local/audio/t19/M2.mp3
+19,M2,13,Talk,262.75,376.44,,local/audio/t19/M2.mp3
+19,M2,14,Talk,262.75,376.44,,local/audio/t19/M2.mp3
+19,M2,15,Talk,262.75,376.44,,local/audio/t19/M2.mp3
+20,M1,1,BR,768.42,771.53,,local/audio/t20/M1.mp3
+20,M1,2,BR,772.98,775.81,T2 M1 Q11,local/audio/t20/M1.mp3
+20,M1,3,BR,776.49,781.65,,local/audio/t20/M1.mp3
+20,M1,4,BR,782.47,785.57,T19 M1 Q4,local/audio/t20/M1.mp3
+20,M1,5,BR,786.49,793.03,,local/audio/t20/M1.mp3
+20,M1,6,BR,794.01,800.07,,local/audio/t20/M1.mp3
+20,M1,7,BR,800.69,803.5,,local/audio/t20/M1.mp3
+20,M1,8,BR,804.17,806.01,T17 M1 Q3,local/audio/t20/M1.mp3
+20,M1,9,BR,807.15,812.36,T13 M1 Q1,local/audio/t20/M1.mp3
+20,M1,10,BR,813.5,819.5,T1 M1 Q8,local/audio/t20/M1.mp3
+20,M1,11,BR,820.65,824.19,,local/audio/t20/M1.mp3
+20,M1,12,BR,825.08,832.35,,local/audio/t20/M1.mp3
+20,M1,13,CON,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,14,CON,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,15,CON,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,16,CON,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,17,CON,0.0,840.35,T15 M1 Q10,local/audio/t20/M1.mp3
+20,M1,18,CON,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,19,ANN,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,20,ANN,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,21,ANN,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,22,ANN,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,23,ANN,0.0,840.35,T19 M1 Q19,local/audio/t20/M1.mp3
+20,M1,24,ANN,0.0,840.35,T19 M1 Q20,local/audio/t20/M1.mp3
+20,M1,25,Talk,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,26,Talk,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,27,Talk,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,28,Talk,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,29,Talk,0.0,840.35,T19 M1 Q29,local/audio/t20/M1.mp3
+20,M1,30,Talk,0.0,840.35,,local/audio/t20/M1.mp3
+20,M1,31,Talk,0.0,840.35,T19 M1 Q31,local/audio/t20/M1.mp3
+20,M1,32,Talk,0.0,840.35,T19 M1 Q32,local/audio/t20/M1.mp3
+20,M2,1,BR,176.88,179.51,,local/audio/t20/M2.mp3
+20,M2,2,BR,181.39,186.57,T19 M2 Q2,local/audio/t20/M2.mp3
+20,M2,3,BR,187.35,189.09,T19 M2 Q3,local/audio/t20/M2.mp3
+20,M2,4,CON,202.41,247.37,T19 M2 Q4,local/audio/t20/M2.mp3
+20,M2,5,CON,202.41,247.37,T19 M2 Q5,local/audio/t20/M2.mp3
+20,M2,6,CON,247.91,276.91,,local/audio/t20/M2.mp3
+20,M2,7,CON,247.91,276.91,,local/audio/t20/M2.mp3
+20,M2,8,Talk,277.47,369.3,,local/audio/t20/M2.mp3
+20,M2,9,Talk,277.47,369.3,T19 M2 Q9,local/audio/t20/M2.mp3
+20,M2,10,Talk,277.47,369.3,,local/audio/t20/M2.mp3
+20,M2,11,Talk,277.47,369.3,T19 M2 Q11,local/audio/t20/M2.mp3
+20,M2,12,Talk,369.74,473.68,T19 M2 Q12,local/audio/t20/M2.mp3
+20,M2,13,Talk,369.74,473.68,,local/audio/t20/M2.mp3
+20,M2,14,Talk,369.74,473.68,,local/audio/t20/M2.mp3
+20,M2,15,Talk,369.74,473.68,T19 M2 Q15,local/audio/t20/M2.mp3
+21,M1,1,BR,50.88,52.64,,local/audio/t21/M1.mp3
+21,M1,2,BR,64.99,68.03,,local/audio/t21/M1.mp3
+21,M1,3,BR,79.54,82.89,,local/audio/t21/M1.mp3
+21,M1,4,BR,94.53,96.87,T12 M1 Q5,local/audio/t21/M1.mp3
+21,M1,5,BR,111.86,115.32,,local/audio/t21/M1.mp3
+21,M1,6,BR,128.04,131.37,,local/audio/t21/M1.mp3
+21,M1,7,BR,141.67,144.43,,local/audio/t21/M1.mp3
+21,M1,8,BR,153.63,156.14,,local/audio/t21/M1.mp3
+21,M1,9,BR,166.87,168.94,,local/audio/t21/M1.mp3
+21,M1,10,BR,191.13,192.63,,local/audio/t21/M1.mp3
+21,M1,11,BR,194.66,221.53,,local/audio/t21/M1.mp3
+21,M1,12,BR,241.9,243.69,,local/audio/t21/M1.mp3
+21,M1,13,CON,254.78,304.24,,local/audio/t21/M1.mp3
+21,M1,14,CON,254.78,304.24,,local/audio/t21/M1.mp3
+21,M1,15,CON,305.97,353.94,,local/audio/t21/M1.mp3
+21,M1,16,CON,305.97,353.94,,local/audio/t21/M1.mp3
+21,M1,17,CON,355.65,381.67,,local/audio/t21/M1.mp3
+21,M1,18,CON,355.65,381.67,,local/audio/t21/M1.mp3
+21,M1,19,ANN,412.68,450.29,,local/audio/t21/M1.mp3
+21,M1,20,ANN,412.68,450.29,,local/audio/t21/M1.mp3
+21,M1,21,ANN,478.86,521.8,,local/audio/t21/M1.mp3
+21,M1,22,ANN,478.86,521.8,,local/audio/t21/M1.mp3
+21,M1,23,ANN,545.37,574.23,,local/audio/t21/M1.mp3
+21,M1,24,ANN,545.37,574.23,,local/audio/t21/M1.mp3
+21,M1,25,Talk,574.74,662.37,,local/audio/t21/M1.mp3
+21,M1,26,Talk,574.74,662.37,,local/audio/t21/M1.mp3
+21,M1,27,Talk,574.74,662.37,,local/audio/t21/M1.mp3
+21,M1,28,Talk,574.74,662.37,,local/audio/t21/M1.mp3
+21,M1,29,Talk,727.19,836.14,,local/audio/t21/M1.mp3
+21,M1,30,Talk,727.19,836.14,,local/audio/t21/M1.mp3
+21,M1,31,Talk,727.19,836.14,,local/audio/t21/M1.mp3
+21,M1,32,Talk,727.19,836.14,,local/audio/t21/M1.mp3
+21,M2,1,BR,46.87,48.64,,local/audio/t21/M2.mp3
+21,M2,2,BR,50.45,52.69,,local/audio/t21/M2.mp3
+21,M2,3,BR,53.37,81.61,,local/audio/t21/M2.mp3
+21,M2,4,CON,111.9,151.01,,local/audio/t21/M2.mp3
+21,M2,5,CON,111.9,151.01,,local/audio/t21/M2.mp3
+21,M2,6,CON,173.95,176.27,,local/audio/t21/M2.mp3
+21,M2,7,CON,173.95,176.27,,local/audio/t21/M2.mp3
+21,M2,8,Talk,177.99,274.12,,local/audio/t21/M2.mp3
+21,M2,9,Talk,177.99,274.12,,local/audio/t21/M2.mp3
+21,M2,10,Talk,177.99,274.12,,local/audio/t21/M2.mp3
+21,M2,11,Talk,177.99,274.12,,local/audio/t21/M2.mp3
+21,M2,12,Talk,332.88,430.26,,local/audio/t21/M2.mp3
+21,M2,13,Talk,332.88,430.26,,local/audio/t21/M2.mp3
+21,M2,14,Talk,332.88,430.26,,local/audio/t21/M2.mp3
+21,M2,15,Talk,332.88,430.26,,local/audio/t21/M2.mp3
+22,M1,1,BR,45.52,48.58,,local/audio/t22/M1.mp3
+22,M1,2,BR,63.15,65.89,,local/audio/t22/M1.mp3
+22,M1,3,BR,78.74,82.33,T10 M1 Q3,local/audio/t22/M1.mp3
+22,M1,4,BR,95.8,97.87,,local/audio/t22/M1.mp3
+22,M1,5,BR,115.1,116.9,,local/audio/t22/M1.mp3
+22,M1,6,BR,131.71,134.59,T10 M1 Q6,local/audio/t22/M1.mp3
+22,M1,7,BR,148.78,151.23,,local/audio/t22/M1.mp3
+22,M1,8,BR,165.72,168.18,,local/audio/t22/M1.mp3
+22,M1,9,BR,185.35,188.34,,local/audio/t22/M1.mp3
+22,M1,10,BR,205.19,208.57,,local/audio/t22/M1.mp3
+22,M1,11,BR,223.87,228.6,,local/audio/t22/M1.mp3
+22,M1,12,BR,243.82,245.49,,local/audio/t22/M1.mp3
+22,M1,13,CON,261.89,317.8,,local/audio/t22/M1.mp3
+22,M1,14,CON,261.89,317.8,,local/audio/t22/M1.mp3
+22,M1,15,CON,319.4,343.36,,local/audio/t22/M1.mp3
+22,M1,16,CON,319.4,343.36,,local/audio/t22/M1.mp3
+22,M1,17,CON,369.98,401.72,,local/audio/t22/M1.mp3
+22,M1,18,CON,369.98,401.72,,local/audio/t22/M1.mp3
+22,M1,19,ANN,426.05,459.55,,local/audio/t22/M1.mp3
+22,M1,20,ANN,426.05,459.55,,local/audio/t22/M1.mp3
+22,M1,21,ANN,486.8,527.06,,local/audio/t22/M1.mp3
+22,M1,22,ANN,486.8,527.06,,local/audio/t22/M1.mp3
+22,M1,23,ANN,551.92,584.29,,local/audio/t22/M1.mp3
+22,M1,24,ANN,551.92,584.29,,local/audio/t22/M1.mp3
+22,M1,25,Talk,611.07,726.48,,local/audio/t22/M1.mp3
+22,M1,26,Talk,611.07,726.48,,local/audio/t22/M1.mp3
+22,M1,27,Talk,611.07,726.48,,local/audio/t22/M1.mp3
+22,M1,28,Talk,611.07,726.48,,local/audio/t22/M1.mp3
+22,M1,29,Talk,780.04,888.1,,local/audio/t22/M1.mp3
+22,M1,30,Talk,780.04,888.1,,local/audio/t22/M1.mp3
+22,M1,31,Talk,780.04,888.1,,local/audio/t22/M1.mp3
+22,M1,32,Talk,780.04,888.1,,local/audio/t22/M1.mp3
+22,M2,1,BR,41.67,44.56,,local/audio/t22/M2.mp3
+22,M2,2,BR,56.93,58.59,,local/audio/t22/M2.mp3
+22,M2,3,BR,60.35,89.94,,local/audio/t22/M2.mp3
+22,M2,4,CON,118.48,189.05,,local/audio/t22/M2.mp3
+22,M2,5,CON,118.48,189.05,,local/audio/t22/M2.mp3
+22,M2,6,CON,189.47,225.79,,local/audio/t22/M2.mp3
+22,M2,7,CON,189.47,225.79,,local/audio/t22/M2.mp3
+22,M2,8,Talk,226.19,379.17,,local/audio/t22/M2.mp3
+22,M2,9,Talk,226.19,379.17,,local/audio/t22/M2.mp3
+22,M2,10,Talk,226.19,379.17,,local/audio/t22/M2.mp3
+22,M2,11,Talk,226.19,379.17,,local/audio/t22/M2.mp3
+22,M2,12,Talk,380.69,486.46,,local/audio/t22/M2.mp3
+22,M2,13,Talk,380.69,486.46,,local/audio/t22/M2.mp3
+22,M2,14,Talk,380.69,486.46,,local/audio/t22/M2.mp3
+22,M2,15,Talk,380.69,486.46,,local/audio/t22/M2.mp3
+23,M1,1,BR,832.99,838.35,T19 M1 Q1,local/audio/t23/M1.mp3
+23,M1,2,BR,839.78,842.6,T2 M1 Q11,local/audio/t23/M1.mp3
+23,M1,3,BR,843.31,848.6,T19 M1 Q3,local/audio/t23/M1.mp3
+23,M1,4,BR,849.35,852.39,T19 M1 Q4,local/audio/t23/M1.mp3
+23,M1,5,BR,853.25,859.95,,local/audio/t23/M1.mp3
+23,M1,6,BR,860.92,866.86,T10 M1 Q6,local/audio/t23/M1.mp3
+23,M1,7,BR,867.59,870.29,T19 M1 Q7,local/audio/t23/M1.mp3
+23,M1,8,BR,871.09,872.8,T1 M1 Q2,local/audio/t23/M1.mp3
+23,M1,9,BR,874.09,879.3,T19 M1 Q9,local/audio/t23/M1.mp3
+23,M1,10,BR,880.32,886.43,T19 M1 Q10,local/audio/t23/M1.mp3
+23,M1,11,BR,887.67,891.03,T6 M1 Q9,local/audio/t23/M1.mp3
+23,M1,12,BR,891.85,899.23,T19 M1 Q12,local/audio/t23/M1.mp3
+23,M1,13,CON,0.0,915.65,T7 M1 Q15,local/audio/t23/M1.mp3
+23,M1,14,CON,0.0,915.65,T7 M1 Q16,local/audio/t23/M1.mp3
+23,M1,15,CON,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,16,CON,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,17,CON,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,18,CON,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,19,ANN,0.0,915.65,T19 M1 Q19,local/audio/t23/M1.mp3
+23,M1,20,ANN,0.0,915.65,T19 M1 Q20,local/audio/t23/M1.mp3
+23,M1,21,ANN,0.0,915.65,T19 M1 Q21,local/audio/t23/M1.mp3
+23,M1,22,ANN,0.0,915.65,T19 M1 Q22,local/audio/t23/M1.mp3
+23,M1,23,ANN,0.0,915.65,T19 M1 Q23,local/audio/t23/M1.mp3
+23,M1,24,ANN,0.0,915.65,T19 M1 Q24,local/audio/t23/M1.mp3
+23,M1,25,Talk,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,26,Talk,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,27,Talk,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,28,Talk,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,29,Talk,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,30,Talk,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,31,Talk,0.0,915.65,,local/audio/t23/M1.mp3
+23,M1,32,Talk,0.0,915.65,,local/audio/t23/M1.mp3
+23,M2,1,BR,74.09,77.44,,local/audio/t23/M2.mp3
+23,M2,2,BR,78.48,82.99,,local/audio/t23/M2.mp3
+23,M2,3,BR,84.0,85.19,,local/audio/t23/M2.mp3
+23,M2,4,CON,119.19,160.07,,local/audio/t23/M2.mp3
+23,M2,5,CON,119.19,160.07,,local/audio/t23/M2.mp3
+23,M2,6,CON,183.68,229.85,,local/audio/t23/M2.mp3
+23,M2,7,CON,183.68,229.85,,local/audio/t23/M2.mp3
+23,M2,8,Talk,230.35,393.26,,local/audio/t23/M2.mp3
+23,M2,9,Talk,230.35,393.26,,local/audio/t23/M2.mp3
+23,M2,10,Talk,230.35,393.26,,local/audio/t23/M2.mp3
+23,M2,11,Talk,230.35,393.26,,local/audio/t23/M2.mp3
+23,M2,12,Talk,393.69,494.98,,local/audio/t23/M2.mp3
+23,M2,13,Talk,393.69,494.98,,local/audio/t23/M2.mp3
+23,M2,14,Talk,393.69,494.98,,local/audio/t23/M2.mp3
+23,M2,15,Talk,393.69,494.98,,local/audio/t23/M2.mp3
+24,M1,1,BR,40.14,42.51,,local/audio/t24/M1.mp3
+24,M1,2,BR,54.44,57.57,T10 M1 Q3,local/audio/t24/M1.mp3
+24,M1,3,BR,73.64,75.39,,local/audio/t24/M1.mp3
+24,M1,4,BR,90.72,92.21,,local/audio/t24/M1.mp3
+24,M1,5,BR,101.61,104.63,T10 M1 Q6,local/audio/t24/M1.mp3
+24,M1,6,BR,121.44,123.85,,local/audio/t24/M1.mp3
+24,M1,7,BR,143.59,145.38,T6 M1 Q5,local/audio/t24/M1.mp3
+24,M1,8,BR,155.43,158.27,T10 M1 Q9,local/audio/t24/M1.mp3
+24,M1,9,BR,168.95,172.08,,local/audio/t24/M1.mp3
+24,M1,10,BR,186.31,188.19,,local/audio/t24/M1.mp3
+24,M1,11,BR,205.19,206.82,T10 M1 Q11,local/audio/t24/M1.mp3
+24,M1,12,BR,208.72,211.56,,local/audio/t24/M1.mp3
+24,M1,13,CON,212.11,239.0,,local/audio/t24/M1.mp3
+24,M1,14,CON,212.11,239.0,,local/audio/t24/M1.mp3
+24,M1,15,CON,269.21,300.98,,local/audio/t24/M1.mp3
+24,M1,16,CON,269.21,300.98,,local/audio/t24/M1.mp3
+24,M1,17,CON,328.09,357.96,,local/audio/t24/M1.mp3
+24,M1,18,CON,328.09,357.96,,local/audio/t24/M1.mp3
+24,M1,19,ANN,395.29,438.6,,local/audio/t24/M1.mp3
+24,M1,20,ANN,395.29,438.6,,local/audio/t24/M1.mp3
+24,M1,21,ANN,477.61,511.88,,local/audio/t24/M1.mp3
+24,M1,22,ANN,477.61,511.88,,local/audio/t24/M1.mp3
+24,M1,23,ANN,537.73,570.03,,local/audio/t24/M1.mp3
+24,M1,24,ANN,537.73,570.03,,local/audio/t24/M1.mp3
+24,M1,25,Talk,594.3,683.12,,local/audio/t24/M1.mp3
+24,M1,26,Talk,594.3,683.12,,local/audio/t24/M1.mp3
+24,M1,27,Talk,594.3,683.12,,local/audio/t24/M1.mp3
+24,M1,28,Talk,594.3,683.12,,local/audio/t24/M1.mp3
+24,M1,29,Talk,759.6,867.69,,local/audio/t24/M1.mp3
+24,M1,30,Talk,759.6,867.69,,local/audio/t24/M1.mp3
+24,M1,31,Talk,759.6,867.69,,local/audio/t24/M1.mp3
+24,M1,32,Talk,759.6,867.69,,local/audio/t24/M1.mp3
+24,M2,1,BR,66.38,69.78,,local/audio/t24/M2.mp3
+24,M2,2,BR,70.83,75.46,,local/audio/t24/M2.mp3
+24,M2,3,BR,76.45,77.63,,local/audio/t24/M2.mp3
+24,M2,4,CON,119.89,183.97,T23 M2 Q4,local/audio/t24/M2.mp3
+24,M2,5,CON,119.89,183.97,T23 M2 Q5,local/audio/t24/M2.mp3
+24,M2,6,CON,185.93,244.55,,local/audio/t24/M2.mp3
+24,M2,7,CON,185.93,244.55,,local/audio/t24/M2.mp3
+24,M2,8,Talk,245.92,434.96,,local/audio/t24/M2.mp3
+24,M2,9,Talk,245.92,434.96,,local/audio/t24/M2.mp3
+24,M2,10,Talk,245.92,434.96,,local/audio/t24/M2.mp3
+24,M2,11,Talk,245.92,434.96,,local/audio/t24/M2.mp3
+24,M2,12,Talk,435.41,525.84,,local/audio/t24/M2.mp3
+24,M2,13,Talk,435.41,525.84,,local/audio/t24/M2.mp3
+24,M2,14,Talk,435.41,525.84,,local/audio/t24/M2.mp3
+24,M2,15,Talk,435.41,525.84,,local/audio/t24/M2.mp3
+25,M1,1,BR,52.12,54.53,,local/audio/t25/M1.mp3
+25,M1,2,BR,63.59,66.16,T1 M1 Q3,local/audio/t25/M1.mp3
+25,M1,3,BR,75.92,78.31,T19 M1 Q7,local/audio/t25/M1.mp3
+25,M1,4,BR,89.17,93.89,T1 M1 Q4,local/audio/t25/M1.mp3
+25,M1,5,BR,106.66,109.39,T2 M1 Q7,local/audio/t25/M1.mp3
+25,M1,6,BR,119.59,121.61,T1 M1 Q8,local/audio/t25/M1.mp3
+25,M1,7,BR,129.64,131.66,T4 M1 Q5,local/audio/t25/M1.mp3
+25,M1,8,BR,141.63,144.83,,local/audio/t25/M1.mp3
+25,M1,9,BR,163.06,164.58,,local/audio/t25/M1.mp3
+25,M1,10,BR,166.46,190.16,T2 M1 Q11,local/audio/t25/M1.mp3
+25,M1,11,BR,222.29,224.11,,local/audio/t25/M1.mp3
+25,M1,12,BR,226.17,241.52,T2 M1 Q12,local/audio/t25/M1.mp3
+25,M1,13,CON,269.52,300.19,,local/audio/t25/M1.mp3
+25,M1,14,CON,269.52,300.19,,local/audio/t25/M1.mp3
+25,M1,15,CON,319.3,354.17,,local/audio/t25/M1.mp3
+25,M1,16,CON,319.3,354.17,,local/audio/t25/M1.mp3
+25,M1,17,CON,355.11,409.09,,local/audio/t25/M1.mp3
+25,M1,18,CON,355.11,409.09,,local/audio/t25/M1.mp3
+25,M1,19,ANN,409.87,449.81,,local/audio/t25/M1.mp3
+25,M1,20,ANN,409.87,449.81,,local/audio/t25/M1.mp3
+25,M1,21,ANN,451.79,486.03,,local/audio/t25/M1.mp3
+25,M1,22,ANN,451.79,486.03,,local/audio/t25/M1.mp3
+25,M1,23,ANN,510.05,549.18,,local/audio/t25/M1.mp3
+25,M1,24,ANN,510.05,549.18,,local/audio/t25/M1.mp3
+25,M1,25,Talk,549.58,673.85,,local/audio/t25/M1.mp3
+25,M1,26,Talk,549.58,673.85,,local/audio/t25/M1.mp3
+25,M1,27,Talk,549.58,673.85,,local/audio/t25/M1.mp3
+25,M1,28,Talk,549.58,673.85,,local/audio/t25/M1.mp3
+25,M1,29,Talk,674.27,740.95,,local/audio/t25/M1.mp3
+25,M1,30,Talk,674.27,740.95,,local/audio/t25/M1.mp3
+25,M1,31,Talk,674.27,740.95,,local/audio/t25/M1.mp3
+25,M1,32,Talk,674.27,740.95,,local/audio/t25/M1.mp3
+25,M2,1,BR,148.63,151.21,,local/audio/t25/M2.mp3
+25,M2,2,BR,152.0,155.25,,local/audio/t25/M2.mp3
+25,M2,3,BR,159.31,162.39,,local/audio/t25/M2.mp3
+25,M2,4,CON,165.33,195.75,,local/audio/t25/M2.mp3
+25,M2,5,CON,165.33,195.75,,local/audio/t25/M2.mp3
+25,M2,6,CON,195.75,228.48,,local/audio/t25/M2.mp3
+25,M2,7,CON,195.75,228.48,,local/audio/t25/M2.mp3
+25,M2,8,Talk,228.48,309.16,,local/audio/t25/M2.mp3
+25,M2,9,Talk,228.48,309.16,,local/audio/t25/M2.mp3
+25,M2,10,Talk,228.48,309.16,,local/audio/t25/M2.mp3
+25,M2,11,Talk,228.48,309.16,,local/audio/t25/M2.mp3
+25,M2,12,Talk,309.16,392.82,,local/audio/t25/M2.mp3
+25,M2,13,Talk,309.16,392.82,,local/audio/t25/M2.mp3
+25,M2,14,Talk,309.16,392.82,,local/audio/t25/M2.mp3
+25,M2,15,Talk,309.16,392.82,,local/audio/t25/M2.mp3
+26,M1,1,BR,50.19,52.5,T25 M1 Q1,local/audio/t26/M1.mp3
+26,M1,2,BR,63.79,66.2,T1 M1 Q3,local/audio/t26/M1.mp3
+26,M1,3,BR,75.26,77.83,T19 M1 Q7,local/audio/t26/M1.mp3
+26,M1,4,BR,87.59,89.99,T1 M1 Q4,local/audio/t26/M1.mp3
+26,M1,5,BR,100.84,105.57,T2 M1 Q7,local/audio/t26/M1.mp3
+26,M1,6,BR,118.33,121.07,T1 M1 Q8,local/audio/t26/M1.mp3
+26,M1,7,BR,131.27,133.28,T4 M1 Q5,local/audio/t26/M1.mp3
+26,M1,8,BR,141.31,143.33,T25 M1 Q8,local/audio/t26/M1.mp3
+26,M1,9,BR,153.3,156.5,T25 M1 Q9,local/audio/t26/M1.mp3
+26,M1,10,BR,174.74,176.25,T2 M1 Q11,local/audio/t26/M1.mp3
+26,M1,11,BR,178.13,201.83,T25 M1 Q11,local/audio/t26/M1.mp3
+26,M1,12,BR,233.96,235.78,T2 M1 Q12,local/audio/t26/M1.mp3
+26,M1,13,CON,253.77,283.23,T25 M1 Q13,local/audio/t26/M1.mp3
+26,M1,14,CON,253.77,283.23,T25 M1 Q14,local/audio/t26/M1.mp3
+26,M1,15,CON,284.95,311.86,,local/audio/t26/M1.mp3
+26,M1,16,CON,284.95,311.86,,local/audio/t26/M1.mp3
+26,M1,17,CON,330.97,376.81,,local/audio/t26/M1.mp3
+26,M1,18,CON,330.97,376.81,T1 M1 Q18,local/audio/t26/M1.mp3
+26,M1,19,ANN,404.27,436.56,T25 M1 Q19,local/audio/t26/M1.mp3
+26,M1,20,ANN,404.27,436.56,T25 M1 Q20,local/audio/t26/M1.mp3
+26,M1,21,ANN,459.11,497.71,T25 M1 Q21,local/audio/t26/M1.mp3
+26,M1,22,ANN,459.11,497.71,T25 M1 Q22,local/audio/t26/M1.mp3
+26,M1,23,ANN,521.73,560.85,T25 M1 Q23,local/audio/t26/M1.mp3
+26,M1,24,ANN,521.73,560.85,T25 M1 Q24,local/audio/t26/M1.mp3
+26,M1,25,Talk,561.26,685.53,,local/audio/t26/M1.mp3
+26,M1,26,Talk,561.26,685.53,,local/audio/t26/M1.mp3
+26,M1,27,Talk,561.26,685.53,,local/audio/t26/M1.mp3
+26,M1,28,Talk,561.26,685.53,,local/audio/t26/M1.mp3
+26,M1,29,Talk,685.94,752.62,,local/audio/t26/M1.mp3
+26,M1,30,Talk,685.94,752.62,,local/audio/t26/M1.mp3
+26,M1,31,Talk,685.94,752.62,,local/audio/t26/M1.mp3
+26,M1,32,Talk,685.94,752.62,,local/audio/t26/M1.mp3
+26,M2,1,BR,50.36,53.16,,local/audio/t26/M2.mp3
+26,M2,2,BR,54.11,59.52,,local/audio/t26/M2.mp3
+26,M2,3,BR,60.4,62.86,,local/audio/t26/M2.mp3
+26,M2,4,CON,73.61,137.97,,local/audio/t26/M2.mp3
+26,M2,5,CON,73.61,137.97,,local/audio/t26/M2.mp3
+26,M2,6,CON,138.45,227.87,,local/audio/t26/M2.mp3
+26,M2,7,CON,138.45,227.87,,local/audio/t26/M2.mp3
+26,M2,8,Talk,228.4,328.72,,local/audio/t26/M2.mp3
+26,M2,9,Talk,228.4,328.72,,local/audio/t26/M2.mp3
+26,M2,10,Talk,228.4,328.72,,local/audio/t26/M2.mp3
+26,M2,11,Talk,228.4,328.72,,local/audio/t26/M2.mp3
+26,M2,12,Talk,405.22,530.92,,local/audio/t26/M2.mp3
+26,M2,13,Talk,405.22,530.92,,local/audio/t26/M2.mp3
+26,M2,14,Talk,405.22,530.92,,local/audio/t26/M2.mp3
+26,M2,15,Talk,405.22,530.92,,local/audio/t26/M2.mp3
+27,M1,1,BR,304.57,307.36,,local/audio/t27/M1.mp3
+27,M1,2,BR,308.18,310.37,,local/audio/t27/M1.mp3
+27,M1,3,BR,311.98,314.02,,local/audio/t27/M1.mp3
+27,M1,4,BR,314.83,317.0,,local/audio/t27/M1.mp3
+27,M1,5,BR,318.59,320.62,T14 M1 Q5,local/audio/t27/M1.mp3
+27,M1,6,BR,321.43,324.34,T12 M1 Q7,local/audio/t27/M1.mp3
+27,M1,7,BR,325.96,328.18,,local/audio/t27/M1.mp3
+27,M1,8,BR,328.96,332.17,,local/audio/t27/M1.mp3
+27,M1,9,BR,333.79,335.4,T8 M1 Q8,local/audio/t27/M1.mp3
+27,M1,10,BR,337.03,339.43,,local/audio/t27/M1.mp3
+27,M1,11,BR,343.5,345.24,T17 M1 Q8,local/audio/t27/M1.mp3
+27,M1,12,BR,348.65,350.46,,local/audio/t27/M1.mp3
+27,M1,13,CON,364.64,368.54,,local/audio/t27/M1.mp3
+27,M1,14,CON,364.64,368.54,,local/audio/t27/M1.mp3
+27,M1,15,CON,369.19,376.18,,local/audio/t27/M1.mp3
+27,M1,16,CON,369.19,376.18,,local/audio/t27/M1.mp3
+27,M1,17,CON,376.79,391.32,,local/audio/t27/M1.mp3
+27,M1,18,CON,376.79,391.32,,local/audio/t27/M1.mp3
+27,M1,19,ANN,394.0,424.24,,local/audio/t27/M1.mp3
+27,M1,20,ANN,394.0,424.24,,local/audio/t27/M1.mp3
+27,M1,21,ANN,426.76,457.62,,local/audio/t27/M1.mp3
+27,M1,22,ANN,426.76,457.62,,local/audio/t27/M1.mp3
+27,M1,23,ANN,460.32,463.36,,local/audio/t27/M1.mp3
+27,M1,24,ANN,460.32,463.36,,local/audio/t27/M1.mp3
+27,M1,25,Talk,466.01,564.86,,local/audio/t27/M1.mp3
+27,M1,26,Talk,466.01,564.86,,local/audio/t27/M1.mp3
+27,M1,27,Talk,466.01,564.86,,local/audio/t27/M1.mp3
+27,M1,28,Talk,466.01,564.86,,local/audio/t27/M1.mp3
+27,M1,29,Talk,567.45,657.37,,local/audio/t27/M1.mp3
+27,M1,30,Talk,567.45,657.37,,local/audio/t27/M1.mp3
+27,M1,31,Talk,567.45,657.37,,local/audio/t27/M1.mp3
+27,M1,32,Talk,567.45,657.37,,local/audio/t27/M1.mp3
+27,M2,1,BR,145.23,146.91,T21 M2 Q2,local/audio/t27/M2.mp3
+27,M2,2,BR,147.73,150.93,,local/audio/t27/M2.mp3
+27,M2,3,BR,155.06,158.21,,local/audio/t27/M2.mp3
+27,M2,4,CON,161.04,261.18,,local/audio/t27/M2.mp3
+27,M2,5,CON,161.04,261.18,,local/audio/t27/M2.mp3
+27,M2,6,CON,263.79,283.35,,local/audio/t27/M2.mp3
+27,M2,7,CON,263.79,283.35,,local/audio/t27/M2.mp3
+27,M2,8,Talk,283.92,312.99,,local/audio/t27/M2.mp3
+27,M2,9,Talk,283.92,312.99,,local/audio/t27/M2.mp3
+27,M2,10,Talk,283.92,312.99,,local/audio/t27/M2.mp3
+27,M2,11,Talk,283.92,312.99,,local/audio/t27/M2.mp3
+27,M2,12,Talk,313.56,377.39,,local/audio/t27/M2.mp3
+27,M2,13,Talk,313.56,377.39,,local/audio/t27/M2.mp3
+27,M2,14,Talk,313.56,377.39,,local/audio/t27/M2.mp3
+27,M2,15,Talk,313.56,377.39,,local/audio/t27/M2.mp3
+28,M1,1,BR,57.64,60.52,,local/audio/t28/M1.mp3
+28,M1,2,BR,82.01,83.98,,local/audio/t28/M1.mp3
+28,M1,3,BR,100.66,102.9,T16 M1 Q4,local/audio/t28/M1.mp3
+28,M1,4,BR,121.05,124.18,,local/audio/t28/M1.mp3
+28,M1,5,BR,142.85,145.57,,local/audio/t28/M1.mp3
+28,M1,6,BR,164.51,167.01,,local/audio/t28/M1.mp3
+28,M1,7,BR,187.09,189.06,T1 M1 Q6,local/audio/t28/M1.mp3
+28,M1,8,BR,206.67,208.8,,local/audio/t28/M1.mp3
+28,M1,9,BR,225.76,228.64,,local/audio/t28/M1.mp3
+28,M1,10,BR,242.41,244.11,T5 M1 Q9,local/audio/t28/M1.mp3
+28,M1,11,BR,259.91,262.3,,local/audio/t28/M1.mp3
+28,M1,12,BR,282.88,285.94,,local/audio/t28/M1.mp3
+28,M1,13,CON,317.38,350.77,,local/audio/t28/M1.mp3
+28,M1,14,CON,317.38,350.77,,local/audio/t28/M1.mp3
+28,M1,15,CON,391.89,411.35,,local/audio/t28/M1.mp3
+28,M1,16,CON,391.89,411.35,,local/audio/t28/M1.mp3
+28,M1,17,CON,438.53,502.39,,local/audio/t28/M1.mp3
+28,M1,18,CON,438.53,502.39,,local/audio/t28/M1.mp3
+28,M1,19,ANN,504.66,540.1,,local/audio/t28/M1.mp3
+28,M1,20,ANN,504.66,540.1,,local/audio/t28/M1.mp3
+28,M1,21,ANN,564.68,587.5,,local/audio/t28/M1.mp3
+28,M1,22,ANN,564.68,587.5,,local/audio/t28/M1.mp3
+28,M1,23,ANN,614.02,653.96,,local/audio/t28/M1.mp3
+28,M1,24,ANN,614.02,653.96,,local/audio/t28/M1.mp3
+28,M1,25,Talk,682.8,786.35,,local/audio/t28/M1.mp3
+28,M1,26,Talk,682.8,786.35,,local/audio/t28/M1.mp3
+28,M1,27,Talk,682.8,786.35,,local/audio/t28/M1.mp3
+28,M1,28,Talk,682.8,786.35,,local/audio/t28/M1.mp3
+28,M1,29,Talk,848.96,958.26,,local/audio/t28/M1.mp3
+28,M1,30,Talk,848.96,958.26,,local/audio/t28/M1.mp3
+28,M1,31,Talk,848.96,958.26,,local/audio/t28/M1.mp3
+28,M1,32,Talk,848.96,958.26,,local/audio/t28/M1.mp3
+28,M2,1,BR,58.12,59.73,T16 M1 Q9,local/audio/t28/M2.mp3
+28,M2,2,BR,61.76,97.85,,local/audio/t28/M2.mp3
+28,M2,3,BR,130.55,132.13,T12 M2 Q3,local/audio/t28/M2.mp3
+28,M2,4,CON,134.24,166.24,,local/audio/t28/M2.mp3
+28,M2,5,CON,134.24,166.24,,local/audio/t28/M2.mp3
+28,M2,6,CON,199.87,221.73,,local/audio/t28/M2.mp3
+28,M2,7,CON,199.87,221.73,,local/audio/t28/M2.mp3
+28,M2,8,Talk,222.14,331.81,,local/audio/t28/M2.mp3
+28,M2,9,Talk,222.14,331.81,,local/audio/t28/M2.mp3
+28,M2,10,Talk,222.14,331.81,,local/audio/t28/M2.mp3
+28,M2,11,Talk,222.14,331.81,,local/audio/t28/M2.mp3
+28,M2,12,Talk,419.35,540.07,,local/audio/t28/M2.mp3
+28,M2,13,Talk,419.35,540.07,,local/audio/t28/M2.mp3
+28,M2,14,Talk,419.35,540.07,,local/audio/t28/M2.mp3
+28,M2,15,Talk,419.35,540.07,,local/audio/t28/M2.mp3
+29,M1,1,BR,45.64,48.7,,local/audio/t29/M1.mp3
+29,M1,2,BR,60.02,63.55,T10 M1 Q3,local/audio/t29/M1.mp3
+29,M1,3,BR,78.28,80.54,,local/audio/t29/M1.mp3
+29,M1,4,BR,104.21,106.65,,local/audio/t29/M1.mp3
+29,M1,5,BR,119.04,121.51,,local/audio/t29/M1.mp3
+29,M1,6,BR,134.33,136.66,T10 M1 Q9,local/audio/t29/M1.mp3
+29,M1,7,BR,151.66,154.45,,local/audio/t29/M1.mp3
+29,M1,8,BR,170.4,172.96,,local/audio/t29/M1.mp3
+29,M1,9,BR,185.95,187.77,,local/audio/t29/M1.mp3
+29,M1,10,BR,199.36,202.04,,local/audio/t29/M1.mp3
+29,M1,11,BR,225.79,227.63,T2 M1 Q10,local/audio/t29/M1.mp3
+29,M1,12,BR,229.48,256.23,,local/audio/t29/M1.mp3
+29,M1,13,CON,285.17,317.54,,local/audio/t29/M1.mp3
+29,M1,14,CON,285.17,317.54,,local/audio/t29/M1.mp3
+29,M1,15,CON,344.0,398.62,,local/audio/t29/M1.mp3
+29,M1,16,CON,344.0,398.62,,local/audio/t29/M1.mp3
+29,M1,17,CON,400.55,429.47,,local/audio/t29/M1.mp3
+29,M1,18,CON,400.55,429.47,,local/audio/t29/M1.mp3
+29,M1,19,ANN,464.21,505.49,,local/audio/t29/M1.mp3
+29,M1,20,ANN,464.21,505.49,,local/audio/t29/M1.mp3
+29,M1,21,ANN,533.16,593.24,,local/audio/t29/M1.mp3
+29,M1,22,ANN,533.16,593.24,,local/audio/t29/M1.mp3
+29,M1,23,ANN,595.11,642.53,,local/audio/t29/M1.mp3
+29,M1,24,ANN,595.11,642.53,,local/audio/t29/M1.mp3
+29,M1,25,Talk,643.13,777.42,,local/audio/t29/M1.mp3
+29,M1,26,Talk,643.13,777.42,,local/audio/t29/M1.mp3
+29,M1,27,Talk,643.13,777.42,,local/audio/t29/M1.mp3
+29,M1,28,Talk,643.13,777.42,,local/audio/t29/M1.mp3
+29,M1,29,Talk,777.83,868.56,,local/audio/t29/M1.mp3
+29,M1,30,Talk,777.83,868.56,,local/audio/t29/M1.mp3
+29,M1,31,Talk,777.83,868.56,,local/audio/t29/M1.mp3
+29,M1,32,Talk,777.83,868.56,,local/audio/t29/M1.mp3
+29,M2,1,BR,55.14,56.78,,local/audio/t29/M2.mp3
+29,M2,2,BR,58.95,93.57,,local/audio/t29/M2.mp3
+29,M2,3,BR,139.28,141.03,,local/audio/t29/M2.mp3
+29,M2,4,CON,143.13,176.68,,local/audio/t29/M2.mp3
+29,M2,5,CON,143.13,176.68,,local/audio/t29/M2.mp3
+29,M2,6,CON,205.91,236.75,,local/audio/t29/M2.mp3
+29,M2,7,CON,205.91,236.75,,local/audio/t29/M2.mp3
+29,M2,8,Talk,237.16,329.41,,local/audio/t29/M2.mp3
+29,M2,9,Talk,237.16,329.41,,local/audio/t29/M2.mp3
+29,M2,10,Talk,237.16,329.41,,local/audio/t29/M2.mp3
+29,M2,11,Talk,237.16,329.41,,local/audio/t29/M2.mp3
+29,M2,12,Talk,389.41,486.32,,local/audio/t29/M2.mp3
+29,M2,13,Talk,389.41,486.32,,local/audio/t29/M2.mp3
+29,M2,14,Talk,389.41,486.32,,local/audio/t29/M2.mp3
+29,M2,15,Talk,389.41,486.32,,local/audio/t29/M2.mp3
+30,M1,1,BR,52.2,54.45,,local/audio/t30/M1.mp3
+30,M1,2,BR,69.33,71.28,T17 M1 Q1,local/audio/t30/M1.mp3
+30,M1,3,BR,86.27,88.41,,local/audio/t30/M1.mp3
+30,M1,4,BR,104.02,106.58,,local/audio/t30/M1.mp3
+30,M1,5,BR,122.32,124.19,,local/audio/t30/M1.mp3
+30,M1,6,BR,139.75,142.22,T22 M1 Q5,local/audio/t30/M1.mp3
+30,M1,7,BR,155.51,157.78,,local/audio/t30/M1.mp3
+30,M1,8,BR,174.35,175.72,,local/audio/t30/M1.mp3
+30,M1,9,BR,190.98,194.32,T24 M1 Q6,local/audio/t30/M1.mp3
+30,M1,10,BR,211.44,214.43,,local/audio/t30/M1.mp3
+30,M1,11,BR,232.86,234.9,,local/audio/t30/M1.mp3
+30,M1,12,BR,256.22,258.04,,local/audio/t30/M1.mp3
+30,M1,13,CON,260.31,297.34,,local/audio/t30/M1.mp3
+30,M1,14,CON,260.31,297.34,,local/audio/t30/M1.mp3
+30,M1,15,CON,328.76,355.66,,local/audio/t30/M1.mp3
+30,M1,16,CON,328.76,355.66,,local/audio/t30/M1.mp3
+30,M1,17,CON,390.25,427.99,,local/audio/t30/M1.mp3
+30,M1,18,CON,390.25,427.99,,local/audio/t30/M1.mp3
+30,M1,19,ANN,456.17,514.79,,local/audio/t30/M1.mp3
+30,M1,20,ANN,456.17,514.79,,local/audio/t30/M1.mp3
+30,M1,21,ANN,516.99,551.24,,local/audio/t30/M1.mp3
+30,M1,22,ANN,516.99,551.24,,local/audio/t30/M1.mp3
+30,M1,23,ANN,583.2,614.84,,local/audio/t30/M1.mp3
+30,M1,24,ANN,583.2,614.84,,local/audio/t30/M1.mp3
+30,M1,25,Talk,642.63,763.77,,local/audio/t30/M1.mp3
+30,M1,26,Talk,642.63,763.77,,local/audio/t30/M1.mp3
+30,M1,27,Talk,642.63,763.77,,local/audio/t30/M1.mp3
+30,M1,28,Talk,642.63,763.77,,local/audio/t30/M1.mp3
+30,M1,29,Talk,853.65,972.08,,local/audio/t30/M1.mp3
+30,M1,30,Talk,853.65,972.08,,local/audio/t30/M1.mp3
+30,M1,31,Talk,853.65,972.08,,local/audio/t30/M1.mp3
+30,M1,32,Talk,853.65,972.08,,local/audio/t30/M1.mp3
+30,M2,1,BR,399.65,402.32,,local/audio/t30/M2.mp3
+30,M2,2,BR,404.34,406.84,T9 M2 Q3,local/audio/t30/M2.mp3
+30,M2,3,BR,408.11,414.54,,local/audio/t30/M2.mp3
+30,M2,4,CON,431.97,469.01,,local/audio/t30/M2.mp3
+30,M2,5,CON,431.97,469.01,,local/audio/t30/M2.mp3
+30,M2,6,CON,469.49,507.92,,local/audio/t30/M2.mp3
+30,M2,7,CON,469.49,507.92,,local/audio/t30/M2.mp3
+30,M2,8,Talk,508.67,514.56,,local/audio/t30/M2.mp3
+30,M2,9,Talk,508.67,514.56,,local/audio/t30/M2.mp3
+30,M2,10,Talk,508.67,514.56,,local/audio/t30/M2.mp3
+30,M2,11,Talk,508.67,514.56,,local/audio/t30/M2.mp3
+30,M2,12,Talk,515.1,529.2,,local/audio/t30/M2.mp3
+30,M2,13,Talk,515.1,529.2,,local/audio/t30/M2.mp3
+30,M2,14,Talk,515.1,529.2,,local/audio/t30/M2.mp3
+30,M2,15,Talk,515.1,529.2,,local/audio/t30/M2.mp3
+31,M1,1,BR,44.61,47.69,,local/audio/t31/M1.mp3
+31,M1,2,BR,60.73,63.35,,local/audio/t31/M1.mp3
+31,M1,3,BR,70.93,72.96,,local/audio/t31/M1.mp3
+31,M1,4,BR,80.3,83.35,,local/audio/t31/M1.mp3
+31,M1,5,BR,96.34,98.86,,local/audio/t31/M1.mp3
+31,M1,6,BR,120.72,122.97,,local/audio/t31/M1.mp3
+31,M1,7,BR,139.83,142.66,T28 M1 Q6,local/audio/t31/M1.mp3
+31,M1,8,BR,157.36,160.12,,local/audio/t31/M1.mp3
+31,M1,9,BR,172.28,174.09,,local/audio/t31/M1.mp3
+31,M1,10,BR,185.38,187.78,,local/audio/t31/M1.mp3
+31,M1,11,BR,238.61,240.08,T1 M1 Q6,local/audio/t31/M1.mp3
+31,M1,12,BR,242.39,272.42,,local/audio/t31/M1.mp3
+31,M1,13,CON,299.79,328.37,,local/audio/t31/M1.mp3
+31,M1,14,CON,299.79,328.37,,local/audio/t31/M1.mp3
+31,M1,15,CON,372.16,427.52,,local/audio/t31/M1.mp3
+31,M1,16,CON,372.16,427.52,,local/audio/t31/M1.mp3
+31,M1,17,CON,429.58,464.94,,local/audio/t31/M1.mp3
+31,M1,18,CON,429.58,464.94,,local/audio/t31/M1.mp3
+31,M1,19,ANN,494.6,534.75,,local/audio/t31/M1.mp3
+31,M1,20,ANN,494.6,534.75,,local/audio/t31/M1.mp3
+31,M1,21,ANN,566.57,595.03,,local/audio/t31/M1.mp3
+31,M1,22,ANN,566.57,595.03,,local/audio/t31/M1.mp3
+31,M1,23,ANN,642.7,672.74,,local/audio/t31/M1.mp3
+31,M1,24,ANN,642.7,672.74,,local/audio/t31/M1.mp3
+31,M1,25,Talk,673.17,772.4,,local/audio/t31/M1.mp3
+31,M1,26,Talk,673.17,772.4,,local/audio/t31/M1.mp3
+31,M1,27,Talk,673.17,772.4,,local/audio/t31/M1.mp3
+31,M1,28,Talk,673.17,772.4,,local/audio/t31/M1.mp3
+31,M1,29,Talk,846.81,967.34,,local/audio/t31/M1.mp3
+31,M1,30,Talk,846.81,967.34,,local/audio/t31/M1.mp3
+31,M1,31,Talk,846.81,967.34,,local/audio/t31/M1.mp3
+31,M1,32,Talk,846.81,967.34,,local/audio/t31/M1.mp3
+31,M2,1,BR,423.79,427.08,,local/audio/t31/M2.mp3
+31,M2,2,BR,427.81,433.03,,local/audio/t31/M2.mp3
+31,M2,3,BR,434.12,438.43,,local/audio/t31/M2.mp3
+31,M2,4,CON,453.57,463.93,,local/audio/t31/M2.mp3
+31,M2,5,CON,453.57,463.93,,local/audio/t31/M2.mp3
+31,M2,6,CON,464.6,493.3,,local/audio/t31/M2.mp3
+31,M2,7,CON,464.6,493.3,,local/audio/t31/M2.mp3
+31,M2,8,Talk,493.91,507.21,,local/audio/t31/M2.mp3
+31,M2,9,Talk,493.91,507.21,,local/audio/t31/M2.mp3
+31,M2,10,Talk,493.91,507.21,,local/audio/t31/M2.mp3
+31,M2,11,Talk,493.91,507.21,,local/audio/t31/M2.mp3
+31,M2,12,Talk,507.67,513.16,,local/audio/t31/M2.mp3
+31,M2,13,Talk,507.67,513.16,,local/audio/t31/M2.mp3
+31,M2,14,Talk,507.67,513.16,,local/audio/t31/M2.mp3
+31,M2,15,Talk,507.67,513.16,,local/audio/t31/M2.mp3
+32,M1,1,BR,832.99,838.35,T29 M1 Q1,local/audio/t32/M1.mp3
+32,M1,2,BR,839.78,842.6,T2 M1 Q11,local/audio/t32/M1.mp3
+32,M1,3,BR,843.31,848.6,,local/audio/t32/M1.mp3
+32,M1,4,BR,849.35,852.39,T19 M1 Q4,local/audio/t32/M1.mp3
+32,M1,5,BR,853.25,859.95,T23 M1 Q5,local/audio/t32/M1.mp3
+32,M1,6,BR,860.92,866.86,T10 M1 Q6,local/audio/t32/M1.mp3
+32,M1,7,BR,867.59,870.29,,local/audio/t32/M1.mp3
+32,M1,8,BR,871.09,872.8,,local/audio/t32/M1.mp3
+32,M1,9,BR,874.09,879.3,T19 M1 Q9,local/audio/t32/M1.mp3
+32,M1,10,BR,880.32,886.43,T19 M1 Q10,local/audio/t32/M1.mp3
+32,M1,11,BR,887.67,891.03,T6 M1 Q9,local/audio/t32/M1.mp3
+32,M1,12,BR,891.85,899.23,,local/audio/t32/M1.mp3
+32,M1,13,CON,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,14,CON,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,15,CON,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,16,CON,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,17,CON,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,18,CON,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,19,ANN,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,20,ANN,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,21,ANN,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,22,ANN,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,23,ANN,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,24,ANN,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,25,Talk,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,26,Talk,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,27,Talk,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,28,Talk,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,29,Talk,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,30,Talk,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,31,Talk,0.0,900.0,,local/audio/t32/M1.mp3
+32,M1,32,Talk,0.0,900.0,,local/audio/t32/M1.mp3
+32,M2,1,BR,72.91,76.26,T23 M2 Q1,local/audio/t32/M2.mp3
+32,M2,2,BR,77.3,81.81,,local/audio/t32/M2.mp3
+32,M2,3,BR,82.82,84.01,T23 M2 Q3,local/audio/t32/M2.mp3
+32,M2,4,CON,118.01,158.89,,local/audio/t32/M2.mp3
+32,M2,5,CON,118.01,158.89,,local/audio/t32/M2.mp3
+32,M2,6,CON,182.5,228.67,,local/audio/t32/M2.mp3
+32,M2,7,CON,182.5,228.67,,local/audio/t32/M2.mp3
+32,M2,8,Talk,229.17,392.08,,local/audio/t32/M2.mp3
+32,M2,9,Talk,229.17,392.08,,local/audio/t32/M2.mp3
+32,M2,10,Talk,229.17,392.08,,local/audio/t32/M2.mp3
+32,M2,11,Talk,229.17,392.08,,local/audio/t32/M2.mp3
+32,M2,12,Talk,392.51,493.8,,local/audio/t32/M2.mp3
+32,M2,13,Talk,392.51,493.8,,local/audio/t32/M2.mp3
+32,M2,14,Talk,392.51,493.8,,local/audio/t32/M2.mp3
+32,M2,15,Talk,392.51,493.8,,local/audio/t32/M2.mp3
+33,M1,1,BR,52.04,54.2,,local/audio/t33/M1.mp3
+33,M1,2,BR,67.61,69.28,,local/audio/t33/M1.mp3
+33,M1,3,BR,81.91,84.77,T8 M1 Q1,local/audio/t33/M1.mp3
+33,M1,4,BR,102.36,106.14,,local/audio/t33/M1.mp3
+33,M1,5,BR,121.24,122.65,,local/audio/t33/M1.mp3
+33,M1,6,BR,135.06,138.01,,local/audio/t33/M1.mp3
+33,M1,7,BR,151.31,153.67,,local/audio/t33/M1.mp3
+33,M1,8,BR,170.18,172.54,T17 M2 Q2,local/audio/t33/M1.mp3
+33,M1,9,BR,188.54,190.17,,local/audio/t33/M1.mp3
+33,M1,10,BR,203.64,205.39,,local/audio/t33/M1.mp3
+33,M1,11,BR,207.73,217.88,,local/audio/t33/M1.mp3
+33,M1,12,BR,218.49,223.57,,local/audio/t33/M1.mp3
+33,M1,13,CON,233.46,267.4,,local/audio/t33/M1.mp3
+33,M1,14,CON,233.46,267.4,,local/audio/t33/M1.mp3
+33,M1,15,CON,269.25,291.99,,local/audio/t33/M1.mp3
+33,M1,16,CON,269.25,291.99,,local/audio/t33/M1.mp3
+33,M1,17,CON,312.68,331.67,,local/audio/t33/M1.mp3
+33,M1,18,CON,312.68,331.67,,local/audio/t33/M1.mp3
+33,M1,19,ANN,356.1,392.68,,local/audio/t33/M1.mp3
+33,M1,20,ANN,356.1,392.68,,local/audio/t33/M1.mp3
+33,M1,21,ANN,424.79,454.49,,local/audio/t33/M1.mp3
+33,M1,22,ANN,424.79,454.49,,local/audio/t33/M1.mp3
+33,M1,23,ANN,489.27,522.6,,local/audio/t33/M1.mp3
+33,M1,24,ANN,489.27,522.6,,local/audio/t33/M1.mp3
+33,M1,25,Talk,547.19,658.12,,local/audio/t33/M1.mp3
+33,M1,26,Talk,547.19,658.12,,local/audio/t33/M1.mp3
+33,M1,27,Talk,547.19,658.12,,local/audio/t33/M1.mp3
+33,M1,28,Talk,547.19,658.12,,local/audio/t33/M1.mp3
+33,M1,29,Talk,749.64,860.59,,local/audio/t33/M1.mp3
+33,M1,30,Talk,749.64,860.59,,local/audio/t33/M1.mp3
+33,M1,31,Talk,749.64,860.59,,local/audio/t33/M1.mp3
+33,M1,32,Talk,749.64,860.59,,local/audio/t33/M1.mp3
+33,M2,1,BR,51.2,54.01,,local/audio/t33/M2.mp3
+33,M2,2,BR,55.05,60.44,T15 M2 Q3,local/audio/t33/M2.mp3
+33,M2,3,BR,61.41,66.6,,local/audio/t33/M2.mp3
+33,M2,4,CON,109.67,165.91,,local/audio/t33/M2.mp3
+33,M2,5,CON,109.67,165.91,,local/audio/t33/M2.mp3
+33,M2,6,CON,167.76,205.3,,local/audio/t33/M2.mp3
+33,M2,7,CON,167.76,205.3,,local/audio/t33/M2.mp3
+33,M2,8,Talk,206.13,356.49,,local/audio/t33/M2.mp3
+33,M2,9,Talk,206.13,356.49,,local/audio/t33/M2.mp3
+33,M2,10,Talk,206.13,356.49,,local/audio/t33/M2.mp3
+33,M2,11,Talk,206.13,356.49,,local/audio/t33/M2.mp3
+33,M2,12,Talk,357.34,457.31,,local/audio/t33/M2.mp3
+33,M2,13,Talk,357.34,457.31,,local/audio/t33/M2.mp3
+33,M2,14,Talk,357.34,457.31,,local/audio/t33/M2.mp3
+33,M2,15,Talk,357.34,457.31,,local/audio/t33/M2.mp3
+34,M1,1,BR,44.64,46.29,,local/audio/t34/M1.mp3
+34,M1,2,BR,62.21,64.72,,local/audio/t34/M1.mp3
+34,M1,3,BR,80.63,82.8,T19 M1 Q7,local/audio/t34/M1.mp3
+34,M1,4,BR,98.13,100.62,T1 M1 Q4,local/audio/t34/M1.mp3
+34,M1,5,BR,115.85,118.62,T2 M1 Q7,local/audio/t34/M1.mp3
+34,M1,6,BR,134.5,138.85,T1 M1 Q8,local/audio/t34/M1.mp3
+34,M1,7,BR,154.79,157.55,T4 M1 Q5,local/audio/t34/M1.mp3
+34,M1,8,BR,173.47,175.17,T25 M1 Q8,local/audio/t34/M1.mp3
+34,M1,9,BR,190.46,192.71,T25 M1 Q9,local/audio/t34/M1.mp3
+34,M1,10,BR,208.63,211.9,T2 M1 Q11,local/audio/t34/M1.mp3
+34,M1,11,BR,215.28,217.19,T28 M1 Q8,local/audio/t34/M1.mp3
+34,M1,12,BR,220.54,223.11,T2 M1 Q12,local/audio/t34/M1.mp3
+34,M1,13,CON,243.78,272.63,,local/audio/t34/M1.mp3
+34,M1,14,CON,243.78,272.63,,local/audio/t34/M1.mp3
+34,M1,15,CON,274.03,310.81,,local/audio/t34/M1.mp3
+34,M1,16,CON,274.03,310.81,,local/audio/t34/M1.mp3
+34,M1,17,CON,311.49,351.41,,local/audio/t34/M1.mp3
+34,M1,18,CON,311.49,351.41,,local/audio/t34/M1.mp3
+34,M1,19,ANN,354.05,388.12,,local/audio/t34/M1.mp3
+34,M1,20,ANN,354.05,388.12,,local/audio/t34/M1.mp3
+34,M1,21,ANN,390.7,426.88,,local/audio/t34/M1.mp3
+34,M1,22,ANN,390.7,426.88,,local/audio/t34/M1.mp3
+34,M1,23,ANN,430.06,466.97,,local/audio/t34/M1.mp3
+34,M1,24,ANN,430.06,466.97,,local/audio/t34/M1.mp3
+34,M1,25,Talk,470.13,557.78,,local/audio/t34/M1.mp3
+34,M1,26,Talk,470.13,557.78,,local/audio/t34/M1.mp3
+34,M1,27,Talk,470.13,557.78,,local/audio/t34/M1.mp3
+34,M1,28,Talk,470.13,557.78,,local/audio/t34/M1.mp3
+34,M1,29,Talk,560.98,644.7,,local/audio/t34/M1.mp3
+34,M1,30,Talk,560.98,644.7,,local/audio/t34/M1.mp3
+34,M1,31,Talk,560.98,644.7,,local/audio/t34/M1.mp3
+34,M1,32,Talk,560.98,644.7,,local/audio/t34/M1.mp3
+34,M2,1,BR,50.6,52.51,,local/audio/t34/M2.mp3
+34,M2,2,BR,55.93,58.88,,local/audio/t34/M2.mp3
+34,M2,3,BR,59.73,65.02,T6 M2 Q3,local/audio/t34/M2.mp3
+34,M2,4,CON,76.75,125.73,,local/audio/t34/M2.mp3
+34,M2,5,CON,76.75,125.73,,local/audio/t34/M2.mp3
+34,M2,6,CON,126.33,170.03,,local/audio/t34/M2.mp3
+34,M2,7,CON,126.33,170.03,,local/audio/t34/M2.mp3
+34,M2,8,Talk,170.52,290.69,,local/audio/t34/M2.mp3
+34,M2,9,Talk,170.52,290.69,,local/audio/t34/M2.mp3
+34,M2,10,Talk,170.52,290.69,,local/audio/t34/M2.mp3
+34,M2,11,Talk,170.52,290.69,,local/audio/t34/M2.mp3
+34,M2,12,Talk,293.89,413.19,,local/audio/t34/M2.mp3
+34,M2,13,Talk,293.89,413.19,,local/audio/t34/M2.mp3
+34,M2,14,Talk,293.89,413.19,,local/audio/t34/M2.mp3
+34,M2,15,Talk,293.89,413.19,,local/audio/t34/M2.mp3
+35,M1,1,BR,57.03,59.4,,local/audio/t35/M1.mp3
+35,M1,2,BR,71.4,73.93,,local/audio/t35/M1.mp3
+35,M1,3,BR,89.12,92.21,,local/audio/t35/M1.mp3
+35,M1,4,BR,104.18,106.22,T12 M1 Q4,local/audio/t35/M1.mp3
+35,M1,5,BR,122.0,124.56,,local/audio/t35/M1.mp3
+35,M1,6,BR,140.06,142.35,,local/audio/t35/M1.mp3
+35,M1,7,BR,156.38,158.01,,local/audio/t35/M1.mp3
+35,M1,8,BR,171.45,173.81,T12 M1 Q8,local/audio/t35/M1.mp3
+35,M1,9,BR,189.58,192.76,,local/audio/t35/M1.mp3
+35,M1,10,BR,226.27,227.94,,local/audio/t35/M1.mp3
+35,M1,11,BR,230.17,233.44,T12 M1 Q11,local/audio/t35/M1.mp3
+35,M1,12,BR,234.15,243.2,,local/audio/t35/M1.mp3
+35,M1,13,CON,256.31,295.05,,local/audio/t35/M1.mp3
+35,M1,14,CON,256.31,295.05,,local/audio/t35/M1.mp3
+35,M1,15,CON,297.06,324.29,,local/audio/t35/M1.mp3
+35,M1,16,CON,297.06,324.29,,local/audio/t35/M1.mp3
+35,M1,17,CON,354.83,378.83,,local/audio/t35/M1.mp3
+35,M1,18,CON,354.83,378.83,,local/audio/t35/M1.mp3
+35,M1,19,ANN,407.9,441.34,,local/audio/t35/M1.mp3
+35,M1,20,ANN,407.9,441.34,,local/audio/t35/M1.mp3
+35,M1,21,ANN,478.18,508.41,,local/audio/t35/M1.mp3
+35,M1,22,ANN,478.18,508.41,,local/audio/t35/M1.mp3
+35,M1,23,ANN,535.8,577.05,T15 M1 Q18,local/audio/t35/M1.mp3
+35,M1,24,ANN,535.8,577.05,T15 M1 Q19,local/audio/t35/M1.mp3
+35,M1,25,Talk,615.22,701.16,,local/audio/t35/M1.mp3
+35,M1,26,Talk,615.22,701.16,,local/audio/t35/M1.mp3
+35,M1,27,Talk,615.22,701.16,,local/audio/t35/M1.mp3
+35,M1,28,Talk,615.22,701.16,,local/audio/t35/M1.mp3
+35,M1,29,Talk,776.13,885.1,,local/audio/t35/M1.mp3
+35,M1,30,Talk,776.13,885.1,,local/audio/t35/M1.mp3
+35,M1,31,Talk,776.13,885.1,,local/audio/t35/M1.mp3
+35,M1,32,Talk,776.13,885.1,,local/audio/t35/M1.mp3
+35,M2,1,BR,46.5,48.32,,local/audio/t35/M2.mp3
+35,M2,2,BR,60.48,62.28,,local/audio/t35/M2.mp3
+35,M2,3,BR,64.69,98.53,,local/audio/t35/M2.mp3
+35,M2,4,CON,129.03,165.43,,local/audio/t35/M2.mp3
+35,M2,5,CON,129.03,165.43,,local/audio/t35/M2.mp3
+35,M2,6,CON,209.48,241.56,,local/audio/t35/M2.mp3
+35,M2,7,CON,209.48,241.56,,local/audio/t35/M2.mp3
+35,M2,8,Talk,242.23,336.21,,local/audio/t35/M2.mp3
+35,M2,9,Talk,242.23,336.21,,local/audio/t35/M2.mp3
+35,M2,10,Talk,242.23,336.21,,local/audio/t35/M2.mp3
+35,M2,11,Talk,242.23,336.21,,local/audio/t35/M2.mp3
+35,M2,12,Talk,448.87,568.57,,local/audio/t35/M2.mp3
+35,M2,13,Talk,448.87,568.57,,local/audio/t35/M2.mp3
+35,M2,14,Talk,448.87,568.57,,local/audio/t35/M2.mp3
+35,M2,15,Talk,448.87,568.57,,local/audio/t35/M2.mp3
+36,M1,1,BR,629.25,632.57,,local/audio/t36/M1.mp3
+36,M1,2,BR,633.18,636.01,T24 M1 Q1,local/audio/t36/M1.mp3
+36,M1,3,BR,636.89,640.99,T12 M1 Q8,local/audio/t36/M1.mp3
+36,M1,4,BR,641.68,647.41,,local/audio/t36/M1.mp3
+36,M1,5,BR,648.53,655.32,T13 M1 Q1,local/audio/t36/M1.mp3
+36,M1,6,BR,655.94,663.89,T30 M1 Q11,local/audio/t36/M1.mp3
+36,M1,7,BR,664.79,668.97,T8 M1 Q5,local/audio/t36/M1.mp3
+36,M1,8,BR,669.65,674.21,,local/audio/t36/M1.mp3
+36,M1,9,BR,675.09,680.95,,local/audio/t36/M1.mp3
+36,M1,10,BR,681.82,685.14,,local/audio/t36/M1.mp3
+36,M1,11,BR,685.74,688.57,T14 M1 Q5,local/audio/t36/M1.mp3
+36,M1,12,BR,689.53,693.89,,local/audio/t36/M1.mp3
+36,M1,13,CON,760.17,792.92,,local/audio/t36/M1.mp3
+36,M1,14,CON,760.17,792.92,,local/audio/t36/M1.mp3
+36,M1,15,CON,793.6,805.29,,local/audio/t36/M1.mp3
+36,M1,16,CON,793.6,805.29,,local/audio/t36/M1.mp3
+36,M1,17,CON,805.77,808.97,,local/audio/t36/M1.mp3
+36,M1,18,CON,805.77,808.97,,local/audio/t36/M1.mp3
+36,M1,19,ANN,809.45,820.19,,local/audio/t36/M1.mp3
+36,M1,20,ANN,809.45,820.19,,local/audio/t36/M1.mp3
+36,M1,21,ANN,820.68,831.45,,local/audio/t36/M1.mp3
+36,M1,22,ANN,820.68,831.45,,local/audio/t36/M1.mp3
+36,M1,23,ANN,832.14,843.06,,local/audio/t36/M1.mp3
+36,M1,24,ANN,832.14,843.06,,local/audio/t36/M1.mp3
+36,M1,25,Talk,843.66,852.6,,local/audio/t36/M1.mp3
+36,M1,26,Talk,843.66,852.6,,local/audio/t36/M1.mp3
+36,M1,27,Talk,843.66,852.6,,local/audio/t36/M1.mp3
+36,M1,28,Talk,843.66,852.6,,local/audio/t36/M1.mp3
+36,M1,29,Talk,853.14,879.78,,local/audio/t36/M1.mp3
+36,M1,30,Talk,853.14,879.78,,local/audio/t36/M1.mp3
+36,M1,31,Talk,853.14,879.78,,local/audio/t36/M1.mp3
+36,M1,32,Talk,853.14,879.78,,local/audio/t36/M1.mp3
+36,M2,1,BR,55.57,58.35,,local/audio/t36/M2.mp3
+36,M2,2,BR,59.3,64.71,,local/audio/t36/M2.mp3
+36,M2,3,BR,65.59,68.05,T27 M2 Q3,local/audio/t36/M2.mp3
+36,M2,4,CON,78.82,119.29,,local/audio/t36/M2.mp3
+36,M2,5,CON,78.82,119.29,,local/audio/t36/M2.mp3
+36,M2,6,CON,121.26,152.12,,local/audio/t36/M2.mp3
+36,M2,7,CON,121.26,152.12,,local/audio/t36/M2.mp3
+36,M2,8,Talk,185.51,271.39,,local/audio/t36/M2.mp3
+36,M2,9,Talk,185.51,271.39,,local/audio/t36/M2.mp3
+36,M2,10,Talk,185.51,271.39,,local/audio/t36/M2.mp3
+36,M2,11,Talk,185.51,271.39,,local/audio/t36/M2.mp3
+36,M2,12,Talk,337.44,427.11,T8 M2 Q8,local/audio/t36/M2.mp3
+36,M2,13,Talk,337.44,427.11,T8 M2 Q9,local/audio/t36/M2.mp3
+36,M2,14,Talk,337.44,427.11,T8 M2 Q10,local/audio/t36/M2.mp3
+36,M2,15,Talk,337.44,427.11,T8 M2 Q11,local/audio/t36/M2.mp3

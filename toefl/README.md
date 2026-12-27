@@ -12,7 +12,7 @@
 
 **新版评分与题型**　[教师问答](ETS-2026/teacher-faq.pdf)介绍考试流程和题型变化。[评分指南](ETS-2026/scoring-guide.pdf)第 4 页说明各题型怎样计分，第 6 页介绍成绩单。要查新旧分数和 CEFR 等级，可看 [2026 年 4 月研究报告的表 6 和表 7](ETS-2026/scale.pdf#page=14)，与 IELTS 的比较见[附表 B1](ETS-2026/scale.pdf#page=24)。
 
-[ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。7 份练习卷此前已与 ETS 官网文件核对 SHA256。
+[ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。2026 年 12 月 27 日核对了该页的 17 份 PDF，含这 7 份练习卷，SHA256 均与本库文件一致。
 
 | 试卷 PDF | 配套音视频 | 阅读答案页 | 听力答案页 | 写作答案页 |
 | --- | --- | --- | --- | --- |
@@ -86,6 +86,8 @@
 
 ### TOEFL 历年回忆题
 
+**2026 年 12 月 26 日**　[四科回忆与自测](by-date/2026-12-26.md)汇总多个题组，含阅读与听力各 4 道自测、[7 个邮件任务](by-date/2026-12-26.md#邮件)、[6 个讨论话题](by-date/2026-12-26.md#学术讨论)、[6 个复述场景](by-date/2026-12-26.md#复述)和[6 组面试](by-date/2026-12-26.md#面试)。原站注明下午场的条目已单独标记。本机另存话题摘录 `toefl/by-date/local/2026-12-26.txt`。
+
 **2026 年学术讨论**　[6 月至 7 月的 32 题](by-date/discussion-2026.md)按「托你的福」9 个日期的[回忆记录](by-date/discussion-2026-sources.csv)改写，每题附两种立场和可展开的构思提示。同日邮件可交叉练习。本机另存话题摘录 `toefl/by-date/local/discussion-2026.txt`。
 
 **2026 年四科回忆**　[八篇回顾与自测](by-date/topics.md)覆盖 1、2、5、9、10、11、12 月，每篇附两道面试题与一个邮件任务。新增[5 月 24 日](by-date/topics.md#d-1639618)和[5 月 30 日](by-date/topics.md#d-1640442)两篇。后者标题与结尾日期冲突，5 月 30 日与 12 月 5 日的实际场次待确认。
@@ -96,9 +98,9 @@
 
 [2026 年 12 月 20 日上午场](recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。读听内容另见上方「托你的福」整理稿。[2025 学术讨论](by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](by-date/discussion-sources.csv)回查。
 
-[按 241 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
+[按 242 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
 
-日期索引整合下列单日回顾和 [386 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
+日期索引整合下列单日回顾和 [389 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
 
 **97 份离线回顾**　其中 96 份从 [新东方](https://toefl.xdf.cn/202301/12753698.html) 的 231 篇网页和 [TestDaily 在去模考发布的 31 篇回顾](https://qumokao.com/article/toefl-105135) 提取正文，另有 1 份按 [TestDaily 12 月 20 日考后回顾](https://www.testdaily.cn/105157/)改写。每份附原文链接，[来源表](recalls/sources.csv) 保留网页标题及校验值。部分阅读、听力资料只有话题摘要，文中未包含原网页图片。2025 年 6 月 14 日和 2026 年 8 月 19 日两篇的题名与正文日期有冲突，已标注。
 
@@ -240,6 +242,10 @@
 </details>
 
 ### TOEFL 专项练习
+
+**听力分套练习**　[按套号和讲座话题选题](listening-36/README.md) · [题号、音频时间和重题位置](listening-36/questions.csv)。Bella 2026 年 12 月版共 35 套双模块练习，另有第 18 套的第二模块。1,657 条记录按文字稿、题干及原顺序选项去重后为 1,457 组。题文与 71 个音频已下载到本机，打开 `toefl/listening-36/local/index.html` 即可练习。原题年份与转载许可待确认，GitHub 提供[下载说明及文件校验](listening-36/README.md#文件来源)。
+
+**SentenceLab 组句**　[300 题分级目录](sentencelab/README.md) · [下载离线自测页](sentencelab/practice.html)。2026 年 12 月版共 32 个语法专题，按提示排列词块，核对参考句与英文解析。直接阅读可选 [A2 · 45 题](sentencelab/a2.md)、[B1 · 105 题](sentencelab/b1.md)、[B2 · 120 题](sentencelab/b2.md)或 [C1 · 30 题](sentencelab/c1.md)。[上游许可](sentencelab/LICENSE)
 
 **2026 年写作练习**　[组句 5 题](writing-lab/README.md#组句)附答案与语法提示，另有[邮件 4 题](writing-lab/README.md#邮件)和[学术讨论 4 题](writing-lab/README.md#学术讨论)。题目为 TOEFL Writing Lab 原创模拟。
 

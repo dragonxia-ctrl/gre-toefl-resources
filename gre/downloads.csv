@@ -280,3 +280,9 @@ guha/quant.md,52180,4d975386558f1efa5ce2b5ce1bdf62f1dedebb0e5fc76ff1262b64bdfcf8
 guha/verbal.md,80630,c12db3d7a063fd9ebad701a294fdcf309be912d359046c74287789eb0fef86da,模拟题分科整理,guha/general/data.js,
 kmf/single-sources.csv,11479,ccd7639c9d55d16ef46c28dc6f071e02854b88d117d039da9cb1a7717e05100e,单空题月份与网页校验,各行原网页,
 kmf/single.md,24736,454360f392852d078a43e5e26ae64e47d859c887111cd6db2b25afc4fa5c4fa8,单空回忆词练习,kmf/single-sources.csv,
+kmf/quant-extra-sources.csv,5531,6917daad2fc34a760b01acd67be2180fc850fd1402521cd6a922ff1555114633,数学题源月份与原页校验,各行原网页,
+kmf/quant-extra.md,11642,631bf9520d55d8754eb6c95fdea283a320af47ba0e02bcf45937265d3ecdb096,数学机经改写与解法,kmf/quant-extra-sources.csv,
+trainer/LICENSE,1073,aca4e2f162f50cd5fce6ca8b25090a6db384f8964fba7ac138df634825b0b896,上游原件,https://github.com/ethan-puyaubreau/gre-trainer/blob/4e7c937c3baeef9a05c49b80764d9aec149d1e89/LICENSE,be2902239e0aed331ac342c66727eecb97c9ba62
+trainer/NOTICES.txt,13522,88b2f0c4409b9949e027106bd87802646e70d9e0876fa3fa7930fa6fb3f322a9,依赖与字体许可,https://github.com/ethan-puyaubreau/gre-trainer/tree/4e7c937c3baeef9a05c49b80764d9aec149d1e89/package-lock.json,
+trainer/README.md,4858,b4567aff4aa7d47f7367d9828951b904ff9848d812d78fd53b0c8fe9a92e46a1,数学考点与模板索引,https://github.com/ethan-puyaubreau/gre-trainer/tree/4e7c937c3baeef9a05c49b80764d9aec149d1e89/src/content,
+trainer/practice.html,4569136,d7a89f209484287ddee364cc254813d8135ca9b934dd77ccde7d8573eaa6c8d2,离线版，内嵌依赖、字体及许可,https://github.com/ethan-puyaubreau/gre-trainer/tree/4e7c937c3baeef9a05c49b80764d9aec149d1e89,
