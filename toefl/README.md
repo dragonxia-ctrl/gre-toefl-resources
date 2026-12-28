@@ -12,7 +12,7 @@
 
 **新版评分与题型**　[教师问答](ETS-2026/teacher-faq.pdf)介绍考试流程和题型变化。[评分指南](ETS-2026/scoring-guide.pdf)第 4 页说明各题型怎样计分，第 6 页介绍成绩单。要查新旧分数和 CEFR 等级，可看 [2026 年 4 月研究报告的表 6 和表 7](ETS-2026/scale.pdf#page=14)，与 IELTS 的比较见[附表 B1](ETS-2026/scale.pdf#page=24)。
 
-[ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。2026 年 12 月 27 日核对了该页的 17 份 PDF，含这 7 份练习卷，SHA256 均与本库文件一致。
+[ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。2026 年 12 月 28 日核对了该页的 17 份 PDF，含这 7 份练习卷，SHA256 均与本库文件一致。
 
 | 试卷 PDF | 配套音视频 | 阅读答案页 | 听力答案页 | 写作答案页 |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,8 @@
 原卷来自 [thomasguo42](https://github.com/thomasguo42/TOEFL)，媒体来自 [aayushapache-oss](https://github.com/aayushapache-oss/toefl)，评分标准来自 [TST Prep](https://github.com/TSTPrep/toefl-2026)。
 
 ### TOEFL 社区模拟题
+
+**Study Suite 四科题库**　[计时版与使用说明](study-suite/README.md) · [下载单文件练习页](study-suite/mock.html)。2026 年 12 月版按题型抽练，听力与复述可用本机英语合成语音，点 Transcript 查看文字稿。完整题库另有 [阅读 24 篇 59 题](study-suite/reading.md)、[听力 46 题](study-suite/listening.md)、[组句 25 题、邮件和讨论各 8 题](study-suite/writing.md)及[复述 30 句、面试 32 问与口语表达](study-suite/speaking.md)。
 
 **TOEFL Prep Studio 四科练习**　阅读和听力做完第一阶段后，可自选基础或进阶。每套另含组句 3 题、邮件和讨论各 1 题、复述 7 句和面试 4 问。题量与正式考试有差异，听力和复述提供文字稿。选择题可展开查看英文解析。
 
@@ -86,7 +88,9 @@
 
 ### TOEFL 历年回忆题
 
-**2026 年 12 月 26 日**　[四科回忆与自测](by-date/2026-12-26.md)汇总多个题组，含阅读与听力各 4 道自测、[7 个邮件任务](by-date/2026-12-26.md#邮件)、[6 个讨论话题](by-date/2026-12-26.md#学术讨论)、[6 个复述场景](by-date/2026-12-26.md#复述)和[6 组面试](by-date/2026-12-26.md#面试)。原站注明下午场的条目已单独标记。本机另存话题摘录 `toefl/by-date/local/2026-12-26.txt`。
+**2026 年 9 月 23 日**　[四科话题与自测](by-date/2026-09-23.md)合并国际教育联盟的两篇回顾。可练 8 道读听自测、6 个邮件任务、6 个学术讨论话题和 6 组面试。另有[2025 年 7 月旧版综合口语与 2026 年 9 至 12 月五场读听补充](by-date/supplement.md)。[来源与日期](by-date/sources.csv)
+
+**2026 年 12 月 26 日**　[四科回忆与自测](by-date/2026-12-26.md)对照托你的福与 TestDaily 的回顾，含阅读与听力各 4 道自测、[8 个邮件任务](by-date/2026-12-26.md#邮件)、[7 个讨论话题](by-date/2026-12-26.md#学术讨论)、[8 个复述场景](by-date/2026-12-26.md#复述)和[7 组面试](by-date/2026-12-26.md#面试)。考古补词的上下午场次待确认。本机另存话题摘录 `toefl/by-date/local/2026-12-26.txt` 和 `toefl/by-date/local/supplement/`。
 
 **2026 年学术讨论**　[6 月至 7 月的 32 题](by-date/discussion-2026.md)按「托你的福」9 个日期的[回忆记录](by-date/discussion-2026-sources.csv)改写，每题附两种立场和可展开的构思提示。同日邮件可交叉练习。本机另存话题摘录 `toefl/by-date/local/discussion-2026.txt`。
 
@@ -98,7 +102,7 @@
 
 [2026 年 12 月 20 日上午场](recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。读听内容另见上方「托你的福」整理稿。[2025 学术讨论](by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](by-date/discussion-sources.csv)回查。
 
-[按 242 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
+[按 243 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
 
 日期索引整合下列单日回顾和 [389 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
 
@@ -242,6 +246,10 @@
 </details>
 
 ### TOEFL 专项练习
+
+**阅读补词**　[按 50 组篇名选题](reading-50/README.md) · [同文与空号校验](reading-50/index.csv)。2026 年 12 月版有 150 条记录，按带空段落去重为 149 篇，9 篇存在答案长度与空格不符的情况。本机打开 `toefl/reading-50/local/index.html` 可练习，GitHub 提供上游下载链接。实考来源与转载许可待确认。
+
+**2026 版打印资料**　[TST Prep 复述与面试各 5 组、写作 40 题](print-2026/README.md#tst-prep-口语与写作) · [口语题目与示范等 85 个 MP3](print-2026/audio.csv) · [LingoLeap 阅读 41 篇 237 题、邮件与面试示范、写作评分与中文指南](print-2026/README.md#lingoleap-阅读与评分)。6 份 PDF 和录音原件已下载到本机，转载许可待确认。[原站 PDF 与校验](print-2026/files.csv)
 
 **听力分套练习**　[按套号和讲座话题选题](listening-36/README.md) · [题号、音频时间和重题位置](listening-36/questions.csv)。Bella 2026 年 12 月版共 35 套双模块练习，另有第 18 套的第二模块。1,657 条记录按文字稿、题干及原顺序选项去重后为 1,457 组。题文与 71 个音频已下载到本机，打开 `toefl/listening-36/local/index.html` 即可练习。原题年份与转载许可待确认，GitHub 提供[下载说明及文件校验](listening-36/README.md#文件来源)。
 

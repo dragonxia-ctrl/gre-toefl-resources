@@ -1,0 +1,27 @@
+﻿编号,考点,题号,机构标注月份,原网页,网页 SHA256,原站参考答案,题图,题图 SHA256
+01,三空填空,109043,2025-01 / 2025-04 / 2025-06 / 2025-09 / 2025-11 / 2026-03,https://gre.kmf.com/explain/question/c2c4zj-0.html?isFav=0,1eaf370e1f6817356c199c3e2f74b92c87832a44554490e6abdc4d6446e89bbe,contrarian / preferred to / experimental,,
+02,句子等价,41456,2025-01 / 2026-03,https://gre.kmf.com/explain/index/58vzkk,da7d05099ddf82c0109612f8a728aebb76e44a64c03308d59a99d4f86e7b8c6d,"A,B",,
+03,例子的作用,108562,2025-03 / 2025-10 / 2025-11 / 2026-01 / 2026-12,https://gre.kmf.com/explain/question/92brmj-0.html?isFav=0,7f698391ecff3c1f4d7935c20bf1379cb4ca779307c21e9b895ddd6277cf8a5d,A,,
+04,有限推断,106972,2025-08 / 2025-09 / 2026-01 / 2026-02,https://gre.kmf.com/explain/index?qid=106972,a8abb0d226ad262e2b9f67bc3e371ead20424d75edf47387e6cef31e68685b39,A,,
+05,递推数列,97538,2025-11 / 2026-01,https://gre.kmf.com/explain/question/a239ej-0.html?isFav=0,9a91d378f491534c3552af59ea78a77525f07dda08aea62ac8c5f51dcc47d5c7,"A,C,E",,
+06,正负判断,109208,2025-04 / 2025-06 / 2025-08 / 2026-03 / 2026-05,https://gre.kmf.com/explain/question/12c9kj-0.html?isFav=0,bab69328bde510f318ab60d5ad855f0f27ad4e1831d860fbfb261f16ad819f13,A,,
+07,整除,84720,2025-01 / 2026-01,https://gre.kmf.com/explain/question/a1tdcj-0.html,8e8de52ee5061738a5b192daf30eaaed743d067c1225ae6f84143d5df95b1388,B,,
+08,质数幂的最小乘积,93319,2026-01 / 2026-02,https://gre.kmf.com/explain/question/a2007j-0.html,6f885dcd134a08b007e9fa6a372612a5b436ae2f91973a999b00745f101ba0ec,360,,
+09,不同整数的最小乘积,98620,2025-03 / 2025-07 / 2026-02 / 2026-03,https://gre.kmf.com/explain/index?cid=233981&qid=7243gj,2540fc53dac35c2d7c86ec8bc2bf56a647a9ae7ec535ece7d17493a5f9a47e6d,D,,
+10,负指数,96671,2025-09 / 2026-04,https://gre.kmf.com/explain/question/f22lbj-0.html,645c137580efd8107532f4bd1439dcc41a9f44df06a730c20b65e83070ee758c,"A,B,C",,
+11,连续整数的奇偶性,95460,2025-06,https://gre.kmf.com/explain/question/f21noj-0.html,16539f03185d73b5c6f9f959a624f8e76c6df0f97e295be8e9cce0eae37cceb0,A,,
+12,固定元素的子集,85273,2025-08 / 2026-03,https://gre.kmf.com/explain/question/21tspj-0.html,8b5e1f0e3827a37d6cc5ee674ba0d478858306a725688a10820d536a50c4841f,C,,
+13,交集范围,108792,2025-01 / 2025-03 / 2025-06 / 2025-12 / 2026-09,https://gre.kmf.com/explain/question/a2by0j-0.html?isFav=0,8b96f8425d247505deb646561c0ce5d384b5780a7f3ee2b1982d1cc0a3cb746a,"B,C",,
+14,两项都不选,112887,2025-08 / 2025-10,https://gre.kmf.com/explain/question/e2f3rj-0.html?isFav=0,45f2ed6970bd1d459de2dece803b4d8f37acbc8b84222742c4596edd7261ba1b,"C,D,E",,
+15,事件概率的可行范围,107784,2025-02 / 2025-03 / 2025-05 / 2025-10 / 2026-04 / 2026-11,https://gre.kmf.com/explain/question/d2b60j-0.html?isFav=0,12c129b396501252bcaf4483cd5ab5eec33c745811a713eb0195294de91e791c,"C,D,E",,
+16,独立试验,101503,2026-10,https://gre.kmf.com/explain/question/726bjj-0.html,8c7b0ed8bd6101a06b01c4f36586d1c91dc25f19af63cd6a382c45dc242ef7cc,B,,
+17,频数加权,96229,2025-02 / 2026-11,https://gre.kmf.com/explain/question/92291j-0.html,e25f84d428c94f136e0d0dd2d450c771a5f3f0f0f7795e86d77bb010684d5479,C,https://img.kmf.com/kaomanfen/img/gre/eec5037e8a209f88176b7f79c76ccabd.png,fb2295fe8d3186d619502f4a1148c1e4950449ca3e700135a5cc55e91b0ee8ca
+18,表格中的分母,107797,2025-02 / 2026-10,https://gre.kmf.com/explain/question/22b6dj-0.html?isFav=0,759efd8da9746e97ff88dba42f8f0b04240549601ff70c84ceee66b98361ad2c,D,https://img.kmf.com/kaomanfen/img/gre/8e26cafa68ba04102b3c32f5fc48d7e6.png,ea2833ace21bb3e3a7d6fea36725965eeffa012e077686d7e6f9acc8e0d3416b
+19,重叠百分比,100122,2025-05 / 2025-09 / 2026-03,https://gre.kmf.com/explain/question/b2596j-0.html,f822faa01562072eeb03356b3dc0425293c3b0e8e2f648e5aa7e2a4e497d8879,D,https://img.kmf.com/kaomanfen/img/gre/d2fa24fe9ec278a4c469ff360a762ffb.png,67a2b9df444c414ad92c4b7ccc4d331cbf875bffd22fb3381a0c4abab7448f80
+20,标准差最小,98920,2025-05 / 2025-07 / 2025-08 / 2026-04,https://gre.kmf.com/explain/question/924bsj-0.html,ddb43edf2e993c0fde322ae1034822a96154be13b6df6d0bf15e72d60e507ca4,D,,
+21,平行直线,83000,2026-03,https://gre.kmf.com/explain/index/21s1kj,47e9a1147192fd34d2c8394083af31e432dd8b6ef8aeaafe53e1f67bcbaa96ea,"A,C",,
+22,单位换算,85574,2025-12 / 2026-04 / 2026-11,https://gre.kmf.com/explain/question/e1u12j-0.html,70ca6c30a0df8c6a712079a864fa5a786330a03b3e35dd0cbb379eb0ceffe083,B,,
+23,确定长方体表面积,112838,2025-08 / 2026-03 / 2026-07 / 2026-10,https://gre.kmf.com/explain/question/02f2ej-0.html?isFav=0,e08e2aabb6edbb495f08669f52544a913a429ad05749acc6522da8909b7fc4b1,A,,
+24,两条曲线的交点,110220,2025-04 / 2025-05 / 2025-08 / 2025-10,https://gre.kmf.com/explain/question/72d1oj-0.html?isFav=0,2c55b90c508f3b644cf530cef7715995d22f12391631dd172ab98c3daccd4e21,"A,B,C",,
+25,对角线与面积上界,110146,2025-03 / 2025-05 / 2025-07,https://gre.kmf.com/explain/question/d2czmj-0.html?isFav=0,a6e2b6f30fc95dcf38953235b0b57f200a02370303323b2e93734ac3be258118,B,,
+26,矩形与内外圆,87702,2025-01 / 2025-08,https://gre.kmf.com/explain/question/a1vo6j-0.html,412802e74d3e694eaf1b9b74842ed4aaf1734861842825b9eb9a01c35d81b002,E,https://img.kmf.com/kaomanfen/img/gre/4bb30dd69cc70db4f2e6b86d1933a5e2.png,c64b2a100ef1825479c8876e6537b0358d5afb8adc93725cceee0d894fcecc0d

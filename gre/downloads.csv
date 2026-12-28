@@ -193,8 +193,8 @@ study-suite/se.json,16684,d25f54fb853242a248add85275ddc273e57086078d0f8165e37a3f
 study-suite/se.md,19272,9b4da427a91033c5205c6acc2d9823d62a89e60300e7a441e4589b550cf3494f,社区练习整理,study-suite/se.json,
 study-suite/tc.json,20155,6cf564ef7e1bcd93ddd67d22a142430830d81eca989dc6d3c507106d0e239b48,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/tc.json,2d66f20d612b3c8bd4fc0f1e0a43e3954c194cd5
 study-suite/tc.md,24370,ac65707b2771905ec9b7373df6e44cd62561cba5a799ee98ec8f94ea1fe104a8,社区练习整理,study-suite/tc.json,
-print-2026/files.csv,7531,50eca596b4d4ae6bddd89b073654faa0eb9a00726d41ab17fe16dae172aaa65e,本地 PDF 校验清单,各行原站链接,
-print-2026/README.md,9487,a6665d834f6b8a514a2c88c6a1f962d1f655bb9e02169065bed658194acc1ad4,原站下载索引,print-2026/files.csv,
+print-2026/files.csv,7690,a23bd2fd98cf8ee8405f4d28f32b5e0b8eea872aee6f48842806a663d9adf6e0,本地 PDF 校验清单,各行原站链接,
+print-2026/README.md,9984,754362292248e85d033d14a04744b75e4eae96e07c111d5d2c2cf2e2089d133d,原站下载索引,print-2026/files.csv,
 kmf/blanks-sources.csv,7710,83eb84d739dcb7f22abf47d6fd917f9803027b32afeb6e67a826cd7a620c50dc,网页校验表,各行原网页,
 kmf/blanks.md,27206,2e3125bcd7cba92b07dce2eeb507e59d5aa3de308b2419fd235799456b44acd5,机构回忆改写与练习,kmf/blanks-sources.csv,
 centre/LICENSE,1071,a0237918426238d7d69f89aae82b9c90bc8837cf0ba45428168d4009d95cf89a,上游原件,https://github.com/prans-code/gre-practice-centre/blob/60952229ca5418102872c60867578437a4a0c1c1/LICENSE,53d56ad34d82b9aa56d12aedd370bba98477bf8d
@@ -286,3 +286,11 @@ trainer/LICENSE,1073,aca4e2f162f50cd5fce6ca8b25090a6db384f8964fba7ac138df634825b
 trainer/NOTICES.txt,13522,88b2f0c4409b9949e027106bd87802646e70d9e0876fa3fa7930fa6fb3f322a9,依赖与字体许可,https://github.com/ethan-puyaubreau/gre-trainer/tree/4e7c937c3baeef9a05c49b80764d9aec149d1e89/package-lock.json,
 trainer/README.md,4858,b4567aff4aa7d47f7367d9828951b904ff9848d812d78fd53b0c8fe9a92e46a1,数学考点与模板索引,https://github.com/ethan-puyaubreau/gre-trainer/tree/4e7c937c3baeef9a05c49b80764d9aec149d1e89/src/content,
 trainer/practice.html,4569136,d7a89f209484287ddee364cc254813d8135ca9b934dd77ccde7d8573eaa6c8d2,离线版，内嵌依赖、字体及许可,https://github.com/ethan-puyaubreau/gre-trainer/tree/4e7c937c3baeef9a05c49b80764d9aec149d1e89,
+study-suite/mock.html,262844,beb31e26acf2cd83f38681b362883bc432a517ebc1fa32883e957d3f8e52f968,单文件计时练习与错题复习,https://github.com/Apurba94/gre-mock-test/tree/e4a4bc7fcd15847d2934f37caa11546f5f17e5d7,
+kmf/mixed-sources.csv,5363,19433a4a3ee585fafa212690b533cb8cbb4f465c7dd3ab2009ce27f3b3e63e92,混合练习逐题标注与校验,各行原网页,
+kmf/mixed.md,13714,9234f5bb49569e01ea03ad7760a1525aebf4fe472c6c530753489841733966c2,机经语文与数学改写及解法,kmf/mixed-sources.csv,
+pilot/LICENSE,1079,61edad56b17eb0fdcd6721e7151e4790e57f2aeb201eba69f939bea488803f22,上游原件,https://github.com/368172150-lang/GRE-PIOLT/blob/a0e3172b26aa20b14c47b20353d3e32a5732b0b7/LICENSE,0a5319a0ed1d9f124c60cb604f92afa702dd6f76
+pilot/questions.json,73699,0ce604696f685e43db9fad958ef0f2a4c0102c029ebeff6ac6ac4fa3a0af6674,上游原件,https://github.com/368172150-lang/GRE-PIOLT/blob/a0e3172b26aa20b14c47b20353d3e32a5732b0b7/src/data/questions.json,3d80bcaebb2dc45471a7f228dd1c2725551905f8
+pilot/writing.json,2157,48912580011ad1c8e3e27b31178841cd54b40c550d94072b87f39f76d0233a86,上游原件,https://github.com/368172150-lang/GRE-PIOLT/blob/a0e3172b26aa20b14c47b20353d3e32a5732b0b7/src/data/writing.json,0077847a0ad04bff49d6507896a983a1422c4068
+pilot/vocabulary.json,13816,f7ef82053c5d3269ada0f7d59419775438b220f42b05647c8f02ced3df30ee1a,上游原件,https://github.com/368172150-lang/GRE-PIOLT/blob/a0e3172b26aa20b14c47b20353d3e32a5732b0b7/src/data/vocabulary.json,59a4ddb87baf2a1f9ba2585aefb25729ff293c48
+pilot/README.md,27592,da890d9e4cecbb53fe8391fa206ed1e65b76d15dd9a429badb995fa9dddd50d1,双语自测、写作与词汇,pilot/questions.json · pilot/writing.json · pilot/vocabulary.json,

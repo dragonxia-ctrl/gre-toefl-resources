@@ -34,6 +34,8 @@
 
 ### GRE 历年回忆题
 
+**语文与数学混合练习**　[语文 4 题](kmf/mixed.md#语文)含三空填空、句子等价和两道短阅读。[数学 22 题](kmf/mixed.md#整数与代数)可按[集合与概率](kmf/mixed.md#集合与概率)、[数据分析](kmf/mixed.md#数据分析)和[几何](kmf/mixed.md#几何)选练。每题有中文解法。[考满分的题号、月份和原站答案](kmf/mixed-sources.csv)覆盖 2025 年 1 月至 2026 年 12 月。改写题请按练习页答案核对，原页摘录和 4 张题图仅存本机 `gre/kmf/local/mixed/`。
+
 **数学机经加练**　[24 题与中文解法](kmf/quant-extra.md)取材于考满分 2025 年 1 月至 2026 年 12 月的标注，分为[整数与代数](kmf/quant-extra.md#整数与代数)、[比较与统计](kmf/quant-extra.md#比较与统计)、[计数与概率](kmf/quant-extra.md#计数与概率)和[几何](kmf/quant-extra.md#平面与立体几何)。练习按考点改写，数值与问法有变化。[来源表](kmf/quant-extra-sources.csv)中的答案对应原页。原题摘录与 3 张题图仅存本机 `gre/kmf/local/quant-extra/`。
 
 **2025 至 2026 年单空填空**　[53 道五选一](kmf/single.md)按最近标注月份排列，附中文线索和可展开的答案。[逐题来源](kmf/single-sources.csv)列出机经月份、参考词和原页。练习重新编写了题干与干扰项，选项字母与原站不同。其中 36 道来源题可在已有社区题库中找到相近题干，另 17 道在这两库未匹配，原页摘录存放在本机 `gre/kmf/local/single.md`。
@@ -135,6 +137,10 @@
 
 ### GRE 专项练习
 
+**GRE Pilot 双语自测**　[语文 12 题](pilot/README.md#语文) · [数学 16 题](pilot/README.md#数学) · [Issue 4 题与构思](pilot/README.md#issue) · [24 张词汇卡](pilot/README.md#词汇卡)。2026 年 11 月版，适合按题型入门，客观题可展开看中英文解析。[原始数据与来源](pilot/README.md)
+
+**Study Suite 计时模考**　下载 [GRE Mock Test](study-suite/mock.html) 后用浏览器打开。先在 Essay 写 30 分钟，再到 Sections 做语文和数学各两节。每科首节 12 题，答对至少 8 题时第二节抽取较难的 15 题。到 Mistakes 复习错题。数学由程序生成，语文和写作复用下方已有的 Study Suite 题库，抽题可能重复。计时页改编自 [Apurba94 2026 年 12 月版](https://github.com/Apurba94/gre-mock-test/tree/e4a4bc7fcd15847d2934f37caa11546f5f17e5d7)，成绩保存在本机浏览器，原始答对数仅供自测。[MIT 许可](study-suite/LICENSE)
+
 **GRE Quant Trainer**　[按 48 个考点选题](trainer/README.md) · [下载离线练习页](trainer/practice.html)。2026 年 10 月版覆盖算术、代数、几何和数据分析，405 个模板可生成不同数值或条件的模拟题。打开 HTML 后选 **Strategies** 看例题与策略，选 **Section test** 做 12 题和 15 题两节计时练习。进度保存在浏览器。[上游许可](trainer/LICENSE)
 
 **Guha 2026 年 12 月模拟题**　[语文 100 题](guha/verbal.md) · [数学 100 题](guha/quant.md) · [Issue 5 题与提纲](guha/issue.md)。另有[物理专项 469 题](guha/README.md#physics-subject-test)，按九个主题分册。均可展开核对答案或思路。[题库来源与许可](guha/README.md)
@@ -149,7 +155,7 @@
 
 **ETS 数学复习**　[数学复习与样题页码](print-2026/README.md#ets-数学复习与样题) · [本机 PDF 校验表](print-2026/files.csv)
 
-**纸面练习**　[Quant Daily 数学 30 题](print-2026/quant-daily.pdf)按六个专题分组，[第 15 页起有解法](print-2026/quant-daily.pdf#page=15)。[可打印资料](print-2026/README.md)另列 MiM-Essay、TestPrepCake 和 Test Ninjas 的四套综合卷、各科练习、PrepDrills 数学公式及 ETS 数学复习册、语文和数学样题、解题策略、计算器与成绩使用指南等。这 33 份 PDF 仅下载到本机，见[原站直链及校验清单](print-2026/files.csv)。
+**纸面练习**　[Quant Daily 数学 30 题](print-2026/quant-daily.pdf)按六个专题分组，[第 15 页起有解法](print-2026/quant-daily.pdf#page=15)。[可打印资料](print-2026/README.md)另列 MiM-Essay、TestPrepCake 和 Test Ninjas 的四套综合卷、各科练习、PrepDrills 数学公式及 ETS 数学复习册、语文和数学样题、解题策略、计算器与成绩使用指南等。另有 [Examundo 中英数学 38 题](print-2026/README.md#examundo-中英数学)，含中文解法与术语表。这 34 份 PDF 仅下载到本机，见[原站直链及校验清单](print-2026/files.csv)。
 
 **离线练习**　[填空 45 题](study-suite/tc.md) · [句子等价 45 题](study-suite/se.md) · [阅读 12 篇 27 题](study-suite/gre_reading.md) · [逻辑 24 题](study-suite/arguments.md) · [数学公式 52 张](study-suite/formulas.md) · [Issue 40 题及同题三篇范文](study-suite/issue.md)。取自 [Apurba94 的 2026 年 12 月版](https://github.com/Apurba94/gre-toefl-study-suite/tree/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content)，保留 [MIT 许可](study-suite/LICENSE)和原始数据。语文题已重新排列选项，可逐题展开查看参考答案及英文解析。
 

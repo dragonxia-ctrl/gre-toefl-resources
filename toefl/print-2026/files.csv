@@ -1,3 +1,9 @@
 ﻿本地路径,来源,资料,页数,字节,SHA256,原站 PDF
 local/prepdrills.pdf,PrepDrills,四科练习卷 1,24,155898,b162dd1c1161bfd853d69aca681d2d604ef1f86a1f829bffa14b9d0f2f49e809,https://prepdrills.com/pdfs/toefl-ibt-practice-test-1-2026.pdf
 local/blueprint.pdf,ETS,2026 版考试蓝图与规格,18,517367,72196bd328b2e2eb7e08ee031382fa174b1b80ca23b3073b9bd8743c6f39289f,https://www.ets.org/pdfs/toefl/toefl-ibt-test-specifications-2026.pdf
+local/ll-guide.pdf,LingoLeap,新题型与评分规则,11,2564332,35c1f2d1ed61173727ada56672ac6ba7fbc79b391f6e0297ffa342c3346bc315,https://lingoleap.ai/downloads/2026-toefl-guide.pdf
+local/ll-test.pdf,LingoLeap,阅读样题及邮件和面试示范,4,598293,f43a2e35b9d57713690146354726925f31e60df4936d28b201f2849977c8cbde,https://lingoleap.ai/downloads/2026-toefl-practice-test.pdf
+local/ll-read.pdf,LingoLeap,阅读 41 篇,53,510955,48da6be634039bbb9159b39e1d5f0c3e76515de2b45dc124269fbe11961d85c5,https://lingoleap.ai/downloads/toefl-2026-reading-practice.pdf
+local/ll-write.pdf,LingoLeap,邮件与学术讨论评分说明,3,82561,52b61689ab18f570d63e2e612e4fbe61644ff3e92ed78db5eea605ef64a5e8db,https://lingoleap.ai/downloads/toefl-writing-rubric-2026.pdf
+local/tst-writing.pdf,TST Prep,组句、邮件与讨论 40 题,30,6352485,0fd4141edbfc6dfe1ffdd1b3339105dfbce5d054c58c155c219035fc4c035b24,https://media.tstprep.com/freebies/2026/toefl-writing-100-questions-freebie-2026.pdf
+local/tst-speaking.pdf,TST Prep,复述与面试各 5 组,26,13487856,0f055824653cee093088d7a7fef62ce2e84fdfc35801d39f22b7c1c1d96f0009,https://media.tstprep.com/freebies/2026/toefl-speaking-questions-freebie-2026.pdf

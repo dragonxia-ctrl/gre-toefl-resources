@@ -1,0 +1,3990 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!--
+MIT License
+
+Copyright (c) 2026 Apurba94
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Adapted from https://github.com/Apurba94/toefl-mock-test/tree/e69e5380c2055649a910f3b5e83de78cca4d240f
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOEFL Mock Test</title>
+<meta name="description" content="A practice test across all four skills, with the new task types, timed.">
+<link rel="icon" href="data:,">
+<style>
+/* Shared look for the GRE and TOEFL Study Suite. Light and dark themes, phone to desktop. */
+:root {
+  --bg: #f6f7fb; --panel: #ffffff; --panel2: #eef1f7; --text: #1b2030; --muted: #5b6478; --line: #d9deea;
+  --accent: #2f5bd3; --accent-text: #ffffff; --good: #1d7a46; --good-bg: #e3f4ea; --bad: #b3261e; --bad-bg: #fbe7e5;
+  --warn: #8a5a00; --warn-bg: #fdf1d8; --focus: #f0b429; --shadow: 0 1px 2px rgba(20, 30, 60, .06), 0 4px 14px rgba(20, 30, 60, .06);
+  --radius: 12px; --font: "Segoe UI", system-ui, -apple-system, Roboto, "Noto Sans", "Noto Sans Bengali", sans-serif;
+  --serif: Georgia, "Times New Roman", serif; color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12151d; --panel: #1b2030; --panel2: #242a3c; --text: #e8ebf3; --muted: #a3abbe; --line: #333b52;
+    --accent: #8aa8ff; --accent-text: #0d1326; --good: #6fd39a; --good-bg: #173726; --bad: #ff8a80; --bad-bg: #3d1d1b;
+    --warn: #ffcf70; --warn-bg: #3a2d10; --shadow: none; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12151d; --panel: #1b2030; --panel2: #242a3c; --text: #e8ebf3; --muted: #a3abbe; --line: #333b52;
+  --accent: #8aa8ff; --accent-text: #0d1326; --good: #6fd39a; --good-bg: #173726; --bad: #ff8a80; --bad-bg: #3d1d1b;
+  --warn: #ffcf70; --warn-bg: #3a2d10; --shadow: none; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--text); font: 16px/1.55 var(--font); -webkit-text-size-adjust: 100%; }
+a { color: var(--accent); }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.sk-skip { position: absolute; left: -999px; }
+.sk-skip:focus { left: 8px; top: 8px; background: var(--panel); padding: 8px; z-index: 9; }
+
+/* Header and tabs */
+.sk-top { background: var(--panel); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+.sk-top-in { max-width: 1060px; margin: 0 auto; padding: 10px 16px 0; }
+.sk-title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.sk-title { font-size: 1.2rem; font-weight: 700; margin: 0; flex: 1 1 auto; min-width: 0; }
+.sk-chip { font-size: .75rem; font-weight: 700; letter-spacing: .04em; padding: 2px 8px; border-radius: 99px; background: var(--panel2); color: var(--muted); }
+.sk-chip.gre { background: #dfe8ff; color: #23439c; }
+.sk-chip.toefl { background: #dcf3ec; color: #145c45; }
+:root[data-theme="dark"] .sk-chip.gre { background: #24335e; color: #c4d3ff; }
+:root[data-theme="dark"] .sk-chip.toefl { background: #173b31; color: #b5ecd9; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .sk-chip.gre { background: #24335e; color: #c4d3ff; }
+  :root:not([data-theme="light"]) .sk-chip.toefl { background: #173b31; color: #b5ecd9; }
+}
+.sk-icon-btn { background: none; border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; cursor: pointer; color: var(--muted); }
+.sk-tabs { display: flex; gap: 2px; overflow-x: auto; margin-top: 8px; scrollbar-width: thin; }
+.sk-tab { background: none; border: 0; border-bottom: 3px solid transparent; padding: 8px 12px; cursor: pointer; color: var(--muted); white-space: nowrap; font-weight: 600; }
+.sk-tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+main { max-width: 1060px; margin: 0 auto; padding: 18px 16px 48px; }
+.sk-foot { max-width: 1060px; margin: 0 auto; padding: 0 16px 28px; color: var(--muted); font-size: .82rem; }
+
+/* Panels and layout */
+.sk-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); margin-bottom: 16px; }
+.sk-card h2 { margin: 0 0 10px; font-size: 1.15rem; }
+.sk-card h3 { margin: 14px 0 8px; font-size: 1rem; }
+.sk-muted { color: var(--muted); }
+.sk-small { font-size: .88rem; }
+.sk-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.sk-grow { flex: 1 1 auto; }
+.sk-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.sk-split { display: grid; gap: 16px; grid-template-columns: 1fr 1fr; align-items: start; }
+@media (max-width: 760px) { .sk-split { grid-template-columns: 1fr; } }
+.sk-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 8px 0 14px; }
+.sk-stat { background: var(--panel2); border-radius: 10px; padding: 10px 12px; }
+.sk-stat b { display: block; font-size: 1.35rem; }
+.sk-stat span { color: var(--muted); font-size: .82rem; }
+
+/* Controls */
+.sk-btn { background: var(--accent); color: var(--accent-text); border: 0; border-radius: 9px; padding: 9px 16px; font-weight: 650; cursor: pointer; min-height: 40px; }
+.sk-btn:disabled { opacity: .45; cursor: not-allowed; }
+.sk-btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
+.sk-btn.small { padding: 5px 10px; min-height: 32px; font-size: .9rem; }
+.sk-btn.good { background: var(--good); color: #fff; }
+.sk-btn.bad { background: var(--bad); color: #fff; }
+input[type=text], input[type=number], input[type=date], input:not([type]), select, textarea {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; max-width: 100%;
+}
+textarea { width: 100%; min-height: 180px; resize: vertical; line-height: 1.6; }
+input[type=checkbox], input[type=radio] { width: 18px; height: 18px; accent-color: var(--accent); margin: 0; flex: none; }
+label.sk-field { display: flex; flex-direction: column; gap: 4px; font-size: .9rem; color: var(--muted); min-width: 0; max-width: 100%; }
+label.sk-field > select, label.sk-field > input { max-width: 100%; min-width: 0; }
+select { text-overflow: ellipsis; }
+label.sk-field > input, label.sk-field > select { color: var(--text); }
+
+/* Questions */
+.sk-q-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.sk-timer { font-variant-numeric: tabular-nums; font-weight: 700; padding: 3px 10px; border-radius: 8px; background: var(--panel2); }
+.sk-timer.low { background: var(--warn-bg); color: var(--warn); }
+.sk-stem { font-size: 1.04rem; margin: 6px 0 14px; white-space: pre-wrap; }
+.sk-passage { font-family: var(--serif); font-size: 1.02rem; line-height: 1.7; background: var(--panel2); border-radius: 10px; padding: 14px 16px; white-space: pre-wrap; max-height: 62vh; overflow: auto; }
+.sk-choices { display: flex; flex-direction: column; gap: 8px; }
+.sk-choice { display: flex; gap: 10px; align-items: flex-start; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; cursor: pointer; background: var(--panel); }
+.sk-choice:hover { border-color: var(--accent); }
+.sk-choice input { margin-top: 3px; }
+.sk-choice.right { border-color: var(--good); background: var(--good-bg); }
+.sk-choice.wrong { border-color: var(--bad); background: var(--bad-bg); }
+.sk-letter { font-weight: 700; color: var(--muted); min-width: 1.2em; }
+.sk-blanks { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.sk-blank-col { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.sk-blank-col h4 { margin: 0; padding: 6px 10px; background: var(--panel2); font-size: .85rem; }
+.sk-blank-opt { display: block; width: 100%; text-align: left; background: var(--panel); border: 0; border-top: 1px solid var(--line); padding: 9px 10px; cursor: pointer; }
+.sk-blank-opt[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); }
+.sk-blank-opt.right { outline: 3px solid var(--good); outline-offset: -3px; }
+.sk-blank-opt.wrong { outline: 3px solid var(--bad); outline-offset: -3px; }
+.sk-qc { width: 100%; border-collapse: collapse; margin-bottom: 12px; }
+.sk-qc th, .sk-qc td { border: 1px solid var(--line); padding: 10px; text-align: center; width: 50%; }
+.sk-qc th { background: var(--panel2); }
+.sk-feedback { border-radius: 10px; padding: 12px 14px; margin-top: 12px; }
+.sk-feedback.right { background: var(--good-bg); color: var(--text); border-left: 4px solid var(--good); }
+.sk-feedback.wrong { background: var(--bad-bg); color: var(--text); border-left: 4px solid var(--bad); }
+.sk-feedback.info { background: var(--panel2); border-left: 4px solid var(--accent); }
+.sk-nav { display: flex; gap: 8px; justify-content: space-between; flex-wrap: wrap; margin-top: 14px; }
+.sk-dots { display: flex; gap: 4px; flex-wrap: wrap; }
+.sk-dot { width: 28px; height: 28px; border-radius: 7px; border: 1px solid var(--line); background: var(--panel); font-size: .75rem; cursor: pointer; }
+.sk-dot.answered { background: var(--panel2); font-weight: 700; }
+.sk-dot.marked { border-color: var(--focus); border-width: 2px; }
+.sk-dot.current { outline: 2px solid var(--accent); }
+.sk-tiles { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; padding: 8px; border: 1px dashed var(--line); border-radius: 10px; }
+.sk-tile { border: 1px solid var(--line); background: var(--panel2); border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+.sk-gap { width: 7ch; border: 0; border-bottom: 2px solid var(--accent); background: transparent; padding: 0 2px; font-family: var(--serif); font-size: 1em; border-radius: 0; }
+.sk-gap.right { border-bottom-color: var(--good); color: var(--good); }
+.sk-gap.wrong { border-bottom-color: var(--bad); color: var(--bad); }
+
+/* Flashcards */
+.sk-flash { min-height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 26px; border-radius: 14px; background: var(--panel2); cursor: pointer; }
+.sk-flash .front { font-size: 1.9rem; font-weight: 700; }
+.sk-flash .back { font-size: 1.08rem; margin-top: 10px; }
+.sk-grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
+@media (max-width: 480px) { .sk-grades { grid-template-columns: repeat(2, 1fr); } }
+
+/* Tables */
+.sk-table { width: 100%; border-collapse: collapse; font-size: .94rem; }
+.sk-table th, .sk-table td { text-align: left; padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.sk-table th { color: var(--muted); font-weight: 650; }
+.sk-table-wrap { overflow-x: auto; }
+@media (max-width: 640px) {
+  table.sk-stack thead { display: none; }
+  table.sk-stack tr { display: block; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; padding: 6px 8px; }
+  table.sk-stack td { display: flex; gap: 10px; border: 0; padding: 4px 0; }
+  table.sk-stack td::before { content: attr(data-label); color: var(--muted); min-width: 34%; font-weight: 600; }
+}
+.sk-bar-track { height: 10px; background: var(--panel2); border-radius: 99px; overflow: hidden; }
+.sk-bar-fill { height: 100%; background: var(--accent); }
+.sk-chart text { fill: var(--muted); font-size: 12px; font-family: var(--font); }
+.sk-chart .axis { stroke: var(--line); }
+.sk-chart .mark { fill: var(--accent); }
+.sk-chart .line { stroke: var(--accent); fill: none; stroke-width: 2.5; }
+.sk-figure { display: block; max-width: 100%; height: auto; margin: 8px auto; overflow: hidden; }
+.sk-figure text { fill: var(--text); font: 14px var(--font); }
+.sk-figure .shape { fill: none; stroke: var(--text); stroke-width: 2; }
+.sk-figure .soft { fill: var(--panel2); stroke: var(--text); stroke-width: 1.5; }
+.sk-figure .grid { stroke: var(--line); stroke-width: 1; }
+.sk-figure .axis { stroke: var(--muted); stroke-width: 1.5; }
+.sk-figure .mark { fill: var(--accent); }
+.sk-figure .mark2 { fill: var(--good); }
+.sk-figure .line { stroke: var(--accent); fill: none; stroke-width: 2.5; }
+.sk-banner { background: var(--warn-bg); color: var(--warn); border-radius: 10px; padding: 10px 14px; margin-bottom: 14px; }
+.sk-error { background: var(--bad-bg); color: var(--bad); border-radius: 10px; padding: 10px 14px; margin: 10px 0; white-space: pre-wrap; }
+.sk-pill { display: inline-block; padding: 1px 8px; border-radius: 99px; background: var(--panel2); font-size: .8rem; color: var(--muted); margin: 0 4px 4px 0; }
+.sk-diff ins { background: var(--good-bg); color: var(--good); text-decoration: none; padding: 0 2px; border-radius: 3px; }
+.sk-diff del { background: var(--bad-bg); color: var(--bad); padding: 0 2px; border-radius: 3px; }
+.sk-mark { background: var(--warn-bg); border-radius: 3px; padding: 0 2px; }
+.sk-hidden { display: none !important; }
+@media print { .sk-top, .sk-foot, .sk-nav, .sk-btn { display: none !important; } body { background: #fff; } }
+
+</style>
+</head>
+<body>
+<noscript>This app needs JavaScript turned on.</noscript>
+<script>
+/* sk-core.js: the logic of the GRE and TOEFL Study Suite, with no page code, so Node can test it.
+   Loaded in the page as a plain script (window.SK) and in tests with require(). */
+(function (root) {
+  'use strict';
+  const SK = root.SK || {};
+
+  // ---------- random numbers that repeat for a seed ----------
+  SK.rng = function (seed) {
+    let a = (seed >>> 0) || 1;
+    return function () {
+      a = (a + 0x6D2B79F5) >>> 0;
+      let t = a;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  };
+  SK.randInt = (r, lo, hi) => lo + Math.floor(r() * (hi - lo + 1));
+  SK.pick = (r, arr) => arr[Math.floor(r() * arr.length)];
+  SK.shuffle = function (r, arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  };
+  SK.sample = (r, arr, n) => SK.shuffle(r, arr).slice(0, Math.min(n, arr.length));
+  SK.seedNow = () => (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0;
+  SK.range = (n) => Array.from({ length: n }, (_, i) => i);
+  SK.sum = (a) => a.reduce((s, x) => s + x, 0);
+  SK.round = (x, d) => { const p = Math.pow(10, d || 0); return Math.round(x * p) / p; };
+
+  // ---------- exact fractions ----------
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { [a, b] = [b, a % b]; } return a; }
+  SK.gcd = gcd;
+  SK.lcm = (a, b) => Math.abs(a * b) / gcd(a, b);
+  class Frac {
+    constructor(n, d) {
+      if (d === undefined) d = 1;
+      if (d === 0) throw new Error('zero denominator');
+      if (!Number.isInteger(n) || !Number.isInteger(d)) throw new Error('fractions need whole numbers');
+      if (d < 0) { n = -n; d = -d; }
+      const g = gcd(n, d) || 1;
+      this.n = n / g; this.d = d / g;
+    }
+    static of(x) { return x instanceof Frac ? x : new Frac(x, 1); }
+    add(o) { o = Frac.of(o); return new Frac(this.n * o.d + o.n * this.d, this.d * o.d); }
+    sub(o) { o = Frac.of(o); return new Frac(this.n * o.d - o.n * this.d, this.d * o.d); }
+    mul(o) { o = Frac.of(o); return new Frac(this.n * o.n, this.d * o.d); }
+    div(o) { o = Frac.of(o); return new Frac(this.n * o.d, this.d * o.n); }
+    eq(o) { o = Frac.of(o); return this.n === o.n && this.d === o.d; }
+    cmp(o) { o = Frac.of(o); return Math.sign(this.n * o.d - o.n * this.d); }
+    value() { return this.n / this.d; }
+    toString() { return this.d === 1 ? String(this.n) : this.n + '/' + this.d; }
+    // Parse what a student types: "3/4", "-2", "0.75", "1,200".
+    static parse(s) {
+      s = String(s).trim().replace(/,/g, '').replace(/−/g, '-');
+      let m = s.match(/^(-?\d+)\s*\/\s*(-?\d+)$/);
+      if (m) return Number(m[2]) === 0 ? null : new Frac(Number(m[1]), Number(m[2]));
+      m = s.match(/^(-?)(\d*)\.?(\d*)$/);
+      if (!m || (m[2] === '' && m[3] === '')) return null;
+      const den = Math.pow(10, m[3].length);
+      const num = Number((m[2] || '0') + m[3]);
+      return new Frac(m[1] ? -num : num, den);
+    }
+  }
+  SK.Frac = Frac;
+
+  // Numeric entry, as on the GRE: equivalent fractions and exact decimals count as the same answer.
+  // tolerance is for answers that ask for rounding: the answer must match after rounding to that many places.
+  SK.checkNumeric = function (input, answer, places) {
+    const got = Frac.parse(input);
+    if (!got) return false;
+    if (places !== undefined && places !== null) return SK.round(got.value(), places) === SK.round(Number(answer), places);
+    const want = answer instanceof Frac ? answer : Frac.parse(answer);
+    return !!want && got.eq(want);
+  };
+
+  // ---------- marking any question ----------
+  // item.type: single | multi | se | tc | numeric | qc | order | gaps | text
+  SK.isCorrect = function (item, resp) {
+    if (resp === undefined || resp === null) return false;
+    switch (item.type) {
+      case 'single': case 'qc': return resp === item.answer;
+      case 'multi': case 'se': {
+        const a = [...item.answer].sort().join(','), b = [...resp].sort().join(',');
+        return a === b;
+      }
+      case 'tc': return Array.isArray(resp) && item.answer.every((x, i) => resp[i] === x);
+      case 'numeric': return SK.checkNumeric(resp, item.answer, item.places);
+      case 'order': return Array.isArray(resp) && resp.join(' ') === item.answer.join(' ');
+      case 'gaps': return Array.isArray(resp) && item.answer.every((x, i) => SK.norm(resp[i]) === SK.norm(x));
+      case 'text': return SK.norm(resp) === SK.norm(item.answer);
+      default: return false;
+    }
+  };
+  // Banks list the right answer first, which makes them easy to check by eye. Shuffle before showing, keeping
+  // the answer pointing at the same option text.
+  SK.shuffleItem = function (r, item) {
+    const it = JSON.parse(JSON.stringify(item));
+    if ((it.type === 'single' && !it.fixedOrder) || it.type === 'multi' || it.type === 'se') {
+      const order = SK.shuffle(r, SK.range(it.choices.length));
+      it.choices = order.map((k) => item.choices[k]);
+      it.answer = Array.isArray(item.answer) ? item.answer.map((a) => order.indexOf(a)).sort((a, b) => a - b) : order.indexOf(item.answer);
+    } else if (it.type === 'tc') {
+      it.blanks = item.blanks.map((opts, b) => {
+        const order = SK.shuffle(r, SK.range(opts.length));
+        it.answer[b] = order.indexOf(item.answer[b]);
+        return order.map((k) => opts[k]);
+      });
+    } else if (it.type === 'order' && !it.tiles) {
+      let tiles = SK.shuffle(r, item.answer);
+      if (tiles.join(' ') === item.answer.join(' ')) tiles = tiles.slice(1).concat(tiles.slice(0, 1));
+      it.tiles = tiles;
+    }
+    return it;
+  };
+  // Partial credit for gaps, used in Complete the Words style feedback.
+  SK.gapScore = (item, resp) => item.answer.filter((x, i) => resp && SK.norm(resp[i]) === SK.norm(x)).length;
+  SK.norm = (s) => String(s === undefined || s === null ? '' : s).trim().toLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, ' ');
+  SK.QC_CHOICES = ['Quantity A is greater.', 'Quantity B is greater.', 'The two quantities are equal.', 'The relationship cannot be determined from the information given.'];
+
+  // A question bank checks itself: every item must be markable, with one right answer where the type needs one.
+  SK.validateItem = function (it) {
+    const errs = [];
+    const need = (c, m) => { if (!c) errs.push((it.id || '?') + ': ' + m); };
+    need(it.id, 'no id');
+    need(typeof it.stem === 'string' || it.type === 'gaps', 'no question text');
+    switch (it.type) {
+      case 'single':
+        need(Array.isArray(it.choices) && it.choices.length >= 2, 'needs choices');
+        need(Number.isInteger(it.answer) && it.answer >= 0 && it.answer < (it.choices || []).length, 'answer out of range');
+        need(new Set((it.choices || []).map(SK.norm)).size === (it.choices || []).length, 'repeated choice');
+        break;
+      case 'multi': case 'se':
+        need(Array.isArray(it.choices) && it.choices.length >= 3, 'needs choices');
+        need(Array.isArray(it.answer) && it.answer.length >= 1 && it.answer.every((x) => x >= 0 && x < it.choices.length), 'answer out of range');
+        need(new Set(it.answer).size === it.answer.length, 'answer repeats');
+        need(new Set((it.choices || []).map(SK.norm)).size === (it.choices || []).length, 'repeated choice');
+        if (it.type === 'se') { need(it.choices.length === 6, 'sentence equivalence has six choices'); need(it.answer.length === 2, 'sentence equivalence has two answers'); }
+        break;
+      case 'tc':
+        need(Array.isArray(it.blanks) && it.blanks.length >= 1 && it.blanks.length <= 3, 'one to three blanks');
+        need(Array.isArray(it.answer) && it.answer.length === (it.blanks || []).length, 'one answer per blank');
+        (it.blanks || []).forEach((b, i) => {
+          need(b.length === (it.blanks.length === 1 ? 5 : 3), 'blank ' + (i + 1) + ' has the wrong number of options');
+          need(it.answer[i] >= 0 && it.answer[i] < b.length, 'blank ' + (i + 1) + ' answer out of range');
+          need(new Set(b.map(SK.norm)).size === b.length, 'blank ' + (i + 1) + ' repeats an option');
+        });
+        need((it.stem.match(/_{3,}/g) || []).length === (it.blanks || []).length, 'blank marks do not match blanks');
+        break;
+      case 'numeric': need(Frac.parse(it.answer) !== null || typeof it.answer === 'number', 'answer is not a number'); break;
+      case 'qc': need(Array.isArray(it.quantities) && it.quantities.length === 2, 'needs two quantities'); need(it.answer >= 0 && it.answer <= 3, 'answer out of range'); break;
+      case 'order': need(Array.isArray(it.answer) && it.answer.length >= 3, 'needs words'); break;
+      case 'gaps': need(Array.isArray(it.parts) && Array.isArray(it.answer), 'needs parts'); break;
+      case 'text': need(typeof it.answer === 'string' && it.answer.length > 0, 'needs an answer'); break;
+      default: errs.push((it.id || '?') + ': unknown type ' + it.type);
+    }
+    return errs;
+  };
+  SK.validateBank = (items) => {
+    const errs = items.flatMap(SK.validateItem);
+    const ids = items.map((x) => x.id);
+    if (new Set(ids).size !== ids.length) errs.push('repeated ids');
+    return errs;
+  };
+
+  // ---------- spaced repetition (SM-2, the method behind most flashcard apps) ----------
+  const DAY = 86400000;
+  SK.srs = {
+    fresh: (id) => ({ id, reps: 0, ease: 2.5, interval: 0, due: 0, lapses: 0, seen: 0 }),
+    // grade: 1 again, 3 hard, 4 good, 5 easy
+    review(card, grade, now) {
+      const c = Object.assign({}, card);
+      now = now || Date.now();
+      c.seen = (c.seen || 0) + 1;
+      if (grade < 3) {
+        c.reps = 0; c.interval = 0; c.lapses = (c.lapses || 0) + 1;
+        c.due = now + 10 * 60000;            // see it again in ten minutes
+      } else {
+        c.reps += 1;
+        if (c.reps === 1) c.interval = grade === 5 ? 3 : 1;
+        else if (c.reps === 2) c.interval = grade === 3 ? 3 : 6;
+        else c.interval = Math.round(c.interval * (grade === 3 ? 1.2 : c.ease) * (grade === 5 ? 1.3 : 1));
+        c.due = now + c.interval * DAY;
+      }
+      c.ease = Math.max(1.3, c.ease + (0.1 - (5 - grade) * (0.08 + (5 - grade) * 0.02)));
+      return c;
+    },
+    // Cards to study now: everything due, then new cards up to the daily limit.
+    queue(ids, deck, now, newLimit) {
+      now = now || Date.now();
+      const due = ids.filter((id) => deck[id] && deck[id].due <= now).sort((a, b) => deck[a].due - deck[b].due);
+      const fresh = ids.filter((id) => !deck[id]).slice(0, newLimit === undefined ? 20 : newLimit);
+      return due.concat(fresh);
+    },
+    stats(ids, deck, now) {
+      now = now || Date.now();
+      let fresh = 0, learning = 0, mature = 0, due = 0;
+      for (const id of ids) {
+        const c = deck[id];
+        if (!c) { fresh++; continue; }
+        if (c.due <= now) due++;
+        if (c.interval >= 21) mature++; else learning++;
+      }
+      return { fresh, learning, mature, due, total: ids.length };
+    },
+  };
+
+  // ---------- writing analysis ----------
+  const TRANSITIONS = ['however', 'therefore', 'moreover', 'furthermore', 'in addition', 'for example', 'for instance', 'consequently', 'as a result',
+    'on the other hand', 'in contrast', 'nevertheless', 'nonetheless', 'similarly', 'likewise', 'in conclusion', 'to conclude', 'first', 'second',
+    'third', 'finally', 'meanwhile', 'thus', 'hence', 'although', 'even though', 'whereas', 'admittedly', 'indeed', 'in fact', 'specifically',
+    'in particular', 'because', 'since', 'despite', 'instead', 'otherwise', 'ultimately', 'overall', 'to illustrate', 'by contrast', 'conversely'];
+  const STOP = new Set('a an the and or but if of to in on at by for with from as is are was were be been being it its this that these those i you he she we they them his her their our my your not no so do does did have has had will would can could should may might must than then there here which who whom what when where why how all any some more most such also into about over very just only own same other each both few many much'.split(' '));
+  const IRREGULAR = new Set('been born built bought brought caught chosen done drawn driven eaten fallen felt found forgotten given gone grown held hidden hit hurt kept known laid led left lent lost made meant met paid put read ridden risen run said seen sent set shown shut spent spoken spread stood stolen struck sung taken taught thought thrown told understood won worn written'.split(' '));
+  SK.text = {
+    words: (s) => (String(s).match(/[A-Za-zÀ-ɏ]+(?:['’-][A-Za-z]+)*|\d+(?:[.,]\d+)*/g) || []),
+    wordCount: (s) => SK.text.words(s).length,
+    sentences: (s) => String(s).replace(/\s+/g, ' ').split(/(?<=[.!?])\s+(?=["'(“]?[A-Z0-9])/).map((x) => x.trim()).filter((x) => /[A-Za-z]/.test(x)),
+    paragraphs: (s) => String(s).split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean),
+    // "is believed", "were taken": a be-verb followed by a past participle.
+    passive(s) {
+      const out = [];
+      const re = /\b(am|is|are|was|were|be|been|being)\s+(?:\w+ly\s+)?([a-z]+)\b/gi;
+      let m;
+      while ((m = re.exec(s))) {
+        const w = m[2].toLowerCase();
+        if ((/ed$/.test(w) && w.length > 3 && !/(need|seed|feed|bleed|speed|ted)$/.test(w)) || IRREGULAR.has(w)) out.push(m[0]);
+      }
+      return out;
+    },
+    transitions(s) {
+      const low = ' ' + String(s).toLowerCase().replace(/[^a-z\s]/g, ' ').replace(/\s+/g, ' ') + ' ';
+      return TRANSITIONS.filter((t) => low.includes(' ' + t + ' '));
+    },
+    repeated(s, min) {
+      const counts = {};
+      for (const w of SK.text.words(s)) { const k = w.toLowerCase(); if (k.length > 3 && !STOP.has(k)) counts[k] = (counts[k] || 0) + 1; }
+      return Object.entries(counts).filter(([, n]) => n >= (min || 4)).sort((a, b) => b[1] - a[1]);
+    },
+    analyse(s) {
+      const sents = SK.text.sentences(s);
+      const lens = sents.map((x) => SK.text.wordCount(x));
+      const mean = lens.length ? SK.sum(lens) / lens.length : 0;
+      const sd = lens.length ? Math.sqrt(SK.sum(lens.map((x) => (x - mean) * (x - mean))) / lens.length) : 0;
+      const words = SK.text.words(s);
+      const uniq = new Set(words.map((w) => w.toLowerCase())).size;
+      return {
+        words: words.length, sentences: sents.length, paragraphs: SK.text.paragraphs(s).length,
+        meanSentence: SK.round(mean, 1), sentenceSpread: SK.round(sd, 1), longest: lens.length ? Math.max(...lens) : 0,
+        passive: SK.text.passive(s), transitions: SK.text.transitions(s), repeated: SK.text.repeated(s),
+        variety: words.length ? SK.round(uniq / words.length, 2) : 0,
+      };
+    },
+    // Word-by-word comparison for dictation: which words were missed, added or kept.
+    diff(expected, actual) {
+      const a = SK.text.words(expected).map((w) => w.toLowerCase()), b = SK.text.words(actual).map((w) => w.toLowerCase());
+      const n = a.length, m = b.length;
+      const L = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+      for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = a[i] === b[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+      const out = [];
+      let i = 0, j = 0;
+      while (i < n && j < m) {
+        if (a[i] === b[j]) { out.push(['same', a[i]]); i++; j++; }
+        else if (L[i + 1][j] >= L[i][j + 1]) { out.push(['missed', a[i]]); i++; }
+        else { out.push(['extra', b[j]]); j++; }
+      }
+      while (i < n) out.push(['missed', a[i++]]);
+      while (j < m) out.push(['extra', b[j++]]);
+      const same = out.filter((x) => x[0] === 'same').length;
+      return { parts: out, accuracy: n ? SK.round(same / n, 3) : 1 };
+    },
+    syllables(word) {
+      const w = word.toLowerCase().replace(/[^a-z]/g, '');
+      if (w.length <= 3) return 1;
+      const groups = w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/, '').replace(/^y/, '').match(/[aeiouy]{1,2}/g);
+      return Math.max(1, groups ? groups.length : 1);
+    },
+  };
+
+  // ---------- Complete the Words: blank the second half of every second word ----------
+  // The first sentence stays whole, as in the classic C-test design; short words and numbers are skipped.
+  SK.cTest = function (passage, maxGaps) {
+    const sents = SK.text.sentences(passage);
+    if (!sents.length) return { parts: [], answer: [] };
+    const parts = [sents[0] + ' '];
+    const answer = [];
+    let count = 0, k = 0;
+    const rest = sents.slice(1).join(' ');
+    const tokens = rest.split(/(\s+)/);
+    for (const tok of tokens) {
+      const m = tok.match(/^([("“]*)([A-Za-z]+)([^A-Za-z]*)$/);
+      if (!m || m[2].length < 3 || count >= (maxGaps || 10)) { parts.push(tok); continue; }
+      k++;
+      if (k % 2 === 0) {
+        const w = m[2];
+        const keep = Math.ceil(w.length / 2) === w.length / 2 ? w.length / 2 : Math.floor(w.length / 2);
+        parts.push(m[1] + w.slice(0, keep));
+        parts.push({ gap: answer.length, len: w.length - keep });
+        parts.push(m[3]);
+        answer.push(w.slice(keep));
+        count++;
+      } else parts.push(tok);
+    }
+    return { parts, answer };
+  };
+
+  // ---------- dates and study plans ----------
+  SK.dayKey = (t) => { const d = new Date(t === undefined ? Date.now() : t); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+  SK.parseDay = (k) => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d).getTime(); };
+  SK.daysBetween = (a, b) => Math.round((SK.parseDay(b) - SK.parseDay(a)) / DAY);
+  SK.addDays = (k, n) => { const t = new Date(SK.parseDay(k)); t.setDate(t.getDate() + n); return SK.dayKey(t.getTime()); };
+  // Streak: consecutive days with practice, counting back from today (or yesterday, if today is still empty).
+  SK.streak = function (dayKeys, today) {
+    const set = new Set(dayKeys);
+    today = today || SK.dayKey();
+    let d = set.has(today) ? today : SK.addDays(today, -1);
+    let n = 0;
+    while (set.has(d)) { n++; d = SK.addDays(d, -1); }
+    return n;
+  };
+  // Split the days until a test date across topics, weighted by how weak each topic is.
+  SK.planWeeks = function (startKey, testKey, topics, hoursPerWeek) {
+    const days = SK.daysBetween(startKey, testKey);
+    if (days < 1) return [];
+    const weeks = Math.max(1, Math.ceil(days / 7));
+    const review = weeks >= 3 ? 1 : 0;
+    const teach = weeks - review;
+    const total = SK.sum(topics.map((t) => t.weight));
+    const plan = [];
+    // largest remainder: weeks of focus per topic in proportion to weight
+    const raw = topics.map((t) => (t.weight / total) * teach);
+    const base = raw.map(Math.floor);
+    let left = teach - SK.sum(base);
+    raw.map((x, i) => [x - base[i], i]).sort((a, b) => b[0] - a[0]).forEach(([, i]) => { if (left > 0) { base[i]++; left--; } });
+    const order = topics.map((t, i) => [t, base[i]]).filter((x) => x[1] > 0).sort((a, b) => b[0].weight - a[0].weight);
+    let w = 0;
+    for (const [t, n] of order) for (let k = 0; k < n; k++) {
+      plan.push({ week: w + 1, start: SK.addDays(startKey, w * 7), focus: t.name, hours: hoursPerWeek, tasks: t.tasks || [] });
+      w++;
+    }
+    for (let k = 0; k < review; k++) { plan.push({ week: w + 1, start: SK.addDays(startKey, w * 7), focus: 'Full practice tests and review', hours: hoursPerWeek, tasks: ['Take a full practice test', 'Redo every question in your error log'] }); w++; }
+    return plan;
+  };
+
+  // The same number all day for one app, so a daily set does not change when you reopen it.
+  SK.daySeed = function (name, day) {
+    const str = (day || SK.dayKey()) + '|' + name;
+    let x = 2166136261;
+    for (let i = 0; i < str.length; i++) { x ^= str.charCodeAt(i); x = Math.imul(x, 16777619) >>> 0; }
+    return x >>> 0;
+  };
+  // ---------- results ----------
+  SK.summarise = function (items, responses, seconds) {
+    const byTopic = {};
+    let correct = 0;
+    items.forEach((it, i) => {
+      const ok = SK.isCorrect(it, responses[i]);
+      if (ok) correct++;
+      const t = it.topic || 'General';
+      byTopic[t] = byTopic[t] || { right: 0, total: 0 };
+      byTopic[t].total++;
+      if (ok) byTopic[t].right++;
+    });
+    return { correct, total: items.length, seconds: seconds || 0, byTopic, pct: items.length ? Math.round((100 * correct) / items.length) : 0 };
+  };
+  // Weakest topics first, from logged sessions: needs at least a few answers to say anything.
+  SK.weakAreas = function (sessions, minAnswers) {
+    const t = {};
+    for (const s of sessions) for (const [k, v] of Object.entries(s.byTopic || {})) {
+      const key = (s.exam ? s.exam + ' ' : '') + k;
+      t[key] = t[key] || { topic: key, right: 0, total: 0 };
+      t[key].right += v.right; t[key].total += v.total;
+    }
+    return Object.values(t).filter((x) => x.total >= (minAnswers || 5)).map((x) => Object.assign(x, { pct: Math.round((100 * x.right) / x.total) })).sort((a, b) => a.pct - b.pct || b.total - a.total);
+  };
+  // A round step for chart axes: 1, 2 or 5 times a power of ten.
+  SK.niceStep = (raw) => { const p = Math.pow(10, Math.floor(Math.log10(Math.max(raw, 1e-9)))); const m = raw / p; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 5 ? 5 : 10) * p; };
+  SK.formatTime = (s) => { s = Math.max(0, Math.round(s)); const m = Math.floor(s / 60); return m + ':' + String(s % 60).padStart(2, '0'); };
+
+  if (typeof module !== 'undefined' && module.exports) module.exports = SK; else root.SK = SK;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
+/* sk-ui.js: page parts shared by every app in the suite: the shell, saving, questions, flashcards, the
+   essay editor, speech, recording and charts. Text from question banks is always set as text, never as HTML. */
+(function () {
+  'use strict';
+  const SK = window.SK;
+  const SVGNS = 'http://www.w3.org/2000/svg';
+
+  // ---------- building the page ----------
+  function h(tag, attrs, ...kids) {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v === false || v === null || v === undefined) continue;
+      if (k === 'class') el.className = v;
+      else if (k === 'text') el.textContent = v;
+      else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+      else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
+      else el.setAttribute(k, v === true ? '' : v);
+    }
+    add(el, kids);
+    return el;
+  }
+  function add(el, kids) {
+    for (const k of kids.flat(9)) {
+      if (k === null || k === undefined || k === false) continue;
+      el.appendChild(k instanceof Node ? k : document.createTextNode(String(k)));
+    }
+    return el;
+  }
+  function s(tag, attrs, ...kids) {
+    const el = document.createElementNS(SVGNS, tag);
+    for (const [k, v] of Object.entries(attrs || {})) if (v !== undefined && v !== null) el.setAttribute(k, v);
+    for (const k of kids.flat(9)) if (k !== null && k !== undefined) el.appendChild(k instanceof Node ? k : document.createTextNode(String(k)));
+    return el;
+  }
+  const clear = (el) => { while (el.firstChild) el.removeChild(el.firstChild); return el; };
+  SK.h = h; SK.s = s; SK.clear = clear; SK.add = add;
+
+  // Light markup for maths and emphasis, built as nodes: x^{2}, a_{n}, **bold**, *italic*, sqrt{x}.
+  SK.rich = function (text) {
+    const out = document.createDocumentFragment();
+    const re = /\^\{([^}]*)\}|_\{([^}]*)\}|\*\*([^*]+)\*\*|\*([^*]+)\*|sqrt\{([^}]*)\}|\[\[([^\]]+)\]\]/g;
+    let last = 0, m;
+    const str = String(text === undefined ? '' : text);
+    while ((m = re.exec(str))) {
+      if (m.index > last) out.appendChild(document.createTextNode(str.slice(last, m.index)));
+      if (m[1] !== undefined) out.appendChild(h('sup', { text: m[1] }));
+      else if (m[2] !== undefined) out.appendChild(h('sub', { text: m[2] }));
+      else if (m[3] !== undefined) out.appendChild(h('strong', { text: m[3] }));
+      else if (m[4] !== undefined) out.appendChild(h('em', { text: m[4] }));
+      else if (m[5] !== undefined) out.appendChild(h('span', {}, '√', h('span', { style: { borderTop: '1.5px solid currentColor', padding: '0 2px' }, text: m[5] })));
+      else if (m[6] !== undefined) out.appendChild(h('mark', { class: 'sk-mark', text: m[6] }));
+      last = re.lastIndex;
+    }
+    if (last < str.length) out.appendChild(document.createTextNode(str.slice(last)));
+    return out;
+  };
+
+  const params = new URLSearchParams(location.search);
+  const cache = Object.create(null);
+  const prefix = 'offline-mock-' + document.title + '.';
+  SK.store = {
+    desktop: false,
+    async load() {
+      try {
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (k.startsWith(prefix)) cache[k.slice(prefix.length)] = JSON.parse(localStorage.getItem(k));
+        }
+      } catch (e) { SK.warn('Storage unavailable. Progress lasts for this visit only.'); }
+    },
+    get(key, dflt) { return key in cache ? JSON.parse(JSON.stringify(cache[key])) : dflt; },
+    set(key, value) {
+      cache[key] = JSON.parse(JSON.stringify(value));
+      try { localStorage.setItem(prefix + key, JSON.stringify(value)); } catch (e) { SK.warn('Could not save progress in this browser.'); }
+    },
+    keys: () => Object.keys(cache),
+    remove(key) { delete cache[key]; try { localStorage.removeItem(prefix + key); } catch (e) { SK.warn('Could not clear saved progress.'); } },
+  };
+
+  // Shared logs, read by the Error Log, Score Tracker and Weak Area apps across the whole suite.
+  SK.logSession = function (summary, extra) {
+    const all = SK.store.get('suite.sessions', []);
+    all.push(Object.assign({ app: SK.APP.name, title: SK.APP.title, exam: SK.APP.exam, at: Date.now(), day: SK.dayKey(), correct: summary.correct, total: summary.total, seconds: Math.round(summary.seconds || 0), byTopic: summary.byTopic || {} }, extra || {}));
+    SK.store.set('suite.sessions', all.slice(-3000));
+  };
+  SK.logMistake = function (item, resp) {
+    const all = SK.store.get('suite.mistakes', []);
+    all.push({ app: SK.APP.name, title: SK.APP.title, exam: SK.APP.exam, at: Date.now(), id: item.id, topic: item.topic || '', item: JSON.parse(JSON.stringify(item)), resp: resp === undefined ? null : resp });
+    SK.store.set('suite.mistakes', all.slice(-1500));
+  };
+  SK.logPractice = function (minutes, what) {
+    const all = SK.store.get('suite.practice', []);
+    all.push({ app: SK.APP.name, exam: SK.APP.exam, day: SK.dayKey(), minutes: Math.round(minutes * 10) / 10, what: what || '' });
+    SK.store.set('suite.practice', all.slice(-3000));
+  };
+
+  const bank = {
+ "toefl_passages.json": [
+  {
+   "id": "tp01",
+   "title": "How bees find flowers",
+   "subject": "Biology",
+   "text": "Honeybees rely on several senses to find food. From a distance, they are drawn by color, and many flowers reflect ultraviolet light that bees can see but people cannot. Up close, scent becomes more important, guiding the bee to the exact part of the flower that holds nectar. Bees also share what they find. A worker returning to the hive performs a dance whose direction and length tell other bees where the flowers are and how far away they lie. In this way, a colony can quickly focus its effort on the richest sources of food.",
+   "questions": [
+    {
+     "id": "tp01a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "According to the passage, what helps bees find flowers from far away?",
+     "choices": [
+      "Color, including ultraviolet light",
+      "Scent from the nectar",
+      "Sounds made by other bees",
+      "The temperature of the flower"
+     ],
+     "answer": 0,
+     "explanation": "*From a distance, they are drawn by color*, including ultraviolet light."
+    },
+    {
+     "id": "tp01b",
+     "type": "single",
+     "topic": "Vocabulary",
+     "stem": "The word \"richest\" in the passage is closest in meaning to",
+     "choices": [
+      "most productive",
+      "most expensive",
+      "most beautiful",
+      "most distant"
+     ],
+     "answer": 0,
+     "explanation": "Rich sources of food are the ones that give the most food: most productive."
+    },
+    {
+     "id": "tp01c",
+     "type": "single",
+     "topic": "Purpose",
+     "stem": "Why does the author mention the dance?",
+     "choices": [
+      "To explain how bees share the location of food",
+      "To show that bees enjoy music",
+      "To describe how bees build the hive",
+      "To compare bees with other insects"
+     ],
+     "answer": 0,
+     "explanation": "The dance tells other bees where the flowers are."
+    },
+    {
+     "id": "tp01d",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What can be inferred about a flower that reflects no ultraviolet light?",
+     "choices": [
+      "It may be harder for bees to notice from far away",
+      "Bees cannot collect its nectar",
+      "It has no scent",
+      "Bees will never visit it"
+     ],
+     "answer": 0,
+     "explanation": "Bees are drawn from a distance partly by ultraviolet light, so such a flower would be less visible to them from afar. The other choices go beyond the passage."
+    }
+   ]
+  },
+  {
+   "id": "tp02",
+   "title": "The first cities",
+   "subject": "History",
+   "text": "The earliest cities appeared in Mesopotamia more than five thousand years ago. They grew up near rivers, where farmers could water their fields and produce more food than their families needed. This surplus allowed some people to stop farming and become potters, builders, priests or record keepers. To track the grain stored in temples, officials developed a system of marks pressed into clay tablets. Over time, these marks became one of the world's first writing systems. Cities, in other words, did not only bring people together; they also created the need for new ways to organize information.",
+   "questions": [
+    {
+     "id": "tp02a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Why could some people in early cities stop farming?",
+     "choices": [
+      "Farmers produced more food than they needed",
+      "The government paid them to stop",
+      "The rivers flooded the fields",
+      "They moved to other cities"
+     ],
+     "answer": 0,
+     "explanation": "The surplus of food let some people take other jobs."
+    },
+    {
+     "id": "tp02b",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What can be inferred about early writing?",
+     "choices": [
+      "It began partly as a way to keep records",
+      "It was invented by potters",
+      "It was used mainly for poetry",
+      "It appeared before the first cities"
+     ],
+     "answer": 0,
+     "explanation": "Marks used to track stored grain developed into writing, so writing began with record keeping."
+    },
+    {
+     "id": "tp02c",
+     "type": "single",
+     "topic": "Main idea",
+     "stem": "What is the main idea of the passage?",
+     "choices": [
+      "Early cities created new jobs and new ways of handling information",
+      "Mesopotamia had the best farmland in the world",
+      "Clay tablets were difficult to make",
+      "Priests were the most powerful people in early cities"
+     ],
+     "answer": 0,
+     "explanation": "The final sentence sums up: cities brought people together and created new ways to organize information."
+    }
+   ]
+  },
+  {
+   "id": "tp03",
+   "title": "Why the sky is blue",
+   "subject": "Physics",
+   "text": "Sunlight looks white, but it is a mixture of all the colors of the rainbow. When it passes through the atmosphere, it meets tiny molecules of gas. These molecules scatter short wavelengths of light, such as blue, much more strongly than long wavelengths, such as red. As a result, blue light is sent in every direction across the sky, and that is the color we see when we look up. At sunrise and sunset, light must travel through much more air to reach us. By then most of the blue has been scattered away, leaving the reds and oranges that color the evening sky.",
+   "questions": [
+    {
+     "id": "tp03a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "According to the passage, which kind of light is scattered most strongly by gas molecules?",
+     "choices": [
+      "Light with short wavelengths, such as blue",
+      "Light with long wavelengths, such as red",
+      "White light",
+      "Light from the moon"
+     ],
+     "answer": 0,
+     "explanation": "Molecules scatter short wavelengths, such as blue, more strongly."
+    },
+    {
+     "id": "tp03b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Why is the sky red at sunset?",
+     "choices": [
+      "Light passes through more air, so most blue light is scattered away",
+      "The sun becomes cooler in the evening",
+      "Clouds reflect red light",
+      "Gas molecules change color at night"
+     ],
+     "answer": 0,
+     "explanation": "At sunset light travels through more air, and most of the blue is scattered away."
+    },
+    {
+     "id": "tp03c",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "Based on the passage, why would the sky look less blue if the atmosphere were much thinner?",
+     "choices": [
+      "There would be fewer molecules to scatter blue light",
+      "Sunlight would contain no blue light",
+      "Red light would be scattered more strongly",
+      "The sun would be farther away"
+     ],
+     "answer": 0,
+     "explanation": "Blue sky comes from molecules scattering short wavelengths. Fewer molecules means less scattering."
+    }
+   ]
+  },
+  {
+   "id": "tp04",
+   "title": "Sleep and memory",
+   "subject": "Psychology",
+   "text": "Scientists once thought the brain simply rested during sleep. Research now shows that sleep plays an active role in memory. During deep sleep, the brain appears to replay patterns of activity from the day, strengthening the connections that store new information. In experiments, students who slept after learning a list of words remembered more of them the next day than students who stayed awake for the same length of time. Lack of sleep, by contrast, makes it harder both to learn new material and to recall what was learned before. For students preparing for an exam, a full night of sleep may be worth more than a few extra hours of study.",
+   "questions": [
+    {
+     "id": "tp04a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What did the experiment described in the passage show?",
+     "choices": [
+      "Students who slept after learning remembered more",
+      "Students who stayed awake learned faster",
+      "Sleep has no effect on memory",
+      "Students remember lists better than stories"
+     ],
+     "answer": 0,
+     "explanation": "Students who slept remembered more of the words the next day."
+    },
+    {
+     "id": "tp04b",
+     "type": "single",
+     "topic": "Vocabulary",
+     "stem": "The word \"recall\" in the passage is closest in meaning to",
+     "choices": [
+      "remember",
+      "repeat",
+      "forget",
+      "review"
+     ],
+     "answer": 0,
+     "explanation": "To recall what was learned is to remember it."
+    },
+    {
+     "id": "tp04c",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What would the author most likely advise a student the night before an exam?",
+     "choices": [
+      "Get a full night of sleep",
+      "Study all night",
+      "Learn a new list of words",
+      "Take a long nap in the afternoon"
+     ],
+     "answer": 0,
+     "explanation": "The last sentence says a full night of sleep may be worth more than extra study."
+    }
+   ]
+  },
+  {
+   "id": "tp05",
+   "title": "Coral reefs",
+   "subject": "Ecology",
+   "text": "Coral reefs cover less than one percent of the ocean floor, yet they are home to about a quarter of all marine species. A reef is built by tiny animals called coral polyps, which take calcium from seawater to form hard skeletons. Inside the polyps live algae that use sunlight to make food, and they share this food with the coral. This partnership is easily disturbed. When the water becomes too warm, the coral expels the algae and turns white, a process called bleaching. If the water cools quickly, the coral may recover, but long periods of heat can kill large parts of a reef.",
+   "questions": [
+    {
+     "id": "tp05a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What do the algae provide to the coral?",
+     "choices": [
+      "Food made with sunlight",
+      "Calcium for skeletons",
+      "Protection from fish",
+      "Cooler water"
+     ],
+     "answer": 0,
+     "explanation": "The algae use sunlight to make food, and they share it with the coral."
+    },
+    {
+     "id": "tp05b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What causes coral bleaching?",
+     "choices": [
+      "Water that becomes too warm",
+      "Too much sunlight",
+      "Too many fish on the reef",
+      "Water that is too cold"
+     ],
+     "answer": 0,
+     "explanation": "When the water becomes too warm, the coral expels the algae and turns white."
+    },
+    {
+     "id": "tp05c",
+     "type": "single",
+     "topic": "Purpose",
+     "stem": "Why does the author mention that reefs cover less than one percent of the ocean floor?",
+     "choices": [
+      "To stress how many species depend on a small area",
+      "To show that reefs are disappearing",
+      "To explain how reefs are built",
+      "To compare reefs with forests"
+     ],
+     "answer": 0,
+     "explanation": "*Yet* contrasts the tiny area with the quarter of all marine species that live there."
+    },
+    {
+     "id": "tp05d",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What does the passage suggest about a reef after a short period of very warm water?",
+     "choices": [
+      "It may recover if the water cools quickly",
+      "It will certainly die",
+      "It will grow faster than before",
+      "It will lose all its fish permanently"
+     ],
+     "answer": 0,
+     "explanation": "The passage says the coral may recover if the water cools quickly; only long periods of heat kill large parts of a reef."
+    }
+   ]
+  },
+  {
+   "id": "tp06",
+   "title": "The invention of paper money",
+   "subject": "Economics",
+   "text": "For most of history, people paid for goods with metal coins, which were heavy to carry in large amounts. In China, around the eleventh century, merchants began leaving their coins with trusted shops and receiving paper receipts in return. These receipts could be traded, and soon they were accepted as payment in their own right. The government later took control of printing them, creating some of the first official paper money. Paper money worked only as long as people trusted that it could be exchanged for something of value. When governments printed too much of it, prices rose and the money lost that trust.",
+   "questions": [
+    {
+     "id": "tp06a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "How did paper money begin in China, according to the passage?",
+     "choices": [
+      "As receipts for coins left with trusted shops",
+      "As a gift from the government",
+      "As decorations for festivals",
+      "As tickets for travel"
+     ],
+     "answer": 0,
+     "explanation": "Merchants left coins with shops and received paper receipts, which began to be traded."
+    },
+    {
+     "id": "tp06b",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What can be inferred about printing too much money?",
+     "choices": [
+      "It can make money less valuable",
+      "It makes coins heavier",
+      "It increases trust in the government",
+      "It has no effect on prices"
+     ],
+     "answer": 0,
+     "explanation": "Printing too much made prices rise and the money lose trust, so it lost value."
+    }
+   ]
+  },
+  {
+   "id": "tp07",
+   "title": "How volcanoes form islands",
+   "subject": "Geology",
+   "text": "Some islands form far from the edges of the earth's plates, in the middle of the ocean. Geologists explain them with the idea of hot spots. A hot spot is a place where unusually hot rock rises from deep within the earth and melts near the surface, producing volcanoes on the sea floor. Over time, a volcano can grow tall enough to rise above the water. Because the plate above the hot spot moves slowly, the volcano is gradually carried away from its source and becomes inactive, while a new volcano forms over the hot spot. The result is a chain of islands that grow older the farther they are from the hot spot.",
+   "questions": [
+    {
+     "id": "tp07a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What is a hot spot?",
+     "choices": [
+      "A place where hot rock rises and melts near the surface",
+      "A warm part of the ocean",
+      "An island with many volcanoes",
+      "The edge of a plate"
+     ],
+     "answer": 0,
+     "explanation": "The passage defines it as a place where unusually hot rock rises and melts near the surface."
+    },
+    {
+     "id": "tp07b",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "In a chain of islands formed by a hot spot, which island is likely to be the oldest?",
+     "choices": [
+      "The island farthest from the hot spot",
+      "The island directly over the hot spot",
+      "The largest island",
+      "The island with the most active volcano"
+     ],
+     "answer": 0,
+     "explanation": "The islands grow older the farther they are from the hot spot."
+    }
+   ]
+  },
+  {
+   "id": "tp08",
+   "title": "Early photography",
+   "subject": "Art history",
+   "text": "The first photographs, made in the 1820s and 1830s, required exposures lasting minutes or even hours. As a result, early photographers chose subjects that did not move, such as buildings and landscapes. Portraits were possible but uncomfortable: sitters had to hold perfectly still, sometimes with their heads held in place by hidden metal stands. This explains why people in many early portraits look stiff and serious. As chemical processes improved, exposure times fell to seconds, and photographers could capture more natural expressions and, eventually, moving scenes.",
+   "questions": [
+    {
+     "id": "tp08a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Why did early photographers often photograph buildings?",
+     "choices": [
+      "Buildings did not move during long exposures",
+      "Buildings were cheaper to photograph",
+      "People did not want to be photographed",
+      "Buildings looked better in black and white"
+     ],
+     "answer": 0,
+     "explanation": "Exposures lasted minutes or hours, so they chose subjects that did not move."
+    },
+    {
+     "id": "tp08b",
+     "type": "single",
+     "topic": "Purpose",
+     "stem": "Why does the author mention hidden metal stands?",
+     "choices": [
+      "To show how difficult it was to sit for an early portrait",
+      "To describe the cameras of the time",
+      "To explain how buildings were photographed",
+      "To show that photographers were careless"
+     ],
+     "answer": 0,
+     "explanation": "Stands held heads still, showing how uncomfortable early portraits were."
+    },
+    {
+     "id": "tp08c",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What can be inferred about photographs of busy streets taken in the 1830s?",
+     "choices": [
+      "Moving people would barely appear in them",
+      "They showed crowds clearly",
+      "They were taken at night",
+      "They were in color"
+     ],
+     "answer": 0,
+     "explanation": "Exposures lasted minutes, so anything moving would blur or vanish; that is why early photographers chose still subjects."
+    }
+   ]
+  },
+  {
+   "id": "tp09",
+   "title": "Language and the brain",
+   "subject": "Linguistics",
+   "text": "Children learn their first language without formal lessons, yet by the age of five most can use complex grammar. Some researchers argue that humans are born with a special ability for language, which explains how quickly children learn. Others stress the role of experience, noting that children hear millions of words in their first years and are highly sensitive to patterns in that speech. Today many scientists combine these views. They suggest that children are born with powerful general learning abilities and a strong interest in communication, and that these abilities, applied to the language around them, are enough to explain their success.",
+   "questions": [
+    {
+     "id": "tp09a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "According to the passage, what do researchers who stress experience point out?",
+     "choices": [
+      "Children hear millions of words in their early years",
+      "Children are taught grammar in school",
+      "Adults learn languages faster than children",
+      "Language ability is inherited from parents"
+     ],
+     "answer": 0,
+     "explanation": "They note that children hear millions of words and are sensitive to patterns."
+    },
+    {
+     "id": "tp09b",
+     "type": "single",
+     "topic": "Organization",
+     "stem": "How is the passage organized?",
+     "choices": [
+      "It presents two views and then a view that combines them",
+      "It describes a single experiment in detail",
+      "It lists the stages of language learning in order",
+      "It argues against all theories of language"
+     ],
+     "answer": 0,
+     "explanation": "It gives the inborn view, the experience view, and then a combined view."
+    }
+   ]
+  },
+  {
+   "id": "tp10",
+   "title": "Desert plants",
+   "subject": "Botany",
+   "text": "Plants in deserts face two problems: little rain and strong sun. Many have developed ways to save water. Cacti store water in thick stems and have spines instead of broad leaves, which reduces the surface from which water can evaporate. Some desert plants open their pores only at night, when the air is cooler and less water is lost. Others avoid the dry season entirely. Their seeds lie in the soil for years and sprout only after heavy rain, so the plants grow, flower and produce new seeds in just a few weeks.",
+   "questions": [
+    {
+     "id": "tp10a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Why do cacti have spines instead of broad leaves?",
+     "choices": [
+      "To reduce the surface that loses water",
+      "To attract insects",
+      "To store water",
+      "To make food at night"
+     ],
+     "answer": 0,
+     "explanation": "Spines reduce the surface from which water can evaporate."
+    },
+    {
+     "id": "tp10b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "How do some plants avoid the dry season?",
+     "choices": [
+      "Their seeds wait in the soil until heavy rain",
+      "They move to wetter places",
+      "They grow very deep roots",
+      "They lose all their leaves"
+     ],
+     "answer": 0,
+     "explanation": "Their seeds lie in the soil for years and sprout only after heavy rain."
+    },
+    {
+     "id": "tp10c",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "Why do some desert plants probably open their pores only at night?",
+     "choices": [
+      "They lose less water in the cooler night air",
+      "They need moonlight to make food",
+      "Insects visit them only at night",
+      "The soil is wetter in the evening"
+     ],
+     "answer": 0,
+     "explanation": "The passage says night air is cooler and less water is lost, which fits the plants' need to save water."
+    }
+   ]
+  },
+  {
+   "id": "tp11",
+   "title": "The growth of public libraries",
+   "subject": "Social history",
+   "text": "In the nineteenth century, books were expensive, and most working people could not afford to buy many. Public libraries changed this by offering books free to anyone who lived in a town. Supporters argued that libraries would improve education and help people find better jobs. Some critics worried that libraries would mainly lend popular novels rather than serious works. In practice, they did both: novels were the most borrowed books, but libraries also gave many people their first access to books on science, history and technical trades.",
+   "questions": [
+    {
+     "id": "tp11a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What did critics worry about?",
+     "choices": [
+      "Libraries would mainly lend popular novels",
+      "Libraries would cost too much",
+      "Libraries would close quickly",
+      "Libraries would only serve the rich"
+     ],
+     "answer": 0,
+     "explanation": "Critics worried libraries would mainly lend popular novels rather than serious works."
+    },
+    {
+     "id": "tp11b",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What does the author suggest about the critics' worry?",
+     "choices": [
+      "It was partly true but missed other benefits",
+      "It was completely correct",
+      "It was completely wrong",
+      "It caused libraries to close"
+     ],
+     "answer": 0,
+     "explanation": "Novels were the most borrowed, but libraries also gave access to serious books, so the worry was partly true."
+    }
+   ]
+  },
+  {
+   "id": "tp12",
+   "title": "Animal migration",
+   "subject": "Zoology",
+   "text": "Every year, many animals travel long distances between the places where they feed and the places where they breed. Arctic terns fly from the Arctic to the Antarctic and back, a round trip of more than seventy thousand kilometers. How animals find their way remains an active area of research. Studies suggest they use several cues at once, including the position of the sun, patterns of stars, the earth's magnetic field and familiar landmarks. Young animals of some species migrate alone on their first trip, which suggests that part of this ability is inborn.",
+   "questions": [
+    {
+     "id": "tp12a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Which cue is NOT mentioned as helping animals navigate?",
+     "choices": [
+      "The sound of the ocean",
+      "The position of the sun",
+      "The earth's magnetic field",
+      "Familiar landmarks"
+     ],
+     "answer": 0,
+     "explanation": "The sun, stars, magnetic field and landmarks are listed; sound is not."
+    },
+    {
+     "id": "tp12b",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "Why does the author mention young animals that migrate alone?",
+     "choices": [
+      "To suggest that some navigation ability is inborn",
+      "To show that young animals are strong",
+      "To explain why terns fly so far",
+      "To describe the dangers of migration"
+     ],
+     "answer": 0,
+     "explanation": "Young animals finding their way alone suggests the ability is partly inborn."
+    }
+   ]
+  }
+ ],
+ "daily_texts.json": [
+  {
+   "id": "dt01",
+   "kind": "Notice",
+   "title": "Library hours change",
+   "text": "CAMPUS LIBRARY: EXAM PERIOD HOURS\nFrom December 4 to December 15, the library will be open 24 hours a day, Monday to Friday. Weekend hours are 9 a.m. to 10 p.m. A valid student ID is required to enter between 10 p.m. and 7 a.m. Group study rooms can be booked online for up to three hours at a time.",
+   "questions": [
+    {
+     "id": "dt01a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "When must students show an ID to enter the library?",
+     "choices": [
+      "Between 10 p.m. and 7 a.m.",
+      "Only on weekends",
+      "At all times",
+      "Only when booking a room"
+     ],
+     "answer": 0,
+     "explanation": "A valid student ID is required between 10 p.m. and 7 a.m."
+    },
+    {
+     "id": "dt01b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "How long can a group study room be booked at one time?",
+     "choices": [
+      "Up to three hours",
+      "Up to one hour",
+      "All day",
+      "24 hours"
+     ],
+     "answer": 0,
+     "explanation": "Rooms can be booked for up to three hours at a time."
+    },
+    {
+     "id": "dt01c",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What can be inferred about the library outside the exam period?",
+     "choices": [
+      "It is usually not open 24 hours a day",
+      "It is closed on weekends",
+      "It does not have group study rooms",
+      "It does not require ID"
+     ],
+     "answer": 0,
+     "explanation": "Special 24-hour opening for the exam period suggests the usual hours are shorter."
+    }
+   ]
+  },
+  {
+   "id": "dt02",
+   "kind": "Email",
+   "title": "Message from a professor",
+   "text": "Subject: Change to Thursday's class\n\nDear students,\nI have to attend a meeting on Thursday morning, so our 10 a.m. class will move to 2 p.m. in Room 214 instead of our usual room. The reading for the week has not changed. If you cannot attend at the new time, please email me by Wednesday so I can share my notes with you.\nBest wishes,\nProfessor Okafor",
+   "questions": [
+    {
+     "id": "dt02a",
+     "type": "single",
+     "topic": "Purpose",
+     "stem": "Why did the professor write this email?",
+     "choices": [
+      "To announce a change of time and room",
+      "To cancel the class",
+      "To assign new reading",
+      "To ask students to attend a meeting"
+     ],
+     "answer": 0,
+     "explanation": "The class moves to 2 p.m. in Room 214."
+    },
+    {
+     "id": "dt02b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What should a student do who cannot come at 2 p.m.?",
+     "choices": [
+      "Email the professor by Wednesday",
+      "Go to the meeting instead",
+      "Come at 10 a.m.",
+      "Read an extra chapter"
+     ],
+     "answer": 0,
+     "explanation": "Students who cannot attend should email by Wednesday."
+    },
+    {
+     "id": "dt02c",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What does the professor suggest about the reading?",
+     "choices": [
+      "Students should still do it for Thursday",
+      "It has been cancelled",
+      "It will be discussed by email",
+      "It is now optional"
+     ],
+     "answer": 0,
+     "explanation": "\"The reading for the week has not changed\" implies students should prepare as usual."
+    }
+   ]
+  },
+  {
+   "id": "dt03",
+   "kind": "Menu",
+   "title": "Dining hall specials",
+   "text": "NORTH DINING HALL: TODAY\nBreakfast (7 to 10 a.m.): pancakes, fruit, eggs any style\nLunch (11:30 a.m. to 2 p.m.): vegetable curry with rice; grilled chicken sandwich; soup of the day: tomato\nDinner (5 to 8 p.m.): pasta bar; salmon with green beans\nAll meals include a drink. Vegan options are marked in green.",
+   "questions": [
+    {
+     "id": "dt03a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "At what time does lunch end?",
+     "choices": [
+      "2 p.m.",
+      "11:30 a.m.",
+      "5 p.m.",
+      "8 p.m."
+     ],
+     "answer": 0,
+     "explanation": "Lunch is from 11:30 a.m. to 2 p.m."
+    },
+    {
+     "id": "dt03b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "How can a student find vegan options?",
+     "choices": [
+      "They are marked in green",
+      "They are served only at dinner",
+      "Students must ask the staff",
+      "They cost extra"
+     ],
+     "answer": 0,
+     "explanation": "Vegan options are marked in green."
+    }
+   ]
+  },
+  {
+   "id": "dt04",
+   "kind": "Notice",
+   "title": "Bike parking",
+   "text": "NOTICE TO ALL RESIDENTS\nBicycles may no longer be left in building hallways, as they block emergency exits. Please use the new covered racks behind Hall B. Bikes left in hallways after March 1 will be moved to the storage room, and owners must collect them from the front desk with ID.",
+   "questions": [
+    {
+     "id": "dt04a",
+     "type": "single",
+     "topic": "Purpose",
+     "stem": "Why are bicycles no longer allowed in hallways?",
+     "choices": [
+      "They block emergency exits",
+      "They damage the walls",
+      "There is not enough light",
+      "They are often stolen"
+     ],
+     "answer": 0,
+     "explanation": "Bikes in hallways block emergency exits."
+    },
+    {
+     "id": "dt04b",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What will probably happen to a bike left in a hallway on March 5?",
+     "choices": [
+      "It will be moved to the storage room",
+      "It will be thrown away",
+      "The owner will be fined",
+      "It will be moved behind Hall B"
+     ],
+     "answer": 0,
+     "explanation": "Bikes left after March 1 will be moved to the storage room."
+    }
+   ]
+  },
+  {
+   "id": "dt05",
+   "kind": "Advertisement",
+   "title": "Tutor wanted",
+   "text": "WANTED: Math tutor for a high school student\nTwo evenings a week, 6 to 7:30 p.m., near Central Park station. Must be confident with algebra and geometry. Previous tutoring experience preferred but not required. $25 per hour. Please send a short message about yourself to the email below.",
+   "questions": [
+    {
+     "id": "dt05a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Which requirement is stated as necessary?",
+     "choices": [
+      "Confidence with algebra and geometry",
+      "Previous tutoring experience",
+      "Living near the park",
+      "A teaching certificate"
+     ],
+     "answer": 0,
+     "explanation": "*Must be confident with algebra and geometry*; experience is only preferred."
+    },
+    {
+     "id": "dt05b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "How many hours a week is the job?",
+     "choices": [
+      "Three hours",
+      "One and a half hours",
+      "Two hours",
+      "Seven and a half hours"
+     ],
+     "answer": 0,
+     "explanation": "Two evenings of an hour and a half each make three hours."
+    }
+   ]
+  },
+  {
+   "id": "dt06",
+   "kind": "Schedule",
+   "title": "Campus shuttle",
+   "text": "CAMPUS SHUTTLE: WEEKDAY SERVICE\nMain Gate to Science Park: every 15 minutes, 7 a.m. to 7 p.m.\nScience Park to Main Gate: every 15 minutes, 7:10 a.m. to 7:10 p.m.\nEvening service (7 p.m. to midnight): every 30 minutes, both directions.\nNo weekend service during the summer term.",
+   "questions": [
+    {
+     "id": "dt06a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "How often does the shuttle run at 9 p.m. on a weekday?",
+     "choices": [
+      "Every 30 minutes",
+      "Every 15 minutes",
+      "Every hour",
+      "It does not run"
+     ],
+     "answer": 0,
+     "explanation": "Evening service from 7 p.m. to midnight runs every 30 minutes."
+    },
+    {
+     "id": "dt06b",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What can be inferred about the summer term?",
+     "choices": [
+      "Students cannot take the shuttle on weekends",
+      "The shuttle runs all night",
+      "The shuttle is free",
+      "Service is more frequent"
+     ],
+     "answer": 0,
+     "explanation": "There is no weekend service during the summer term."
+    }
+   ]
+  },
+  {
+   "id": "dt07",
+   "kind": "Email",
+   "title": "Club meeting",
+   "text": "Subject: Photography club this Friday\n\nHi everyone,\nThis Friday we'll meet at the main entrance at 4 p.m. for a photo walk around the old town. Bring your camera or phone, and wear comfortable shoes. If it rains, we'll meet in Room 3C instead and look at last month's photos. Snacks will be provided!\nSee you there,\nLena",
+   "questions": [
+    {
+     "id": "dt07a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What will happen if it rains?",
+     "choices": [
+      "The club will meet in Room 3C",
+      "The meeting will be cancelled",
+      "The walk will start later",
+      "Members should bring umbrellas"
+     ],
+     "answer": 0,
+     "explanation": "If it rains, they will meet in Room 3C and look at photos."
+    },
+    {
+     "id": "dt07b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What are members asked to bring?",
+     "choices": [
+      "A camera or phone",
+      "Snacks",
+      "Last month's photos",
+      "A map of the old town"
+     ],
+     "answer": 0,
+     "explanation": "Bring your camera or phone; snacks are provided."
+    }
+   ]
+  },
+  {
+   "id": "dt08",
+   "kind": "Notice",
+   "title": "Water shut-off",
+   "text": "MAINTENANCE NOTICE\nWater to Buildings 4 and 5 will be turned off on Tuesday from 9 a.m. to 1 p.m. while pipes are repaired. Please store some water for drinking beforehand. Showers in the sports center will remain open. We apologize for the inconvenience.",
+   "questions": [
+    {
+     "id": "dt08a",
+     "type": "single",
+     "topic": "Purpose",
+     "stem": "What is the purpose of the notice?",
+     "choices": [
+      "To warn residents of a temporary water shut-off",
+      "To announce new showers",
+      "To ask residents to repair pipes",
+      "To close the sports center"
+     ],
+     "answer": 0,
+     "explanation": "It announces that water will be off on Tuesday morning."
+    },
+    {
+     "id": "dt08b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Where can residents shower during the repairs?",
+     "choices": [
+      "At the sports center",
+      "In Building 4",
+      "In Building 5",
+      "Nowhere on campus"
+     ],
+     "answer": 0,
+     "explanation": "Showers in the sports center will remain open."
+    }
+   ]
+  },
+  {
+   "id": "dt09",
+   "kind": "Text message",
+   "title": "Group project",
+   "text": "Sam: Hey, are we still meeting at 3 to finish the slides?\nPriya: Yes, but can we do the library instead of the café? Too noisy there.\nSam: Sure. I'll book a room. Can you bring the charts?\nPriya: Already done. I'll send them now so you can check them first.",
+   "questions": [
+    {
+     "id": "dt09a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Why does Priya want to change the meeting place?",
+     "choices": [
+      "The café is too noisy",
+      "The library is closer",
+      "The café is closed",
+      "She needs a computer"
+     ],
+     "answer": 0,
+     "explanation": "She says the café is too noisy."
+    },
+    {
+     "id": "dt09b",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What will Priya probably do next?",
+     "choices": [
+      "Send the charts to Sam",
+      "Book a room",
+      "Go to the café",
+      "Finish the slides alone"
+     ],
+     "answer": 0,
+     "explanation": "*I'll send them now.*"
+    }
+   ]
+  },
+  {
+   "id": "dt10",
+   "kind": "Review",
+   "title": "Phone repair shop",
+   "text": "Fast and friendly service. My screen was cracked and they replaced it in under an hour. The price was a little higher than I expected, but they explained why and gave me a three-month guarantee. I would go back. Four stars.",
+   "questions": [
+    {
+     "id": "dt10a",
+     "type": "single",
+     "topic": "Attitude",
+     "stem": "How does the writer feel about the shop overall?",
+     "choices": [
+      "Mostly positive",
+      "Very negative",
+      "Uncertain",
+      "Angry about the price"
+     ],
+     "answer": 0,
+     "explanation": "Fast, friendly, would go back, four stars: mostly positive, with one small complaint."
+    },
+    {
+     "id": "dt10b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What did the shop give the writer?",
+     "choices": [
+      "A three-month guarantee",
+      "A discount",
+      "A new phone",
+      "A free case"
+     ],
+     "answer": 0,
+     "explanation": "*Gave me a three-month guarantee.*"
+    }
+   ]
+  },
+  {
+   "id": "dt11",
+   "kind": "Notice",
+   "title": "Lost and found",
+   "text": "FOUND in Lecture Hall 2 on Monday: one black umbrella, a blue water bottle and a silver laptop charger. Items can be collected from the Student Services desk on weekdays from 9 to 5. Unclaimed items will be donated to charity after 30 days.",
+   "questions": [
+    {
+     "id": "dt11a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What happens to items that are not collected?",
+     "choices": [
+      "They are donated after 30 days",
+      "They are thrown away after a week",
+      "They stay in Lecture Hall 2",
+      "They are sold"
+     ],
+     "answer": 0,
+     "explanation": "Unclaimed items will be donated to charity after 30 days."
+    }
+   ]
+  },
+  {
+   "id": "dt12",
+   "kind": "Email",
+   "title": "Apartment viewing",
+   "text": "Subject: Viewing the apartment on Elm Street\n\nHello,\nThank you for your interest in the apartment. You are welcome to view it on Saturday at 11 a.m. The rent is $900 a month, including water but not electricity. A deposit of one month's rent is due when you sign the lease. Please reply to confirm the time.\nRegards,\nM. Torres",
+   "questions": [
+    {
+     "id": "dt12a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Which cost is NOT included in the rent?",
+     "choices": [
+      "Electricity",
+      "Water",
+      "The apartment itself",
+      "Nothing is excluded"
+     ],
+     "answer": 0,
+     "explanation": "Rent includes water but not electricity."
+    },
+    {
+     "id": "dt12b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "How much is the deposit?",
+     "choices": [
+      "$900",
+      "$450",
+      "$1,800",
+      "There is no deposit"
+     ],
+     "answer": 0,
+     "explanation": "A deposit of one month's rent, $900."
+    },
+    {
+     "id": "dt12c",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What will a new tenant probably have to pay when signing the lease?",
+     "choices": [
+      "The deposit, in addition to rent",
+      "Nothing until the end of the month",
+      "Only the electricity bill",
+      "Half of one month's rent"
+     ],
+     "answer": 0,
+     "explanation": "The deposit of one month's rent is due at signing."
+    }
+   ]
+  }
+ ],
+ "responses.json": [
+  {
+   "id": "cr01",
+   "say": "Do you know if the library is open on Sunday?",
+   "choices": [
+    "I think it opens at noon on Sundays.",
+    "Yes, I borrowed three books.",
+    "It's next to the cafeteria.",
+    "No, I don't read much."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr02",
+   "say": "Would you mind if I opened the window?",
+   "choices": [
+    "Not at all, go ahead.",
+    "It's a large window.",
+    "Yes, I opened it yesterday.",
+    "The window is made of glass."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr03",
+   "say": "How did your presentation go?",
+   "choices": [
+    "Better than I expected, thanks.",
+    "It's on Tuesday at two.",
+    "I presented it to the class.",
+    "In Room 104."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr04",
+   "say": "Why don't we meet at the café after class?",
+   "choices": [
+    "Sure, that sounds good.",
+    "Because the class is long.",
+    "I had coffee this morning.",
+    "The café is very old."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr05",
+   "say": "Have you finished the reading for tomorrow?",
+   "choices": [
+    "Almost, I have one chapter left.",
+    "Tomorrow is Wednesday.",
+    "I like reading novels.",
+    "The book is in my bag."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr06",
+   "say": "Excuse me, is this seat taken?",
+   "choices": [
+    "No, please sit down.",
+    "It's a comfortable chair.",
+    "I took it from the other room.",
+    "Yes, I'm taking a course."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr07",
+   "say": "I can't find my student ID anywhere.",
+   "choices": [
+    "Did you check your coat pocket?",
+    "My ID has a photo on it.",
+    "IDs are issued in September.",
+    "I found my keys."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr08",
+   "say": "Shouldn't you be at work by now?",
+   "choices": [
+    "I have the day off today.",
+    "Work is downtown.",
+    "I work as a waiter.",
+    "I should have taken the bus."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr09",
+   "say": "Could you help me move these boxes on Saturday?",
+   "choices": [
+    "I'd be glad to. What time?",
+    "The boxes are heavy.",
+    "I moved here last year.",
+    "Saturday is my favorite day."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr10",
+   "say": "The professor extended the deadline to Friday.",
+   "choices": [
+    "Great, that gives me more time.",
+    "She teaches on Fridays.",
+    "The deadline is a date.",
+    "I extended my visa."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr11",
+   "say": "Which bus goes to the airport?",
+   "choices": [
+    "The number forty, from the stop outside.",
+    "The airport is very busy.",
+    "I flew last month.",
+    "It takes about an hour by car."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr12",
+   "say": "I'm thinking of joining the hiking club.",
+   "choices": [
+    "You should. They go somewhere new every month.",
+    "Hiking boots are expensive.",
+    "The club meets in a building.",
+    "I joined a gym in May."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr13",
+   "say": "Didn't you say the exam was next week?",
+   "choices": [
+    "I did, but it was moved to Monday.",
+    "The exam has fifty questions.",
+    "Next week is spring break.",
+    "I said hello to the teacher."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr14",
+   "say": "How long have you been studying English?",
+   "choices": [
+    "About six years now.",
+    "At a language school.",
+    "Every evening after dinner.",
+    "It's a difficult language."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr15",
+   "say": "What did you think of the lecture?",
+   "choices": [
+    "It was interesting, but a little too fast.",
+    "It was in the main hall.",
+    "The lecturer is from Canada.",
+    "I think it starts at nine."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr16",
+   "say": "I'm sorry I'm late. The train was delayed.",
+   "choices": [
+    "Don't worry, we just started.",
+    "The train station is far.",
+    "I took the train yesterday.",
+    "Trains are faster than buses."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr17",
+   "say": "Is there anything I can bring to the party?",
+   "choices": [
+    "Maybe some drinks, if that's all right.",
+    "The party is on Friday.",
+    "I'm bringing my brother.",
+    "There were many people there."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr18",
+   "say": "Where should I put these forms?",
+   "choices": [
+    "Just leave them on my desk.",
+    "They're registration forms.",
+    "I filled them out in pen.",
+    "Forms are due on Monday."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr19",
+   "say": "You've been working on that essay all day.",
+   "choices": [
+    "I know. I want it to be perfect.",
+    "The essay is about climate.",
+    "I work at the bookstore.",
+    "I wrote it on my laptop."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr20",
+   "say": "Do you want to split a taxi to the station?",
+   "choices": [
+    "Sure, that would save us both money.",
+    "The station has two exits.",
+    "Taxis are yellow here.",
+    "I split my notes into sections."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr21",
+   "say": "The printer in the lab is out of paper again.",
+   "choices": [
+    "I'll ask the assistant for more.",
+    "I printed my essay last night.",
+    "The lab closes at nine.",
+    "Paper is made from trees."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr22",
+   "say": "Aren't you taking statistics this semester?",
+   "choices": [
+    "No, I decided to take it next year.",
+    "Statistics uses a lot of numbers.",
+    "The class has thirty students.",
+    "I took a photo of the board."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr23",
+   "say": "When is the best time to reach you?",
+   "choices": [
+    "Any time after four is fine.",
+    "I live near campus.",
+    "My phone number is on the list.",
+    "I reached the top yesterday."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "cr24",
+   "say": "I heard you got the scholarship. Congratulations!",
+   "choices": [
+    "Thank you! I'm still a little surprised.",
+    "The scholarship is for science students.",
+    "I applied in January.",
+    "I heard it too."
+   ],
+   "answer": 0
+  }
+ ],
+ "listening.json": [
+  {
+   "id": "ls01",
+   "kind": "conversation",
+   "title": "At the registration office",
+   "lines": [
+    [
+     "Student",
+     "Hi, I'd like to add a course, but the online system says the deadline has passed."
+    ],
+    [
+     "Clerk",
+     "That's right, the add deadline was last Friday. But you can still add a course with the instructor's signature."
+    ],
+    [
+     "Student",
+     "Oh, good. Do I just bring the form to the professor?"
+    ],
+    [
+     "Clerk",
+     "Yes. Take this form, get it signed, and bring it back here by Wednesday. After that we'd need the dean's approval too."
+    ],
+    [
+     "Student",
+     "Okay, Wednesday. Thanks so much."
+    ]
+   ],
+   "questions": [
+    {
+     "id": "ls01a",
+     "type": "single",
+     "topic": "Main idea",
+     "stem": "What is the student's problem?",
+     "choices": [
+      "The deadline to add a course has passed",
+      "The course is full",
+      "The student wants to drop a course",
+      "The online system is broken"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls01b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What must the student do by Wednesday?",
+     "choices": [
+      "Return the form signed by the instructor",
+      "Meet the dean",
+      "Pay a late fee",
+      "Register online"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ls02",
+   "kind": "conversation",
+   "title": "Choosing a research topic",
+   "lines": [
+    [
+     "Professor",
+     "So, have you decided on a topic for your paper?"
+    ],
+    [
+     "Student",
+     "I was thinking about the history of the city's subway system, but I'm worried there isn't enough written about it."
+    ],
+    [
+     "Professor",
+     "Actually, the city archive has a large collection of planning documents. Most students never use it."
+    ],
+    [
+     "Student",
+     "Really? I didn't know that. Can anyone go there?"
+    ],
+    [
+     "Professor",
+     "You'll need a letter from me. I'll write one this afternoon."
+    ]
+   ],
+   "questions": [
+    {
+     "id": "ls02a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What is the student worried about?",
+     "choices": [
+      "Finding enough sources",
+      "Choosing a professor",
+      "The length of the paper",
+      "The deadline"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls02b",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What will the professor probably do next?",
+     "choices": [
+      "Write a letter for the student",
+      "Visit the archive",
+      "Change the paper topic",
+      "Give the student a book"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ls03",
+   "kind": "conversation",
+   "title": "Roommate problem",
+   "lines": [
+    [
+     "Woman",
+     "You look tired. Are you okay?"
+    ],
+    [
+     "Man",
+     "My roommate stays up really late playing music. I've barely slept this week."
+    ],
+    [
+     "Woman",
+     "Have you talked to him about it?"
+    ],
+    [
+     "Man",
+     "Not really. I don't want to start an argument."
+    ],
+    [
+     "Woman",
+     "You could suggest he use headphones after eleven. That's a pretty reasonable request."
+    ],
+    [
+     "Man",
+     "That's true. I'll try that tonight."
+    ]
+   ],
+   "questions": [
+    {
+     "id": "ls03a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Why is the man tired?",
+     "choices": [
+      "His roommate plays music late at night",
+      "He studies late every night",
+      "He works an early shift",
+      "He is sick"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls03b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What does the woman suggest?",
+     "choices": [
+      "Asking the roommate to use headphones after eleven",
+      "Moving to a new room",
+      "Complaining to the housing office",
+      "Buying earplugs"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ls04",
+   "kind": "announcement",
+   "title": "Fire drill",
+   "text": "Attention, please. A fire drill will take place in this building tomorrow at ten a.m. When the alarm sounds, leave by the nearest stairs. Do not use the elevators. Gather in the parking lot across the street, where staff will check that everyone is out. The drill should last about fifteen minutes. Thank you.",
+   "questions": [
+    {
+     "id": "ls04a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Where should people gather during the drill?",
+     "choices": [
+      "In the parking lot across the street",
+      "In the lobby",
+      "On the roof",
+      "At the elevators"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls04b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What are people told NOT to do?",
+     "choices": [
+      "Use the elevators",
+      "Use the stairs",
+      "Leave the building",
+      "Talk to staff"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ls05",
+   "kind": "announcement",
+   "title": "Library workshop",
+   "text": "Good afternoon. The library is offering a free workshop on finding and citing sources for research papers. It will be held this Thursday from three to four thirty in the computer lab on the second floor. Space is limited to twenty students, so please sign up at the front desk. Bring a laptop if you have one.",
+   "questions": [
+    {
+     "id": "ls05a",
+     "type": "single",
+     "topic": "Main idea",
+     "stem": "What is the announcement mainly about?",
+     "choices": [
+      "A workshop on research sources",
+      "A new library opening",
+      "Changes to library hours",
+      "A computer sale"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls05b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Why should students sign up early?",
+     "choices": [
+      "Space is limited to twenty students",
+      "The workshop costs money",
+      "The lab will close",
+      "Laptops are provided"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ls06",
+   "kind": "announcement",
+   "title": "Bus route change",
+   "text": "Attention, passengers. Because of road work on Main Street, the number twelve bus will follow a different route for the next two weeks. Buses will turn onto Park Avenue after the river bridge and rejoin the normal route at the train station. The stops on Main Street will not be served. We expect delays of up to ten minutes.",
+   "questions": [
+    {
+     "id": "ls06a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Why is the bus route changing?",
+     "choices": [
+      "There is road work on Main Street",
+      "The train station is closed",
+      "A new bus stop opened",
+      "The river bridge is unsafe"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls06b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "How long will the change last?",
+     "choices": [
+      "Two weeks",
+      "Ten minutes",
+      "One day",
+      "Two months"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ls07",
+   "kind": "talk",
+   "title": "Why leaves change color",
+   "text": "Today let's look at why leaves change color in the fall. During spring and summer, leaves are green because they contain a lot of chlorophyll, the chemical plants use to capture sunlight. But leaves also contain yellow and orange pigments. We just can't see them, because the green is so strong. In autumn, as days get shorter, trees stop making chlorophyll. The green fades, and the yellow and orange that were there all along finally show through. Red is a little different. Many trees actually produce new red pigments in the fall, possibly to protect their leaves from sunlight while they pull nutrients back into the branches.",
+   "questions": [
+    {
+     "id": "ls07a",
+     "type": "single",
+     "topic": "Main idea",
+     "stem": "What is the talk mainly about?",
+     "choices": [
+      "The causes of fall leaf colors",
+      "How trees grow in spring",
+      "Why some trees stay green all year",
+      "How to identify trees by their leaves"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls07b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "According to the speaker, why do yellow colors appear in autumn?",
+     "choices": [
+      "The green chlorophyll fades and reveals them",
+      "Trees make yellow pigments in autumn",
+      "Sunlight turns leaves yellow",
+      "Cold air changes the leaves' chemicals"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls07c",
+     "type": "single",
+     "topic": "Organization",
+     "stem": "How does the speaker present red colors?",
+     "choices": [
+      "As an exception to the general explanation",
+      "As the most common fall color",
+      "As the result of cold weather",
+      "As identical to yellow pigments"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ls08",
+   "kind": "talk",
+   "title": "The Silk Road",
+   "text": "When we hear Silk Road, we might picture a single road from China to Europe. In fact, it was a network of many routes, over land and sea, used for more than a thousand years. Few traders traveled the whole distance. Instead, goods passed from merchant to merchant, city to city. And silk was only one of many products. Spices, paper, glass, horses and precious metals all moved along these routes. Perhaps most important, so did ideas. Religions, scientific knowledge and technologies such as papermaking spread along the same paths as the goods.",
+   "questions": [
+    {
+     "id": "ls08a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What point does the speaker make about the name Silk Road?",
+     "choices": [
+      "It suggests a single road, but there were many routes",
+      "It was invented by European traders",
+      "It refers only to sea routes",
+      "It describes a road built in one century"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls08b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "According to the speaker, how did most goods travel?",
+     "choices": [
+      "They passed from merchant to merchant",
+      "Single traders carried them the whole way",
+      "They were sent by ship only",
+      "Governments transported them"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls08c",
+     "type": "single",
+     "topic": "Inference",
+     "stem": "What does the speaker suggest was the most important thing carried on the routes?",
+     "choices": [
+      "Ideas",
+      "Silk",
+      "Horses",
+      "Gold"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ls09",
+   "kind": "talk",
+   "title": "Supply and demand",
+   "text": "Let's start with a simple example. Imagine a new phone becomes very popular. Many people want it, but the factory can only make so many each month. What happens to the price? It goes up, because buyers compete for a limited supply. Now imagine the factory doubles its output. Suddenly there are more phones than buyers at the old price, so sellers lower the price to attract customers. This is the basic idea of supply and demand. When demand rises faster than supply, prices rise. When supply rises faster than demand, prices fall.",
+   "questions": [
+    {
+     "id": "ls09a",
+     "type": "single",
+     "topic": "Purpose",
+     "stem": "Why does the speaker talk about a new phone?",
+     "choices": [
+      "To illustrate how supply and demand affect prices",
+      "To describe how phones are made",
+      "To recommend a phone",
+      "To explain why factories close"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls09b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "According to the speaker, what happens when supply rises faster than demand?",
+     "choices": [
+      "Prices fall",
+      "Prices rise",
+      "Factories close",
+      "Demand disappears"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "ls10",
+   "kind": "conversation",
+   "title": "Lab safety",
+   "lines": [
+    [
+     "Assistant",
+     "Before you start, have you done the safety training?"
+    ],
+    [
+     "Student",
+     "Yes, last week. But I forgot my safety glasses today."
+    ],
+    [
+     "Assistant",
+     "There are spare pairs in the cabinet by the door. You can't work at the bench without them."
+    ],
+    [
+     "Student",
+     "Okay. And should I tie my hair back too?"
+    ],
+    [
+     "Assistant",
+     "Yes, always, when you're near the burners."
+    ]
+   ],
+   "questions": [
+    {
+     "id": "ls10a",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "What did the student forget?",
+     "choices": [
+      "Safety glasses",
+      "The safety training",
+      "A lab notebook",
+      "Gloves"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls10b",
+     "type": "single",
+     "topic": "Detail",
+     "stem": "Where can the student find what they need?",
+     "choices": [
+      "In the cabinet by the door",
+      "At the front office",
+      "In the professor's office",
+      "Under the bench"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "build_sentences.json": [
+  {
+   "id": "bs01",
+   "context": "A friend asks about your weekend.",
+   "s": "I spent most of Saturday at the library."
+  },
+  {
+   "id": "bs02",
+   "context": "Your classmate asks about the assignment.",
+   "s": "The essay is due at the end of next week."
+  },
+  {
+   "id": "bs03",
+   "context": "A professor asks why you were absent.",
+   "s": "I was sick and could not leave my room."
+  },
+  {
+   "id": "bs04",
+   "context": "You ask a librarian for help.",
+   "s": "Could you tell me where the history books are?"
+  },
+  {
+   "id": "bs05",
+   "context": "A friend asks about a new café.",
+   "s": "The coffee was good but the service was slow."
+  },
+  {
+   "id": "bs06",
+   "context": "You explain your plans.",
+   "s": "I am planning to study engineering next year."
+  },
+  {
+   "id": "bs07",
+   "context": "A roommate asks about the rent.",
+   "s": "We have to pay the rent before the first of the month."
+  },
+  {
+   "id": "bs08",
+   "context": "You ask about a class.",
+   "s": "Do you know whether the lecture has been cancelled?"
+  },
+  {
+   "id": "bs09",
+   "context": "You describe a book.",
+   "s": "The book that you lent me was really interesting."
+  },
+  {
+   "id": "bs10",
+   "context": "A friend asks how the exam went.",
+   "s": "It was much easier than I had expected."
+  },
+  {
+   "id": "bs11",
+   "context": "You give advice.",
+   "s": "You should start the project as soon as possible."
+  },
+  {
+   "id": "bs12",
+   "context": "A classmate asks about the meeting.",
+   "s": "The meeting has been moved to Thursday afternoon."
+  },
+  {
+   "id": "bs13",
+   "context": "You ask for permission.",
+   "s": "Would it be possible to submit the report tomorrow?"
+  },
+  {
+   "id": "bs14",
+   "context": "You explain a delay.",
+   "s": "The train was late because of the heavy snow."
+  },
+  {
+   "id": "bs15",
+   "context": "A friend asks about your new job.",
+   "s": "I have been working there for about two months."
+  },
+  {
+   "id": "bs16",
+   "context": "You describe the weather.",
+   "s": "It has been raining since early this morning."
+  },
+  {
+   "id": "bs17",
+   "context": "You ask about directions.",
+   "s": "Can you show me how to get to the station?"
+  },
+  {
+   "id": "bs18",
+   "context": "You compare two options.",
+   "s": "The second apartment is bigger than the first one."
+  },
+  {
+   "id": "bs19",
+   "context": "You talk about a decision.",
+   "s": "I have decided not to take the summer course."
+  },
+  {
+   "id": "bs20",
+   "context": "You ask a professor a question.",
+   "s": "Which chapters will be included on the final exam?"
+  },
+  {
+   "id": "bs21",
+   "context": "You describe a habit.",
+   "s": "I usually review my notes right after each class."
+  },
+  {
+   "id": "bs22",
+   "context": "You explain a rule.",
+   "s": "Students are not allowed to eat in the computer lab."
+  },
+  {
+   "id": "bs23",
+   "context": "You make a suggestion.",
+   "s": "Why don't we meet in front of the library at noon?"
+  },
+  {
+   "id": "bs24",
+   "context": "You give a reason.",
+   "s": "I chose this university because of its research programs."
+  },
+  {
+   "id": "bs25",
+   "context": "You report news.",
+   "s": "The results of the survey will be published next month."
+  }
+ ],
+ "email_tasks.json": [
+  {
+   "id": "em01",
+   "to": "Your professor",
+   "situation": "You missed a class because you were ill, and you want to catch up.",
+   "points": [
+    "Explain why you missed the class",
+    "Ask how to get the notes or materials",
+    "Ask whether the missed quiz can be made up"
+   ],
+   "model": "Dear Professor Lee,\n\nI am sorry that I missed Tuesday's class. I had a fever and my doctor advised me to stay home.\n\nCould you tell me the best way to get the notes and handouts from that session? I would also like to ask whether it is possible to make up the quiz that was given that day.\n\nThank you for your understanding.\n\nBest regards,\nSam Rahman"
+  },
+  {
+   "id": "em02",
+   "to": "Your landlord",
+   "situation": "The heating in your apartment has stopped working.",
+   "points": [
+    "Describe the problem",
+    "Explain how it is affecting you",
+    "Ask when it can be repaired"
+   ],
+   "model": "Dear Mr. Patel,\n\nI am writing to let you know that the heating in my apartment, number 4B, stopped working on Sunday evening. The radiators are completely cold.\n\nThe nights have been very cold, and it has been difficult to sleep and study at home.\n\nCould you please let me know when someone can come to repair it? I am at home most afternoons after three.\n\nThank you,\nMaria Lopez"
+  },
+  {
+   "id": "em03",
+   "to": "The manager of a student club",
+   "situation": "You want to join the club but cannot attend the regular meeting time.",
+   "points": [
+    "Say why you are interested in the club",
+    "Explain your schedule problem",
+    "Ask whether there are other ways to take part"
+   ],
+   "model": "Hello,\n\nI am a first-year student and I am very interested in joining the film club. I have always enjoyed discussing movies with friends.\n\nUnfortunately, I have a lab class on Wednesday evenings, when the club usually meets.\n\nAre there other ways I could take part, such as weekend screenings or an online group?\n\nBest wishes,\nAmir Hassan"
+  },
+  {
+   "id": "em04",
+   "to": "A classmate",
+   "situation": "You are working on a group project, and one member has not done their part.",
+   "points": [
+    "Remind them of the deadline",
+    "Explain what is still missing",
+    "Suggest a way to finish on time"
+   ],
+   "model": "Hi Jordan,\n\nI hope you are well. Just a reminder that our group presentation is due this Friday.\n\nWe still need your section on the survey results, including the two charts we discussed.\n\nCould we meet tomorrow after class to finish it together? That way we will have time to practice on Thursday.\n\nThanks,\nLi Na"
+  },
+  {
+   "id": "em05",
+   "to": "A library",
+   "situation": "You returned a book, but the system still shows it as overdue.",
+   "points": [
+    "Explain when and how you returned the book",
+    "Describe the problem",
+    "Ask them to correct your account"
+   ],
+   "model": "Dear Library Staff,\n\nI returned the book Principles of Ecology on March 3, using the drop box at the main entrance.\n\nHowever, my online account still lists the book as overdue, and a late fee has been added.\n\nCould you please check your records and remove the fee? My student number is 20231187.\n\nThank you for your help,\nDavid Kim"
+  },
+  {
+   "id": "em06",
+   "to": "Your manager at a part-time job",
+   "situation": "You need to change one of your shifts next week.",
+   "points": [
+    "Say which shift you need to change",
+    "Explain the reason",
+    "Suggest a solution"
+   ],
+   "model": "Dear Ms. Green,\n\nI am scheduled to work on Thursday evening next week, but I have just learned that my final exam is on Friday morning.\n\nI would like to use Thursday evening to prepare.\n\nI could work on Saturday instead, or my coworker Ben has said he is willing to swap shifts with me. Would either option be possible?\n\nThank you,\nPriya Shah"
+  },
+  {
+   "id": "em07",
+   "to": "A professor you have not met",
+   "situation": "You want to ask about doing research in their lab.",
+   "points": [
+    "Introduce yourself",
+    "Explain your interest in their research",
+    "Ask whether there are opportunities to join"
+   ],
+   "model": "Dear Dr. Mensah,\n\nMy name is Lucas Ferreira, and I am a second-year biology student.\n\nI recently read your article on soil bacteria and drought, and I found it fascinating, especially the field experiments.\n\nI would like to ask whether there might be an opportunity for an undergraduate to help in your lab next semester. I would be happy to meet at a time that suits you.\n\nKind regards,\nLucas Ferreira"
+  },
+  {
+   "id": "em08",
+   "to": "A hotel",
+   "situation": "You stayed at a hotel and left something in your room.",
+   "points": [
+    "Say when you stayed and in which room",
+    "Describe the item",
+    "Ask how you can get it back"
+   ],
+   "model": "Dear Front Desk,\n\nI stayed at your hotel from June 10 to June 12 in Room 318.\n\nI believe I left my phone charger, a white cable with a small black plug, plugged in beside the bed.\n\nCould you please let me know if it was found, and whether it could be posted to me? I would be happy to pay the cost.\n\nThank you,\nHana Sato"
+  }
+ ],
+ "discussions.json": [
+  {
+   "id": "ad01",
+   "course": "Education",
+   "professor": "This week we are discussing homework. Some educators argue that homework helps students practice and develop discipline. Others think it adds stress without improving learning, especially for younger students. What is your view? Should schools give less homework?",
+   "posts": [
+    [
+     "Aisha",
+     "I think schools should keep homework, but make it shorter. Practicing at home helps me remember what we did in class, but when I have three hours of homework, I just rush through it."
+    ],
+    [
+     "Marco",
+     "I'd go further and drop most homework. Students already spend six or seven hours at school. Time for sports, family and rest also matters for learning."
+    ]
+   ]
+  },
+  {
+   "id": "ad02",
+   "course": "Business",
+   "professor": "Many companies now let employees work from home for part of the week. Do you think this is a positive change for workers and companies? Why or why not?",
+   "posts": [
+    [
+     "Kenji",
+     "Working from home saves hours of commuting, and people can focus better without office noise. I think it's clearly positive."
+    ],
+    [
+     "Fatima",
+     "I see the benefits, but new employees miss out. They learn a lot just by sitting near experienced colleagues and asking quick questions."
+    ]
+   ]
+  },
+  {
+   "id": "ad03",
+   "course": "Environmental science",
+   "professor": "Some cities have banned cars from their centers on certain days. Supporters say this reduces pollution and makes streets safer. Critics say it hurts businesses and makes life harder for people who cannot walk long distances. Do you think car-free days are a good idea?",
+   "posts": [
+    [
+     "Leo",
+     "Car-free days are great. When our city tried it, the air felt cleaner and families came out to walk and cycle."
+    ],
+    [
+     "Grace",
+     "My grandmother can't walk far, so on those days she just stays home. Any ban needs exceptions or better public transport."
+    ]
+   ]
+  },
+  {
+   "id": "ad04",
+   "course": "Psychology",
+   "professor": "Social media lets people stay in touch with friends and family around the world. But some studies link heavy use to loneliness and anxiety. Overall, does social media do more to connect people or to isolate them?",
+   "posts": [
+    [
+     "Omar",
+     "For me it connects. I moved abroad for university, and video calls and group chats keep me close to my family."
+    ],
+    [
+     "Sofia",
+     "I think it isolates many people. They scroll through others' perfect lives instead of spending time with friends in person."
+    ]
+   ]
+  },
+  {
+   "id": "ad05",
+   "course": "Public policy",
+   "professor": "Some governments give free public transport to all residents. Supporters say it reduces traffic and helps people with low incomes. Others say the money would be better spent improving the service. Which approach do you prefer?",
+   "posts": [
+    [
+     "Daniel",
+     "Free transport is a strong signal. If buses cost nothing, more people will leave their cars at home."
+    ],
+    [
+     "Mei",
+     "Free doesn't help if the buses are late and crowded. I'd rather pay a small fare for a service I can rely on."
+    ]
+   ]
+  },
+  {
+   "id": "ad06",
+   "course": "Sociology",
+   "professor": "Many universities require students to complete community service before they graduate. Is this a good requirement, or should volunteering be a personal choice?",
+   "posts": [
+    [
+     "Hannah",
+     "Required service introduces students to problems they'd never see otherwise. Many keep volunteering after they graduate."
+    ],
+    [
+     "Raj",
+     "If it's required, it isn't really volunteering. Students who are forced to do it often just count the hours."
+    ]
+   ]
+  },
+  {
+   "id": "ad07",
+   "course": "Technology",
+   "professor": "Artificial intelligence tools can now write essays and solve problems. Should students be allowed to use these tools for their coursework? Explain your view.",
+   "posts": [
+    [
+     "Elena",
+     "Banning them is unrealistic. Schools should teach students to use them honestly, the way we learned to use calculators."
+    ],
+    [
+     "Tom",
+     "If students let a tool write their essays, they never learn to think through an argument themselves. Some limits are necessary."
+    ]
+   ]
+  },
+  {
+   "id": "ad08",
+   "course": "Urban planning",
+   "professor": "As cities grow, some build taller apartment buildings, while others expand outward with more houses. Which approach is better for a growing city, and why?",
+   "posts": [
+    [
+     "Nadia",
+     "Building up is better. It protects farmland and makes public transport practical because more people live close together."
+    ],
+    [
+     "Chris",
+     "Many families want gardens and space. Expanding outward with good transport links gives them that choice."
+    ]
+   ]
+  }
+ ],
+ "interview.json": {
+  "sets": [
+   {
+    "id": "iv1",
+    "topic": "Study habits",
+    "questions": [
+     "Where do you usually study, and why do you like that place?",
+     "Do you prefer studying alone or with other people? Explain why.",
+     "Tell me about a time you had to learn something difficult. What helped you?",
+     "Some people say that students should study a little every day rather than a lot before exams. Do you agree?"
+    ]
+   },
+   {
+    "id": "iv2",
+    "topic": "Technology",
+    "questions": [
+     "How do you use technology in your studies?",
+     "What is one app or tool you could not live without? Why?",
+     "Do you think young people spend too much time on their phones?",
+     "Should schools teach students how to use technology responsibly? Explain your view."
+    ]
+   },
+   {
+    "id": "iv3",
+    "topic": "Your city",
+    "questions": [
+     "Describe the town or city where you grew up.",
+     "What do you like most about it, and what would you change?",
+     "How has your hometown changed in recent years?",
+     "Do you think it is better to live in a big city or a small town? Why?"
+    ]
+   },
+   {
+    "id": "iv4",
+    "topic": "Free time",
+    "questions": [
+     "What do you like to do in your free time?",
+     "Tell me about a hobby you started recently.",
+     "Do you think hobbies should be relaxing or challenging?",
+     "Is it important for busy students to make time for hobbies? Why?"
+    ]
+   },
+   {
+    "id": "iv5",
+    "topic": "Work and careers",
+    "questions": [
+     "What kind of job would you like to have in the future?",
+     "What skills do you think that job requires?",
+     "Tell me about someone whose work you admire.",
+     "Is it better to choose a job you enjoy or one that pays well? Explain."
+    ]
+   },
+   {
+    "id": "iv6",
+    "topic": "Environment",
+    "questions": [
+     "What do you do in your daily life to help the environment?",
+     "What environmental problem worries you most?",
+     "Should individuals or governments be mainly responsible for protecting the environment?",
+     "Would you pay more for products that are better for the environment? Why or why not?"
+    ]
+   },
+   {
+    "id": "iv7",
+    "topic": "Learning languages",
+    "questions": [
+     "When did you start learning English?",
+     "What has been the hardest part of learning English for you?",
+     "What advice would you give someone who is starting to learn English?",
+     "Will learning foreign languages still be important in the future, given translation apps? Explain."
+    ]
+   },
+   {
+    "id": "iv8",
+    "topic": "Travel",
+    "questions": [
+     "Tell me about a place you have visited that you remember well.",
+     "Do you prefer to travel with a plan or without one?",
+     "What can people learn from traveling to other countries?",
+     "Some people say tourism harms the places people visit. What do you think?"
+    ]
+   }
+  ]
+ },
+ "dictation.json": [
+  {
+   "id": "d01",
+   "level": 1,
+   "text": "The library opens at eight in the morning."
+  },
+  {
+   "id": "d02",
+   "level": 1,
+   "text": "Please hand in your homework before Friday."
+  },
+  {
+   "id": "d03",
+   "level": 1,
+   "text": "My roommate is studying biology this year."
+  },
+  {
+   "id": "d04",
+   "level": 1,
+   "text": "The bus to the station leaves every ten minutes."
+  },
+  {
+   "id": "d05",
+   "level": 1,
+   "text": "I usually have lunch with my classmates."
+  },
+  {
+   "id": "d06",
+   "level": 1,
+   "text": "The professor's office is on the third floor."
+  },
+  {
+   "id": "d07",
+   "level": 1,
+   "text": "We need two more people for the project."
+  },
+  {
+   "id": "d08",
+   "level": 1,
+   "text": "The weather was cold but very sunny."
+  },
+  {
+   "id": "d09",
+   "level": 1,
+   "text": "Could you send me the notes from today?"
+  },
+  {
+   "id": "d10",
+   "level": 1,
+   "text": "The museum is closed on Mondays."
+  },
+  {
+   "id": "d11",
+   "level": 2,
+   "text": "If you miss the deadline, you will lose ten percent of your grade."
+  },
+  {
+   "id": "d12",
+   "level": 2,
+   "text": "The results of the experiment were different from what we expected."
+  },
+  {
+   "id": "d13",
+   "level": 2,
+   "text": "Most students prefer to study in groups before the final exam."
+  },
+  {
+   "id": "d14",
+   "level": 2,
+   "text": "The city built a new bridge to reduce traffic in the center."
+  },
+  {
+   "id": "d15",
+   "level": 2,
+   "text": "Scientists have found evidence of water beneath the surface."
+  },
+  {
+   "id": "d16",
+   "level": 2,
+   "text": "Our seminar has been moved to the room next to the cafeteria."
+  },
+  {
+   "id": "d17",
+   "level": 2,
+   "text": "Although it was raining, the concert continued as planned."
+  },
+  {
+   "id": "d18",
+   "level": 2,
+   "text": "You can renew your books online for another two weeks."
+  },
+  {
+   "id": "d19",
+   "level": 2,
+   "text": "The author describes her childhood in a small fishing village."
+  },
+  {
+   "id": "d20",
+   "level": 2,
+   "text": "Several factors contributed to the decline of the ancient city."
+  },
+  {
+   "id": "d21",
+   "level": 3,
+   "text": "Researchers argue that the new policy will benefit small businesses more than large ones."
+  },
+  {
+   "id": "d22",
+   "level": 3,
+   "text": "The population of the species has increased steadily since hunting was banned."
+  },
+  {
+   "id": "d23",
+   "level": 3,
+   "text": "Students who participate in discussions tend to remember the material for longer."
+  },
+  {
+   "id": "d24",
+   "level": 3,
+   "text": "The committee will announce its decision after reviewing all of the applications."
+  },
+  {
+   "id": "d25",
+   "level": 3,
+   "text": "Early photographs required long exposures, so subjects had to remain perfectly still."
+  },
+  {
+   "id": "d26",
+   "level": 3,
+   "text": "Rising temperatures have caused glaciers in the region to shrink dramatically."
+  },
+  {
+   "id": "d27",
+   "level": 3,
+   "text": "The professor emphasized that correlation does not necessarily imply causation."
+  },
+  {
+   "id": "d28",
+   "level": 3,
+   "text": "Many economists believe that education is the key to long-term growth."
+  },
+  {
+   "id": "d29",
+   "level": 3,
+   "text": "The museum's collection includes paintings, sculptures and ancient manuscripts."
+  },
+  {
+   "id": "d30",
+   "level": 3,
+   "text": "Volunteers distributed food and blankets to families affected by the flood."
+  }
+ ]
+};
+  SK.load = async file => bank[file];
+
+  SK.warn = function (msg) {
+    const box = document.getElementById('sk-warn');
+    if (box) { box.textContent = msg; box.classList.remove('sk-hidden'); }
+  };
+  SK.download = function (name, text, type) {
+    const a = h('a', { href: URL.createObjectURL(new Blob([text], { type: type || 'text/plain' })), download: name });
+    document.body.appendChild(a); a.click(); a.remove();
+  };
+
+  // ---------- the app shell ----------
+  SK.theme = function (t) {
+    if (t) { document.documentElement.dataset.theme = t; try { localStorage.setItem('sk-theme', t); } catch (e) { /* ignore */ } }
+    return document.documentElement.dataset.theme || '';
+  };
+  try { const t = localStorage.getItem('sk-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) { /* ignore */ }
+
+  SK.start = async function (App) {
+    App = Object.assign({}, window.SK_META || {}, App);
+    SK.APP = App;
+    // Record where an error happened as well as what it was, so a headless check can point to the line.
+    const where = (err) => { const line = err && err.stack ? String(err.stack).split(/\r?\n/)[1] : ''; return line ? ' at ' + line.trim() : ''; };
+    SK._where = where;
+    window.addEventListener('error', (e) => fail((e.message || String(e)) + where(e.error)));
+    window.addEventListener('unhandledrejection', (e) => fail((e.reason && e.reason.message) || String(e.reason)));
+    document.title = App.title;
+    const body = document.body;
+    clear(body);
+    const main = h('main', { id: 'main', tabindex: '-1' });
+    const tabsEl = h('div', { class: 'sk-tabs', role: 'tablist', 'aria-label': 'Sections' });
+    const themeBtn = h('button', { class: 'sk-icon-btn', type: 'button', title: 'Switch light and dark', 'aria-label': 'Switch light and dark',
+      onclick: () => { const dark = matchMedia('(prefers-color-scheme: dark)').matches; const cur = SK.theme() || (dark ? 'dark' : 'light'); SK.theme(cur === 'dark' ? 'light' : 'dark'); } }, 'Theme');
+    add(body, [
+      h('a', { class: 'sk-skip', href: '#main' }, 'Skip to content'),
+      h('header', { class: 'sk-top' }, h('div', { class: 'sk-top-in' },
+        h('div', { class: 'sk-title-row' }, h('h1', { class: 'sk-title', text: App.title }), h('span', { class: 'sk-chip ' + App.exam.toLowerCase(), text: App.exam === 'BOTH' ? 'GRE + TOEFL' : App.exam }), themeBtn),
+        tabsEl)),
+      h('div', { style: { maxWidth: '1060px', margin: '0 auto', padding: '0 16px' } }, h('div', { id: 'sk-warn', class: 'sk-banner sk-hidden', role: 'status' })),
+      main,
+      h('footer', { class: 'sk-foot' }, 'Independent study tool, not endorsed by or affiliated with ETS. GRE and TOEFL are registered trademarks of ETS. Check ets.org for the current test format. ',
+        desktopNote()),
+    ]);
+    await SK.store.load();
+    const ctx = { data: {} };
+    for (const f of App.content || []) ctx.data[f.replace(/\.json$/, '')] = await SK.load(f);
+    if (App.init) await App.init(ctx);
+    const tabs = (App.tabs || []).concat([{ id: 'mistakes', label: 'Mistakes', render: el => SK.mistakesView(el, App.exam) }, { id: 'progress', label: 'Progress', render: renderProgress }, { id: 'about', label: 'About', render: renderAbout }]);
+    let current = null;
+    function show(id) {
+      const tab = tabs.find((t) => t.id === id) || tabs[0];
+      current = tab.id;
+      for (const b of tabsEl.children) b.setAttribute('aria-selected', b.dataset.id === tab.id ? 'true' : 'false');
+      SK.speech.stop();
+      if (SK._cleanup) { SK._cleanup.forEach((f) => f()); }
+      SK._cleanup = [];
+      clear(main);
+      tab.render(main, ctx);
+      try { sessionStorage.setItem('sk-tab:' + App.name, tab.id); } catch (e) { /* ignore */ }
+    }
+    for (const t of tabs) tabsEl.appendChild(h('button', { class: 'sk-tab', role: 'tab', type: 'button', 'data-id': t.id, onclick: () => show(t.id) }, t.label));
+    let first = tabs[0].id;
+    try { first = sessionStorage.getItem('sk-tab:' + App.name) || first; } catch (e) { /* ignore */ }
+    SK.show = show;
+    SK.ctx = ctx;
+    show(first);
+    body.dataset.ready = '1';
+    if (params.get('selftest') === '1') selftest(tabs, show);
+    else if (params.get('autostart') === '1') { const b = document.querySelector('main [data-auto]'); if (b) b.click(); }   // for screenshots of a real question
+  };
+  function desktopNote() { return SK.store.desktop ? 'Your progress is saved on this computer.' : 'Your progress is saved in this browser only.'; }
+  function fail(msg) {
+    document.body.dataset.error = msg;
+    const m = document.getElementById('main') || document.body;
+    m.prepend(h('div', { class: 'sk-error', role: 'alert', text: 'Something went wrong: ' + msg }));
+  }
+  SK.cleanup = (f) => { (SK._cleanup = SK._cleanup || []).push(f); };
+
+  // The self-test visits every section and presses through each started activity, so a build check can open every
+  // app in a headless browser and catch a broken page without a person clicking.
+  async function selftest(tabs, show) {
+    const tick = () => new Promise((r) => setTimeout(r, 0));
+    try {
+      for (const t of tabs) {
+        show(t.id);
+        await tick();
+        for (let step = 0; step < 250; step++) {
+          const b = [...document.querySelectorAll('main [data-auto]')].find((x) => !x.disabled && x.offsetParent !== null && !x.dataset.autoDone);
+          if (!b) break;
+          if (b.dataset.auto === 'once') b.dataset.autoDone = '1';
+          b.click();
+          await tick();
+          if (document.body.dataset.error) throw new Error(document.body.dataset.error);
+          if (params.get('narrow') === '1') narrowCheck(t.label);
+        }
+        if (params.get('narrow') === '1') narrowCheck(t.label);
+      }
+      show(tabs[0].id);
+      document.body.dataset.selftest = document.body.dataset.error ? 'fail' : 'pass';
+    } catch (e) { document.body.dataset.selftest = 'fail'; fail(e.message + SK._where(e)); }
+  }
+  // On a phone-width screen nothing may stick out sideways, apart from tables and the tab strip, which scroll.
+  function narrowCheck(where) {
+    const W = document.documentElement.clientWidth;
+    const wide = [...document.querySelectorAll('main *, header *')].filter((e) => e.getBoundingClientRect().right > W + 1 && !e.closest('.sk-table-wrap, .sk-tabs, .sk-hidden, details:not([open])'));
+    if (wide.length) {
+      const e = wide[wide.length - 1];
+      throw new Error('Too wide for a phone in "' + where + '": ' + e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.split(' ')[0] : '') + ' reaches ' + Math.round(e.getBoundingClientRect().right) + 'px of ' + W + 'px');
+    }
+  }
+  SK.selftesting = params.get('selftest') === '1';
+
+  // ---------- small parts ----------
+  SK.card = (title, ...kids) => h('section', { class: 'sk-card' }, title ? h('h2', { text: title }) : null, kids);
+  SK.stats = (pairs) => h('div', { class: 'sk-stats' }, pairs.map(([label, value]) => h('div', { class: 'sk-stat' }, h('b', { text: String(value) }), h('span', { text: label }))));
+  SK.btn = (label, onclick, cls, attrs) => h('button', Object.assign({ class: 'sk-btn ' + (cls || ''), type: 'button', onclick }, attrs || {}), label);
+  SK.select = (options, value, onchange, label) => {
+    const sel = h('select', { onchange: (e) => onchange(e.target.value), 'aria-label': label || 'Choose' }, options.map((o) => {
+      const [v, t] = Array.isArray(o) ? o : [o, o];
+      return h('option', { value: v, selected: String(v) === String(value) }, t);
+    }));
+    return label ? h('label', { class: 'sk-field' }, label, sel) : sel;
+  };
+  SK.field = (label, input) => h('label', { class: 'sk-field' }, label, input);
+  SK.table = (head, rows, stack) => h('div', { class: 'sk-table-wrap' }, h('table', { class: 'sk-table' + (stack === false ? '' : ' sk-stack') },
+    h('thead', {}, h('tr', {}, head.map((x) => h('th', { text: x })))),
+    h('tbody', {}, rows.map((r) => h('tr', {}, r.map((c, i) => h('td', { 'data-label': head[i] }, c instanceof Node ? c : String(c === undefined || c === null ? '' : c))))))));
+  SK.bar = (pct) => h('div', { class: 'sk-bar-track', role: 'img', 'aria-label': Math.round(pct) + ' percent' }, h('div', { class: 'sk-bar-fill', style: { width: Math.max(0, Math.min(100, pct)) + '%' } }));
+  SK.note = (text, kind) => h('div', { class: 'sk-feedback ' + (kind || 'info') }, SK.rich(text));
+  SK.confirmTwice = function (btn, label, action) {
+    let armed = false;
+    btn.addEventListener('click', () => {
+      if (!armed) { armed = true; btn.textContent = 'Press again to ' + label.toLowerCase(); setTimeout(() => { armed = false; btn.textContent = label; }, 3500); return; }
+      action();
+    });
+    return btn;
+  };
+
+  // A countdown that can pause; calls onEnd at zero. Returns { el, elapsed(), stop(), remaining() }.
+  SK.timer = function (seconds, onEnd, opts) {
+    opts = opts || {};
+    const el = h('span', { class: 'sk-timer', role: 'timer', 'aria-live': 'off' });
+    let left = seconds, startedAt = Date.now(), used = 0, running = true, hidden = !!opts.hidden;
+    const tick = () => {
+      if (!running) return;
+      const now = Date.now();
+      used += (now - startedAt) / 1000; startedAt = now;
+      left = seconds - used;
+      if (seconds) {
+        el.textContent = hidden ? 'Time hidden' : SK.formatTime(left);
+        el.classList.toggle('low', left <= Math.min(300, seconds * 0.15));
+        if (left <= 0) { running = false; clearInterval(iv); el.textContent = '0:00'; if (onEnd) onEnd(); }
+      } else el.textContent = SK.formatTime(used);
+    };
+    const iv = setInterval(tick, 250);
+    SK.cleanup(() => clearInterval(iv));
+    tick();
+    if (seconds) el.addEventListener('click', () => { hidden = !hidden; tick(); });
+    if (seconds) el.title = 'Click to hide or show the time';
+    return {
+      el, elapsed: () => { tick(); return used; }, remaining: () => left,
+      stop() { tick(); running = false; clearInterval(iv); },
+      pause() { tick(); running = false; }, resume() { startedAt = Date.now(); running = true; },
+    };
+  };
+
+  // ---------- questions ----------
+  const LETTERS = 'ABCDEFGHIJ';
+  // Draw one question into el. resp is the current response; onChange(resp) reports a new one.
+  // reveal shows right and wrong marks. Returns nothing; draws again when called again.
+  SK.drawItem = function (el, item, resp, onChange, reveal) {
+    clear(el);
+    if (item.passage) {
+      const wrap = h('div', { class: 'sk-split' });
+      const left = h('div', {}, item.passageTitle ? h('h3', { text: item.passageTitle }) : null, h('div', { class: 'sk-passage', tabindex: '0' }, SK.rich(item.passage)));
+      const right = h('div', {});
+      wrap.append(left, right);
+      el.appendChild(wrap);
+      el = right;
+    }
+    if (item.audio) el.appendChild(SK.audioPlayer(item.audio, item.audioOpts));
+    if (item.figure && SK.figures[item.figure.kind]) el.appendChild(SK.figures[item.figure.kind](item.figure));
+    if (item.table) el.appendChild(SK.table(item.table.head, item.table.rows, false));
+    if (item.type !== 'gaps' && item.type !== 'tc') el.appendChild(h('div', { class: 'sk-stem' }, SK.rich(item.stem)));
+    const mark = (i) => (!reveal ? '' : (Array.isArray(item.answer) ? item.answer.includes(i) : item.answer === i) ? ' right' : (Array.isArray(resp) ? resp.includes(i) : resp === i) ? ' wrong' : '');
+    const name = 'q' + Math.random().toString(36).slice(2);
+    if (item.type === 'single' || item.type === 'qc') {
+      if (item.type === 'qc') {
+        if (item.given) el.appendChild(h('div', { class: 'sk-stem' }, SK.rich(item.given)));
+        el.appendChild(h('table', { class: 'sk-qc' }, h('tr', {}, h('th', { text: 'Quantity A' }), h('th', { text: 'Quantity B' })), h('tr', {}, item.quantities.map((q) => h('td', {}, SK.rich(q))))));
+      }
+      const choices = item.type === 'qc' ? SK.QC_CHOICES : item.choices;
+      el.appendChild(h('div', { class: 'sk-choices', role: 'radiogroup' }, choices.map((c, i) => h('label', { class: 'sk-choice' + mark(i) },
+        h('input', { type: 'radio', name, checked: resp === i, disabled: reveal, onchange: () => onChange(i) }), h('span', { class: 'sk-letter', text: LETTERS[i] }), h('span', {}, SK.rich(c))))));
+    } else if (item.type === 'multi' || item.type === 'se') {
+      const cur = new Set(resp || []);
+      el.appendChild(h('div', { class: 'sk-small sk-muted', text: item.type === 'se' ? 'Select exactly two answers that complete the sentence and give it the same meaning.' : 'Select all answers that apply.' }));
+      el.appendChild(h('div', { class: 'sk-choices' }, item.choices.map((c, i) => h('label', { class: 'sk-choice' + mark(i) },
+        h('input', { type: 'checkbox', checked: cur.has(i), disabled: reveal, onchange: (e) => { if (e.target.checked) cur.add(i); else cur.delete(i); onChange([...cur].sort((a, b) => a - b)); } }),
+        h('span', { class: 'sk-letter', text: LETTERS[i] }), h('span', {}, SK.rich(c))))));
+    } else if (item.type === 'tc') {
+      const labels = ['(i)', '(ii)', '(iii)'];
+      let k = 0;
+      el.appendChild(h('div', { class: 'sk-stem' }, item.stem.split(/((?:\((?:i|ii|iii)\)\s*)?_{3,})/).map((part) => /_{3,}$/.test(part) ? h('strong', { text: ' Blank ' + labels[k++] + ' ' }) : SK.rich(part))));
+      const cur = Array.isArray(resp) ? resp.slice() : item.blanks.map(() => null);
+      el.appendChild(h('div', { class: 'sk-blanks' }, item.blanks.map((opts, b) => h('div', { class: 'sk-blank-col' },
+        item.blanks.length > 1 ? h('h4', { text: 'Blank ' + labels[b] }) : null,
+        opts.map((o, i) => h('button', { type: 'button', class: 'sk-blank-opt' + (reveal ? (item.answer[b] === i ? ' right' : cur[b] === i ? ' wrong' : '') : ''), 'aria-pressed': cur[b] === i ? 'true' : 'false', disabled: reveal,
+          onclick: () => { cur[b] = i; onChange(cur.slice()); } }, o))))));
+    } else if (item.type === 'numeric') {
+      const inp = h('input', { type: 'text', inputmode: 'decimal', value: resp || '', disabled: reveal, 'aria-label': 'Your answer', style: { width: '12ch' }, oninput: (e) => onChange(e.target.value) });
+      el.appendChild(h('div', { class: 'sk-row' }, inp, h('span', { class: 'sk-small sk-muted', text: item.places === 0 ? 'Round to the nearest whole number.' : item.places !== undefined ? 'Round to ' + item.places + ' decimal place' + (item.places === 1 ? '' : 's') + '.' : 'Type a whole number, decimal or fraction such as 3/4.' })));
+      if (reveal) el.appendChild(h('div', { class: 'sk-small' }, 'Correct answer: ', h('strong', { text: String(item.answer) })));
+    } else if (item.type === 'order') {
+      const placed = Array.isArray(resp) ? resp.slice() : [];
+      const pool = item.tiles || item.answer;
+      const used = placed.map(() => true);
+      const remaining = pool.map((w, i) => i).filter((i) => { const j = placed.findIndex((p, k) => p === pool[i] && used[k]); if (j >= 0) { used[j] = false; return false; } return true; });
+      if (item.frame) el.appendChild(h('div', { class: 'sk-small sk-muted' }, SK.rich(item.frame)));
+      el.appendChild(h('div', { class: 'sk-tiles', 'aria-label': 'Your sentence' }, placed.length ? placed.map((w, i) => h('button', { class: 'sk-tile', type: 'button', disabled: reveal, onclick: () => { placed.splice(i, 1); onChange(placed.slice()); } }, w)) : h('span', { class: 'sk-muted sk-small', text: 'Click the words below in order.' })));
+      el.appendChild(h('div', { class: 'sk-tiles', style: { borderStyle: 'solid', marginTop: '8px' } }, remaining.map((i) => h('button', { class: 'sk-tile', type: 'button', disabled: reveal, onclick: () => { placed.push(pool[i]); onChange(placed.slice()); } }, pool[i]))));
+      if (reveal) el.appendChild(h('div', { class: 'sk-small', style: { marginTop: '8px' } }, 'Correct order: ', h('strong', { text: item.answer.join(' ') })));
+    } else if (item.type === 'gaps') {
+      const cur = Array.isArray(resp) ? resp.slice() : item.answer.map(() => '');
+      if (item.stem) el.appendChild(h('div', { class: 'sk-stem' }, SK.rich(item.stem)));
+      el.appendChild(h('div', { class: 'sk-passage', style: { whiteSpace: 'normal' } }, item.parts.map((p) => {
+        if (typeof p === 'string') return document.createTextNode(p);
+        const ok = reveal && SK.norm(cur[p.gap]) === SK.norm(item.answer[p.gap]);
+        return h('input', { class: 'sk-gap' + (reveal ? (ok ? ' right' : ' wrong') : ''), value: reveal && !ok ? (cur[p.gap] || '') + ' → ' + item.answer[p.gap] : cur[p.gap], disabled: reveal,
+          style: { width: Math.max(3, p.len + 1 + (reveal && !ok ? item.answer[p.gap].length + 4 : 0)) + 'ch' }, autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Missing letters ' + (p.gap + 1),
+          oninput: (e) => { cur[p.gap] = e.target.value; onChange(cur.slice()); } });
+      })));
+    } else if (item.type === 'text') {
+      el.appendChild(h('input', { type: 'text', value: resp || '', disabled: reveal, autocomplete: 'off', spellcheck: 'false', style: { width: '100%' }, 'aria-label': 'Your answer', oninput: (e) => onChange(e.target.value) }));
+      if (reveal) el.appendChild(h('div', { class: 'sk-small', style: { marginTop: '6px' } }, 'Answer: ', h('strong', { text: item.answer })));
+    }
+  };
+
+  // A set of questions: practice mode shows the answer after each one; test mode marks at the end, as on test day.
+  // opts: { title, mode: 'practice'|'test', seconds, onFinish(summary, responses), review: true, showAudioText }
+  SK.quiz = function (el, items, opts) {
+    opts = Object.assign({ mode: 'practice' }, opts || {});
+    const responses = items.map(() => undefined);
+    const marked = items.map(() => false);
+    const checked = items.map(() => false);
+    let i = 0, done = false;
+    const timer = SK.timer(opts.seconds || 0, () => finish(true), { hidden: false });
+    const body = h('div', {});
+    const head = h('div', { class: 'sk-q-head' }, h('strong', { class: 'pos' }), opts.title ? h('span', { class: 'sk-muted sk-small', text: opts.title }) : null, timer.el);
+    const nav = h('div', { class: 'sk-nav' });
+    const dots = h('div', { class: 'sk-dots', 'aria-label': 'Questions' });
+    clear(el);
+    el.append(SK.card(null, head, body, nav, opts.mode === 'test' ? dots : null));
+    function draw() {
+      head.querySelector('.pos').textContent = 'Question ' + (i + 1) + ' of ' + items.length;
+      const it = items[i];
+      const reveal = opts.mode === 'practice' && checked[i];
+      SK.drawItem(body, it, responses[i], (r) => { responses[i] = r; if (opts.mode === 'test') drawDots(); }, reveal);
+      if (reveal) {
+        const ok = SK.isCorrect(it, responses[i]);
+        body.appendChild(h('div', { class: 'sk-feedback ' + (ok ? 'right' : 'wrong') }, h('strong', { text: ok ? 'Correct. ' : 'Not quite. ' }), it.explanation ? SK.rich(it.explanation) : ''));
+        if (it.audio && it.audio.text) body.appendChild(h('details', {}, h('summary', { text: 'Show what was said' }), h('div', { class: 'sk-passage', style: { marginTop: '8px' } }, SK.audioText(it.audio))));
+      }
+      clear(nav);
+      const left = h('div', { class: 'sk-row' }, SK.btn('Back', () => { i--; draw(); }, 'ghost', { disabled: i === 0 }));
+      if (opts.mode === 'test') left.appendChild(SK.btn(marked[i] ? 'Unmark' : 'Mark for review', () => { marked[i] = !marked[i]; draw(); }, 'ghost'));
+      const right = h('div', { class: 'sk-row' });
+      if (opts.mode === 'practice' && !checked[i]) right.appendChild(SK.btn('Check', () => { checked[i] = true; if (!SK.isCorrect(it, responses[i])) SK.logMistake(it, responses[i]); draw(); }, '', { 'data-auto': '1' }));
+      else if (i < items.length - 1) right.appendChild(SK.btn('Next', () => { i++; draw(); }, '', { 'data-auto': '1' }));
+      if (opts.mode === 'test' || i === items.length - 1) right.appendChild(SK.btn(opts.mode === 'test' ? 'Finish section' : 'See results', () => finish(false), opts.mode === 'test' ? 'ghost' : '', { 'data-auto': opts.mode === 'test' && i < items.length - 1 ? undefined : '1' }));
+      nav.append(left, right);
+      if (opts.mode === 'test') drawDots();
+      if (opts.onDraw) opts.onDraw(it, i);
+    }
+    function drawDots() {
+      clear(dots);
+      items.forEach((_, k) => dots.appendChild(h('button', { type: 'button', class: 'sk-dot' + (responses[k] !== undefined ? ' answered' : '') + (marked[k] ? ' marked' : '') + (k === i ? ' current' : ''), 'aria-label': 'Question ' + (k + 1), onclick: () => { i = k; draw(); } }, String(k + 1))));
+    }
+    function finish(timeUp) {
+      if (done) return;
+      done = true;
+      timer.stop();
+      SK.speech.stop();
+      const sum = SK.summarise(items, responses, timer.elapsed());
+      if (opts.mode === 'test') items.forEach((it, k) => { if (!SK.isCorrect(it, responses[k])) SK.logMistake(it, responses[k]); });
+      if (!opts.noLog) SK.logSession(sum, opts.logExtra);
+      SK.logPractice(sum.seconds / 60, opts.title || 'Questions');
+      clear(el);
+      const card = SK.card(timeUp ? 'Time is up' : 'Results', SK.stats([['Correct', sum.correct + ' / ' + sum.total], ['Score', sum.pct + '%'], ['Time', SK.formatTime(sum.seconds)], ['Per question', SK.formatTime(sum.seconds / Math.max(1, sum.total))]]));
+      const topics = Object.entries(sum.byTopic);
+      if (topics.length > 1) card.appendChild(SK.table(['Topic', 'Right', 'Score'], topics.map(([t, v]) => [t, v.right + ' / ' + v.total, Math.round((100 * v.right) / v.total) + '%'])));
+      const again = h('div', { class: 'sk-row', style: { marginTop: '12px' } });
+      if (opts.onAgain) again.appendChild(SK.btn('Another set', opts.onAgain, '', { 'data-auto': 'once' }));
+      card.appendChild(again);
+      el.appendChild(card);
+      if (opts.review !== false) {
+        const rev = SK.card('Review');
+        items.forEach((it, k) => {
+          const ok = SK.isCorrect(it, responses[k]);
+          const box = h('div', { style: { borderTop: '1px solid var(--line)', paddingTop: '10px', marginTop: '10px' } });
+          box.appendChild(h('div', { class: 'sk-row' }, h('strong', { text: (k + 1) + '. ' + (ok ? 'Correct' : responses[k] === undefined ? 'Not answered' : 'Wrong') }), it.topic ? h('span', { class: 'sk-pill', text: it.topic }) : null));
+          const inner = h('div', {});
+          SK.drawItem(inner, it, responses[k], () => {}, true);
+          box.appendChild(inner);
+          if (it.explanation) box.appendChild(SK.note(it.explanation));
+          rev.appendChild(box);
+        });
+        el.appendChild(rev);
+      }
+      if (opts.onFinish) opts.onFinish(sum, responses);
+    }
+    draw();
+    return { finish: () => finish(false) };
+  };
+
+  // A start screen for question sets: choose a topic and a number of questions, then go.
+  SK.quizStarter = function (el, opts) {
+    // opts: { title, intro, topics: [..] or null, sizes: [5,10,20], make(topic, size, seed) -> items, mode, seconds(size) }
+    const pref = SK.store.get(SK.APP.name + '.starter', { topic: 'All', size: (opts.sizes || [10])[0], mode: opts.mode || 'practice' });
+    const startScreen = () => {
+      clear(el);
+      const card = SK.card(opts.title || 'Practice', opts.intro ? h('p', { class: 'sk-muted' }, SK.rich(opts.intro)) : null);
+      const row = h('div', { class: 'sk-row' });
+      if (opts.topics) row.appendChild(SK.select(['All'].concat(opts.topics), pref.topic, (v) => { pref.topic = v; }, 'Topic'));
+      if (opts.sizes) row.appendChild(SK.select(opts.sizes.map((n) => [n, n + ' questions']), pref.size, (v) => { pref.size = Number(v); }, 'Length'));
+      if (opts.modes !== false) row.appendChild(SK.select([['practice', 'Practice: answer after each'], ['test', 'Test: answers at the end, timed']], pref.mode, (v) => { pref.mode = v; }, 'Mode'));
+      card.appendChild(row);
+      card.appendChild(h('div', { style: { marginTop: '14px' } }, SK.btn('Start', go, '', { 'data-auto': 'once' })));
+      if (opts.extra) card.appendChild(opts.extra());
+      el.appendChild(card);
+    };
+    const go = () => {
+      SK.store.set(SK.APP.name + '.starter', pref);
+      const items = opts.make(pref.topic, pref.size, SK.seedNow());
+      if (!items.length) { el.appendChild(SK.note('No questions match that choice yet.', 'wrong')); return; }
+      SK.quiz(el, items, { title: opts.title, mode: pref.mode, seconds: pref.mode === 'test' && opts.seconds ? opts.seconds(items.length) : 0, onAgain: startScreen });
+    };
+    startScreen();
+  };
+
+  // ---------- flashcards with spaced repetition ----------
+  // cards: [{ id, front, back, extra, tag }]
+  SK.flashcards = function (el, cards, opts) {
+    opts = opts || {};
+    const key = SK.APP.name + '.srs' + (opts.deck ? '.' + opts.deck : '');
+    const byId = Object.fromEntries(cards.map((c) => [c.id, c]));
+    const ids = cards.map((c) => c.id);
+    let deck = SK.store.get(key, {});
+    const settings = SK.store.get(SK.APP.name + '.srsSettings', { newPerDay: opts.newPerDay || 15, tag: 'All', reverse: false });
+    const today = SK.dayKey();
+    const newToday = SK.store.get(SK.APP.name + '.newToday', { day: today, n: 0 });
+    if (newToday.day !== today) { newToday.day = today; newToday.n = 0; }
+    const started = Date.now();
+    SK.cleanup(() => { const m = (Date.now() - started) / 60000; if (m > 0.2) SK.logPractice(m, 'Flashcards'); });
+    function pool() { return settings.tag === 'All' ? ids : ids.filter((id) => byId[id].tag === settings.tag); }
+    function draw() {
+      clear(el);
+      const st = SK.srs.stats(pool(), deck);
+      const q = SK.srs.queue(pool(), deck, Date.now(), Math.max(0, settings.newPerDay - newToday.n));
+      const tags = [...new Set(cards.map((c) => c.tag).filter(Boolean))];
+      const top = SK.card(opts.title || 'Flashcards', SK.stats([['Due now', st.due], ['New left today', Math.max(0, settings.newPerDay - newToday.n)], ['Learning', st.learning], ['Known well', st.mature], ['In deck', st.total]]),
+        h('div', { class: 'sk-row' },
+          tags.length > 1 ? SK.select(['All'].concat(tags), settings.tag, (v) => { settings.tag = v; save(); draw(); }, 'Set') : null,
+          SK.select([[5, '5 new a day'], [10, '10 new a day'], [15, '15 new a day'], [25, '25 new a day'], [40, '40 new a day']], settings.newPerDay, (v) => { settings.newPerDay = Number(v); save(); draw(); }, 'New cards'),
+          opts.reversible ? SK.select([['0', 'Show the word'], ['1', 'Show the meaning']], settings.reverse ? '1' : '0', (v) => { settings.reverse = v === '1'; save(); draw(); }, 'Card side') : null));
+      el.appendChild(top);
+      if (!q.length) { el.appendChild(SK.card('All done for now', h('p', { class: 'sk-muted', text: 'Nothing is due. Come back later, raise the number of new cards, or browse the deck below.' }))); el.appendChild(browse()); return; }
+      const c = byId[q[0]];
+      let flipped = false;
+      const face = h('div', { class: 'sk-flash', tabindex: '0', role: 'button', 'aria-label': 'Card. Press to turn over.' });
+      const grades = h('div', { class: 'sk-grades sk-hidden' }, [[1, 'Again', 'bad'], [3, 'Hard', 'ghost'], [4, 'Good', ''], [5, 'Easy', 'good']].map(([g, label, cls]) =>
+        SK.btn(label, () => grade(c, g), cls, g === 4 ? { 'data-auto': '1' } : {})));
+      const turn = () => { flipped = true; drawFace(); grades.classList.remove('sk-hidden'); };
+      function drawFace() {
+        clear(face);
+        const front = settings.reverse ? c.back : c.front, back = settings.reverse ? c.front : c.back;
+        face.appendChild(h('div', { class: 'front' }, SK.rich(front)));
+        if (c.say && SK.speech.ok()) face.appendChild(SK.btn('Hear it', (e) => { e.stopPropagation(); SK.speech.say(c.say); }, 'ghost small'));
+        if (flipped) {
+          face.appendChild(h('div', { class: 'back' }, SK.rich(back)));
+          if (c.extra) face.appendChild(h('div', { class: 'sk-muted sk-small', style: { marginTop: '8px' } }, SK.rich(c.extra)));
+        } else face.appendChild(h('div', { class: 'sk-muted sk-small', style: { marginTop: '12px' }, text: 'Click or press Space to turn over' }));
+      }
+      face.addEventListener('click', turn);
+      face.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); turn(); } });
+      drawFace();
+      el.appendChild(SK.card(null, face, h('div', { class: 'sk-row', style: { marginTop: '10px' } }, SK.btn('Turn over', turn, 'ghost', { 'data-auto': '1' })), grades));
+      el.appendChild(browse());
+    }
+    function grade(c, g) {
+      if (!deck[c.id]) newToday.n++;
+      deck[c.id] = SK.srs.review(deck[c.id] || SK.srs.fresh(c.id), g);
+      if (g < 3) SK.logMistake({ id: c.id, type: 'card', stem: c.front, answer: c.back, topic: c.tag || 'Vocabulary' }, null);
+      save();
+      draw();
+    }
+    function save() { SK.store.set(key, deck); SK.store.set(SK.APP.name + '.srsSettings', settings); SK.store.set(SK.APP.name + '.newToday', newToday); }
+    function browse() {
+      const out = h('div', {});
+      const q = h('input', { type: 'text', placeholder: 'Search the deck', 'aria-label': 'Search the deck', style: { width: '100%' } });
+      const list = h('div', {});
+      const run = () => {
+        clear(list);
+        const term = SK.norm(q.value);
+        const hits = cards.filter((c) => !term || SK.norm(c.front).includes(term) || SK.norm(c.back).includes(term)).slice(0, 60);
+        list.appendChild(SK.table(['Card', 'Meaning', 'Status'], hits.map((c) => [h('strong', {}, SK.rich(c.front)), h('span', {}, SK.rich(c.back)), deck[c.id] ? (deck[c.id].interval >= 21 ? 'Known well' : 'Learning') : 'New'])));
+        if (!term && cards.length > 60) list.appendChild(h('p', { class: 'sk-muted sk-small', text: 'Showing 60 of ' + cards.length + '. Search to find others.' }));
+      };
+      q.addEventListener('input', run);
+      run();
+      out.appendChild(h('details', { class: 'sk-card' }, h('summary', { text: 'Browse all ' + cards.length + ' cards' }), h('div', { style: { marginTop: '10px' } }, q, list)));
+      return out;
+    }
+    draw();
+  };
+
+  // ---------- essay and email editor ----------
+  // opts: { key, prompt (string or node), minutes, target: [min,max] words, checklist: [..], analyse: true }
+  SK.writer = function (el, opts) {
+    const draftKey = SK.APP.name + '.draft.' + (opts.key || 'main');
+    const histKey = SK.APP.name + '.essays';
+    const area = h('textarea', { spellcheck: opts.spellcheck ? 'true' : 'false', 'aria-label': 'Your response', placeholder: 'Write here.' });
+    area.value = SK.store.get(draftKey, '');
+    const count = h('span', { class: 'sk-pill' });
+    const update = () => {
+      const n = SK.text.wordCount(area.value);
+      count.textContent = n + ' words' + (opts.target ? ' (aim for ' + opts.target[0] + ' to ' + opts.target[1] + ')' : '');
+      SK.store.set(draftKey, area.value);
+    };
+    area.addEventListener('input', update);
+    let timer = null;
+    const timeBox = h('span', {});
+    const startBtn = SK.btn(opts.minutes ? 'Start the ' + opts.minutes + ' minute timer' : 'Start', () => { startBtn.remove(); timer = SK.timer(opts.minutes * 60, () => { area.readOnly = true; submit(true); }); timeBox.appendChild(timer.el); area.focus(); }, 'ghost small');
+    const result = h('div', {});
+    const submit = (timeUp) => {
+      // Nothing to judge yet: say so instead of showing a page of zeros and saving an empty response.
+      if (!timeUp && SK.text.wordCount(area.value) < 10) { clear(result); result.appendChild(SK.note('Write at least a few sentences first, then ask for feedback.', 'wrong')); return; }
+      if (timer) timer.stop();
+      const a = SK.text.analyse(area.value);
+      const hist = SK.store.get(histKey, []);
+      hist.push({ at: Date.now(), prompt: typeof opts.prompt === 'string' ? opts.prompt : opts.promptText || '', text: area.value, words: a.words, minutes: timer ? Math.round(timer.elapsed() / 6) / 10 : null });
+      SK.store.set(histKey, hist.slice(-100));
+      SK.logPractice(timer ? timer.elapsed() / 60 : 5, 'Writing');
+      clear(result);
+      result.appendChild(SK.feedbackFor(a, opts, timeUp));
+      if (opts.onSubmit) opts.onSubmit(a, area.value);
+    };
+    clear(el);
+    el.appendChild(SK.card(opts.title || 'Write', opts.prompt ? h('div', { class: 'sk-passage', style: { marginBottom: '12px' } }, typeof opts.prompt === 'string' ? SK.rich(opts.prompt) : opts.prompt) : null,
+      h('div', { class: 'sk-row', style: { marginBottom: '8px' } }, count, opts.minutes ? startBtn : null, timeBox),
+      area,
+      h('div', { class: 'sk-row', style: { marginTop: '10px' } },
+        SK.btn('Get feedback', () => submit(false), '', { 'data-auto': 'once' }),
+        SK.btn('Save as text file', () => SK.download((opts.key || 'response') + '.txt', area.value), 'ghost'),
+        SK.confirmTwice(SK.btn('Clear', null, 'ghost'), 'Clear', () => { area.value = ''; update(); }))));
+    el.appendChild(result);
+    update();
+    return { area, submit };
+  };
+  // Feedback a program can give honestly: counts and patterns, not a score.
+  SK.feedbackFor = function (a, opts, timeUp) {
+    const notes = [];
+    if (opts.target) {
+      if (a.words < opts.target[0]) notes.push('This is ' + a.words + ' words, below the ' + opts.target[0] + ' you are aiming for. Develop your points with a reason and an example each.');
+      else if (a.words > opts.target[1] * 1.4) notes.push('At ' + a.words + ' words this is long. Check every paragraph still answers the task.');
+      else notes.push('Length is in range: ' + a.words + ' words.');
+    }
+    if (opts.paragraphs && a.paragraphs < opts.paragraphs) notes.push('Only ' + a.paragraphs + ' paragraph' + (a.paragraphs === 1 ? '' : 's') + '. Leave a blank line between paragraphs so each idea has its own.');
+    if (a.sentences && a.meanSentence > 30) notes.push('Sentences average ' + a.meanSentence + ' words. Split some of the longest.');
+    if (a.sentences > 4 && a.sentenceSpread < 4) notes.push('Your sentences are all about the same length. Mix short and long sentences.');
+    if (a.transitions.length < 3 && a.words > 120) notes.push('Few linking words. Signal how ideas connect: however, for example, as a result.');
+    if (a.passive.length > Math.max(3, a.sentences / 3)) notes.push(a.passive.length + ' passive phrases, such as "' + a.passive[0] + '". Prefer active verbs where the doer matters.');
+    if (a.repeated.length) notes.push('Repeated words: ' + a.repeated.slice(0, 5).map(([w, n]) => w + ' (' + n + ')').join(', ') + '.');
+    const box = SK.card(timeUp ? 'Time is up: feedback' : 'Feedback',
+      SK.stats([['Words', a.words], ['Sentences', a.sentences], ['Paragraphs', a.paragraphs], ['Words per sentence', a.meanSentence], ['Linking words', a.transitions.length]]),
+      h('ul', {}, notes.map((n) => h('li', { text: n }))),
+      a.transitions.length ? h('p', { class: 'sk-small sk-muted', text: 'Linking words found: ' + a.transitions.join(', ') }) : null,
+      h('p', { class: 'sk-small sk-muted', text: 'This checks length and patterns only. It cannot judge your ideas or grammar the way a trained rater does, so use the checklist too.' }));
+    if (opts.checklist) box.appendChild(SK.checklist(opts.checklist, SK.APP.name + '.check.' + (opts.key || 'main')));
+    return box;
+  };
+  SK.checklist = function (items, key) {
+    const state = SK.store.get(key, {});
+    return h('div', { style: { marginTop: '10px' } }, h('h3', { text: 'Check your own response' }), items.map((t, i) => h('label', { class: 'sk-choice', style: { marginBottom: '6px' } },
+      h('input', { type: 'checkbox', checked: !!state[i], onchange: (e) => { state[i] = e.target.checked; SK.store.set(key, state); } }), h('span', { text: t }))));
+  };
+
+  // ---------- speech: the computer reads aloud with the voices built into Windows or the browser ----------
+  SK.speech = {
+    ok: () => typeof speechSynthesis !== 'undefined',
+    voices() { return SK.speech.ok() ? speechSynthesis.getVoices().filter((v) => v.localService && /^en/i.test(v.lang)) : []; },
+    settings() { return SK.store.get('suite.voice', { rate: 0.95, a: '', b: '' }); },
+    stop() { if (SK.speech.ok()) speechSynthesis.cancel(); },
+    // text may be a string or a list of [speaker, line]; speakers alternate between two voices.
+    say(text, opts) {
+      opts = opts || {};
+      if (!SK.speech.voices().length) { if (opts.onend) opts.onend(); return; }
+      speechSynthesis.cancel();
+      const st = SK.speech.settings();
+      const vs = SK.speech.voices();
+      const find = (name, fallback) => vs.find((v) => v.name === name) || vs[fallback] || null;
+      const lines = Array.isArray(text) ? text : [[null, text]];
+      const speakers = [...new Set(lines.map((l) => l[0]).filter(Boolean))];
+      lines.forEach(([who, line], k) => {
+        const u = new SpeechSynthesisUtterance(line);
+        const second = speakers.indexOf(who) % 2 === 1;
+        const v = second ? find(st.b, Math.min(1, vs.length - 1)) : find(st.a, 0);
+        if (v) u.voice = v;
+        u.rate = (opts.rate || st.rate) * (opts.rateScale || 1);
+        if (k === lines.length - 1 && opts.onend) u.onend = opts.onend;
+        speechSynthesis.speak(u);
+      });
+    },
+  };
+  // audio: { text: string, or lines: [[speaker, line]], title }
+  SK.audioText = (audio) => (audio.lines ? audio.lines.map(([w, l]) => (w ? w + ': ' : '') + l).join('\n') : audio.text);
+  SK.audioPlayer = function (audio, o) {
+    o = o || {};
+    const plays = { n: 0 };
+    const status = h('span', { class: 'sk-small sk-muted' });
+    const playBtn = SK.btn('Play', () => {
+      if (o.maxPlays && plays.n >= o.maxPlays) { status.textContent = 'On the test you hear it once.'; return; }
+      if (!SK.speech.voices().length) { status.textContent = SK.audioText(audio); return; }
+      plays.n++;
+      status.textContent = 'Playing…';
+      SK.speech.say(audio.lines || audio.text, { onend: () => { status.textContent = 'Played ' + plays.n + (plays.n === 1 ? ' time' : ' times'); } });
+    }, 'small');
+    if (!SK.speech.ok()) return SK.note('This browser cannot read aloud. The words are shown instead:\n' + SK.audioText(audio));
+    return h('div', { class: 'sk-row', style: { marginBottom: '10px' } }, h('span', { text: '🔊 ' + (audio.title || 'Listen') }), playBtn, SK.btn('Stop', () => SK.speech.stop(), 'ghost small'), status, h('details', {}, h('summary', {}, 'Transcript'), h('p', { text: SK.audioText(audio) })));
+  };
+  SK.voicePicker = function () {
+    const st = SK.speech.settings();
+    const box = h('div', { class: 'sk-row' });
+    const draw = () => {
+      clear(box);
+      const vs = SK.speech.voices();
+      if (!vs.length) { box.appendChild(h('span', { class: 'sk-muted sk-small', text: 'No English voices found yet. In Windows, add one under Settings, Time and language, Speech.' })); return; }
+      const opts = [['', 'Default']].concat(vs.map((v) => [v.name, v.name + ' (' + v.lang + ')']));
+      box.append(SK.select(opts, st.a, (v) => { st.a = v; SK.store.set('suite.voice', st); }, 'Voice 1'),
+        SK.select(opts, st.b, (v) => { st.b = v; SK.store.set('suite.voice', st); }, 'Voice 2'),
+        SK.select([[0.75, 'Slow'], [0.9, 'A little slow'], [0.95, 'Normal'], [1.1, 'Fast'], [1.25, 'Very fast']], st.rate, (v) => { st.rate = Number(v); SK.store.set('suite.voice', st); }, 'Speed'),
+        SK.btn('Test', () => SK.speech.say([['A', 'This is the first voice.'], ['B', 'And this is the second voice.']]), 'ghost small'));
+    };
+    draw();
+    if (SK.speech.ok()) speechSynthesis.addEventListener('voiceschanged', draw);
+    return box;
+  };
+
+  // ---------- recording your voice, kept in this browser profile ----------
+  const DB = 'sk-recordings';
+  function db() {
+    return new Promise((res, rej) => {
+      const r = indexedDB.open(DB, 1);
+      r.onupgradeneeded = () => r.result.createObjectStore('clips', { keyPath: 'id' });
+      r.onsuccess = () => res(r.result);
+      r.onerror = () => rej(r.error);
+    });
+  }
+  SK.clips = {
+    async save(clip) { const d = await db(); return new Promise((res, rej) => { const t = d.transaction('clips', 'readwrite'); t.objectStore('clips').put(clip); t.oncomplete = () => res(); t.onerror = () => rej(t.error); }); },
+    async list() { const d = await db(); return new Promise((res, rej) => { const r = d.transaction('clips').objectStore('clips').getAll(); r.onsuccess = () => res(r.result.sort((a, b) => b.at - a.at)); r.onerror = () => rej(r.error); }); },
+    async remove(id) { const d = await db(); return new Promise((res) => { const t = d.transaction('clips', 'readwrite'); t.objectStore('clips').delete(id); t.oncomplete = () => res(); }); },
+  };
+  // opts: { prep: seconds, seconds: max speaking time, label, onDone(blob, seconds) }
+  SK.recorder = function (opts) {
+    const box = h('div', {});
+    const status = h('div', { class: 'sk-row' });
+    const player = h('div', {});
+    box.append(status, player);
+    let rec = null, stream = null, chunks = [], t0 = 0, iv = null;
+    const can = !!(navigator.mediaDevices && window.MediaRecorder);
+    const stopAll = () => { clearInterval(iv); if (rec && rec.state !== 'inactive') rec.stop(); if (stream) stream.getTracks().forEach((t) => t.stop()); };
+    SK.cleanup(stopAll);
+    const idle = () => {
+      clear(status);
+      if (!can) { status.appendChild(SK.note('Recording needs a microphone and a browser that allows it. You can still practise aloud with the timer.', 'wrong')); return; }
+      status.appendChild(SK.btn(opts.prep ? 'Start: ' + opts.prep + ' s to prepare' : 'Start recording', begin, '', {}));
+    };
+    const begin = async () => {
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { clear(status); status.appendChild(SK.note('The microphone could not be used: ' + e.message, 'wrong')); return; }
+      let p = opts.prep || 0;
+      const go = () => {
+        chunks = [];
+        rec = new MediaRecorder(stream);
+        rec.ondataavailable = (e) => chunks.push(e.data);
+        rec.onstop = () => {
+          const secs = (Date.now() - t0) / 1000;
+          const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' });
+          stream.getTracks().forEach((t) => t.stop());
+          clear(player);
+          player.appendChild(h('audio', { controls: true, src: URL.createObjectURL(blob), style: { width: '100%', marginTop: '8px' } }));
+          idle();
+          if (opts.onDone) opts.onDone(blob, secs);
+        };
+        rec.start();
+        t0 = Date.now();
+        const tick = () => {
+          const used = (Date.now() - t0) / 1000;
+          clear(status);
+          status.append(h('strong', { text: '● Recording ' + SK.formatTime(used) + (opts.seconds ? ' of ' + SK.formatTime(opts.seconds) : '') }), SK.btn('Stop', () => { clearInterval(iv); rec.stop(); }, 'bad small'));
+          if (opts.seconds && used >= opts.seconds) { clearInterval(iv); rec.stop(); }
+        };
+        iv = setInterval(tick, 250);
+        tick();
+      };
+      if (p > 0) {
+        const prepTick = () => { clear(status); status.appendChild(h('strong', { text: 'Prepare: ' + p + ' s' })); if (p-- <= 0) { clearInterval(iv); go(); } };
+        prepTick();
+        iv = setInterval(prepTick, 1000);
+      } else go();
+    };
+    idle();
+    return box;
+  };
+
+  // ---------- charts and figures, drawn as SVG ----------
+  SK.chart = {
+    bars(data, opts) {
+      opts = opts || {};
+      const W = 640, H = 240, L = 44, B = 36, T = 12;
+      const max = Math.max(1, ...data.map((d) => d.value)) * 1.1;
+      const bw = (W - L - 10) / Math.max(1, data.length);
+      return s('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'sk-chart', role: 'img', 'aria-label': opts.label || 'Bar chart', style: 'width:100%;height:auto' },
+        s('line', { x1: L, y1: H - B, x2: W - 6, y2: H - B, class: 'axis' }),
+        [0, 0.5, 1].map((f) => s('text', { x: L - 6, y: H - B - f * (H - B - T) + 4, 'text-anchor': 'end' }, String(SK.round((max / 1.1) * f, opts.dp || 0)))),
+        data.map((d, i) => [s('rect', { x: L + i * bw + bw * 0.15, y: H - B - (d.value / max) * (H - B - T), width: bw * 0.7, height: (d.value / max) * (H - B - T), class: 'mark', rx: 3 }, s('title', {}, d.label + ': ' + d.value)),
+          s('text', { x: L + i * bw + bw / 2, y: H - B + 16, 'text-anchor': 'middle' }, String(d.label).slice(0, 10))]));
+    },
+    line(points, opts) {
+      opts = opts || {};
+      const W = 640, H = 220, L = 40, B = 30, T = 12;
+      if (points.length < 2) return h('p', { class: 'sk-muted sk-small', text: 'A trend line appears after two or more sessions.' });
+      const lo = opts.min !== undefined ? opts.min : Math.min(...points.map((p) => p.y)), hi = opts.max !== undefined ? opts.max : Math.max(...points.map((p) => p.y));
+      const span = hi - lo || 1;
+      const x = (i) => L + (i / (points.length - 1)) * (W - L - 12);
+      const y = (v) => H - B - ((v - lo) / span) * (H - B - T);
+      return s('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'sk-chart', role: 'img', 'aria-label': opts.label || 'Trend', style: 'width:100%;height:auto' },
+        s('line', { x1: L, y1: H - B, x2: W - 6, y2: H - B, class: 'axis' }),
+        s('text', { x: L - 6, y: y(hi) + 4, 'text-anchor': 'end' }, String(hi)), s('text', { x: L - 6, y: y(lo) + 4, 'text-anchor': 'end' }, String(lo)),
+        s('polyline', { points: points.map((p, i) => x(i) + ',' + y(p.y)).join(' '), class: 'line' }),
+        points.map((p, i) => s('circle', { cx: x(i), cy: y(p.y), r: 3.5, class: 'mark' }, s('title', {}, (p.label || '') + ': ' + p.y))),
+        s('text', { x: L, y: H - 8 }, points[0].label || ''), s('text', { x: W - 8, y: H - 8, 'text-anchor': 'end' }, points[points.length - 1].label || ''));
+    },
+  };
+  SK.figures = {};   // filled by apps that draw figures (geometry, data, coordinate plane)
+
+  // ---------- the two tabs every app has ----------
+  function renderProgress(el) {
+    const mine = SK.store.get('suite.sessions', []).filter((x) => x.app === SK.APP.name);
+    const practice = SK.store.get('suite.practice', []).filter((x) => x.app === SK.APP.name);
+    const days = [...new Set(practice.map((p) => p.day).concat(mine.map((m) => m.day)))];
+    const minutes = SK.round(SK.sum(practice.map((p) => p.minutes)), 0);
+    const right = SK.sum(mine.map((m) => m.correct)), total = SK.sum(mine.map((m) => m.total));
+    const card = SK.card('Your progress in this app', SK.stats([['Sessions', mine.length], ['Answers', total], ['Accuracy', total ? Math.round((100 * right) / total) + '%' : '-'], ['Minutes', minutes], ['Day streak', SK.streak(days)]]));
+    if (mine.length) {
+      card.appendChild(h('h3', { text: 'Accuracy by session' }));
+      card.appendChild(SK.chart.line(mine.slice(-30).map((m) => ({ y: m.total ? Math.round((100 * m.correct) / m.total) : 0, label: m.day })), { min: 0, max: 100, label: 'Accuracy by session' }));
+      const weak = SK.weakAreas(mine.map((m) => Object.assign({}, m, { exam: '' })), 3);
+      if (weak.length) card.appendChild(SK.table(['Topic', 'Answers', 'Accuracy'], weak.slice(0, 8).map((w) => [w.topic.trim(), w.total, w.pct + '%'])));
+    } else card.appendChild(h('p', { class: 'sk-muted', text: 'Finish a practice set and your results appear here.' }));
+    if (SK.APP.progress) SK.APP.progress(card);
+    el.appendChild(card);
+    el.appendChild(SK.card('Your data', h('p', { class: 'sk-muted sk-small', text: SK.store.desktop ? 'Saved in your user folder on this computer, shared by every app in the suite. Nothing is sent anywhere.' : 'Saved in this browser on this device, for this practice page. Clearing browser data deletes it, so save a backup now and then.' }),
+      h('div', { class: 'sk-row' },
+        SK.btn('Save a backup', () => { const all = {}; SK.store.keys().forEach((k) => { all[k] = SK.store.get(k); }); SK.download('study-suite-backup-' + SK.dayKey() + '.json', JSON.stringify(all, null, 1), 'application/json'); }, 'ghost'),
+        restoreButton(),
+        SK.confirmTwice(SK.btn('Reset this app', null, 'ghost'), 'Reset this app', () => {
+          SK.store.keys().filter((k) => k.startsWith(SK.APP.name + '.')).forEach((k) => SK.store.remove(k));
+          ['suite.sessions', 'suite.practice', 'suite.mistakes'].forEach((k) => SK.store.set(k, SK.store.get(k, []).filter((x) => x.app !== SK.APP.name)));
+          SK.show('progress');
+        }))));
+  }
+  function restoreButton() {
+    const inp = h('input', { type: 'file', accept: '.json,application/json', class: 'sk-hidden', onchange: async (e) => {
+      const f = e.target.files[0]; if (!f) return;
+      try { const data = JSON.parse(await f.text()); if (typeof data !== 'object' || Array.isArray(data)) throw new Error('not a backup file'); Object.entries(data).forEach(([k, v]) => { if (/^[\w.-]{1,80}$/.test(k)) SK.store.set(k, v); }); SK.show('progress'); }
+      catch (err) { SK.warn('That file could not be restored: ' + err.message); }
+    } });
+    return h('span', {}, inp, SK.btn('Restore a backup', () => inp.click(), 'ghost'));
+  }
+  function renderAbout(el) {
+    const A = SK.APP;
+    el.appendChild(SK.card('About ' + A.title, h('p', {}, SK.rich(A.about || A.desc)),
+      A.how ? h('div', {}, h('h3', { text: 'How to use it' }), h('ol', {}, A.how.map((x) => h('li', {}, SK.rich(x))))) : null,
+      A.sources ? h('div', {}, h('h3', { text: 'Where the content comes from' }), h('p', { class: 'sk-small' }, SK.rich(A.sources))) : null,
+      h('h3', { text: 'Good to know' }),
+      h('ul', { class: 'sk-small' },
+        h('li', { text: 'All practice questions, passages and word definitions in this suite were written for it. None are official ETS questions. For official practice, use the free and paid materials on ets.org.' }),
+        h('li', { text: 'Test formats change. This suite follows the GRE General Test as shortened in September 2023 and the TOEFL iBT as updated in January 2026. Check ets.org before your test.' }),
+        h('li', { text: 'This app works offline. Speech uses the voices on your computer.' })),
+      h('p', { class: 'sk-small sk-muted', text: 'Part of the GRE and TOEFL Study Suite by JANIN A APURBA. MIT licence.' })));
+  }
+})();
+
+</script>
+<script>
+/* sk-apps.js: building blocks that many apps share: word quizzes made from a word list, passage and listening sets,
+   the error log, the score log and the study planner. Question builders here have no page code, so Node tests them. */
+(function (root) {
+  'use strict';
+  const SK = root.SK || require('./sk-core.js');
+
+  // ---------- questions made from word lists ----------
+  // words: [{ id, w, d, e, pos, syn }]. kind: meaning | word | blank | synonym
+  SK.blankOut = function (sentence, word) {
+    const stem = word.toLowerCase().slice(0, Math.max(3, word.length - (word.length > 6 ? 3 : 2)));
+    const re = new RegExp('\\b(' + stem.replace(/[-]/g, '\\-') + '[a-z\\-]*)', 'i');
+    const m = sentence.match(re);
+    return m ? sentence.slice(0, m.index) + '_____' + sentence.slice(m.index + m[1].length) : null;
+  };
+  SK.wordItem = function (r, words, target, kind) {
+    const others = SK.shuffle(r, words.filter((x) => x.id !== target.id && x.w.toLowerCase() !== target.w.toLowerCase()));
+    const samePos = others.filter((x) => x.pos === target.pos);
+    const pool = (samePos.length >= 4 ? samePos : others).slice(0, 12);
+    const four = (f) => { const out = []; for (const o of pool) { const v = f(o); if (v && v !== f(target) && !out.includes(v)) out.push(v); if (out.length === 4) break; } return out; };
+    let it;
+    if (kind === 'meaning') it = { stem: 'What does **' + target.w + '** mean?', choices: [target.d].concat(four((o) => o.d)) };
+    else if (kind === 'word') it = { stem: 'Which word means: *' + target.d + '*?', choices: [target.w].concat(four((o) => o.w)) };
+    else if (kind === 'blank') {
+      const s = SK.blankOut(target.e, target.w);
+      if (!s) return SK.wordItem(r, words, target, 'word');
+      it = { stem: 'Which word, in the right form, completes the sentence?\n' + s, choices: [target.w].concat(four((o) => o.w)) };
+    } else if (kind === 'synonym') {
+      const syn = (target.syn || []).filter((x) => !x.includes(' '))[0] || (target.syn || [])[0];
+      if (!syn) return SK.wordItem(r, words, target, 'meaning');
+      const avoid = new Set([target.w].concat(target.syn || []).map((x) => x.toLowerCase()));
+      const wrong = [];
+      for (const o of pool) for (const x of [o.w].concat(o.syn || [])) { if (!avoid.has(x.toLowerCase()) && !wrong.includes(x) && wrong.length < 4 && !(o.syn || []).some((y) => avoid.has(y.toLowerCase()))) wrong.push(x); }
+      it = { stem: 'Which word is closest in meaning to **' + target.w + '**?', choices: [syn].concat(wrong.slice(0, 4)) };
+    }
+    if (it.choices.length < 5) return null;
+    return SK.shuffleItem(r, Object.assign({ id: 'wq-' + kind + '-' + target.id, type: 'single', topic: target.tag || (target.set ? 'Set ' + target.set : 'Vocabulary'), answer: 0,
+      explanation: '**' + target.w + '** (' + (target.pos || 'word') + '): ' + target.d + '.' + (target.e ? ' Example: ' + target.e : '') }, it));
+  };
+  SK.wordItems = function (words, n, seed, kinds) {
+    const r = SK.rng(seed);
+    const out = [];
+    for (const t of SK.shuffle(r, words)) {
+      const it = SK.wordItem(r, words, t, kinds[out.length % kinds.length]);
+      if (it) out.push(it);
+      if (out.length >= n) break;
+    }
+    return out;
+  };
+  SK.wordCards = (words) => words.map((x) => ({ id: x.id, front: x.w, back: x.d, extra: (x.pos ? '*' + x.pos + '*. ' : '') + (x.e || '') + (x.syn && x.syn.length ? '\nSimilar: ' + x.syn.join(', ') : ''), tag: x.tag || (x.set ? 'Set ' + x.set : ''), say: x.w }));
+
+  // ---------- passages and listening ----------
+  SK.passageItems = (passages) => passages.flatMap((p) => p.questions.map((q) => Object.assign({ stem: '' }, q, { passage: p.text, passageTitle: p.title, group: p.id, topic: q.topic || p.subject || 'Reading' })));
+  SK.listeningItems = (sets) => sets.flatMap((p) => p.questions.map((q) => Object.assign({}, q, { group: p.id, audio: { title: p.title, lines: p.lines, text: p.text }, topic: q.topic || p.kind })));
+  // Take whole passages (all of their questions together) until about n questions.
+  SK.takeGroups = function (r, items, n) {
+    const groups = {};
+    items.forEach((it) => { (groups[it.group] = groups[it.group] || []).push(it); });
+    const out = [];
+    for (const g of SK.shuffle(r, Object.keys(groups))) { if (out.length >= n) break; out.push(...groups[g]); }
+    return out.map((it) => SK.shuffleItem(r, it));
+  };
+  SK.fromBank = (r, bank, topic, n) => SK.sample(r, bank.filter((x) => topic === 'All' || !topic || x.topic === topic), n).map((x) => SK.shuffleItem(r, x));
+  SK.topicsOf = (bank) => [...new Set(bank.map((x) => x.topic).filter(Boolean))];
+
+  // ---------- planning ----------
+  SK.daysLeft = (testDay, today) => SK.daysBetween(today || SK.dayKey(), testDay);
+
+  // Tab makers: plain objects whose render runs only in the page.
+  // A practice tab over a fixed bank of questions.
+  SK.bankTab = (id, label, bankFn, opts) => ({ id, label, render(el, ctx) {
+    const bank = bankFn(ctx);
+    SK.quizStarter(el, Object.assign({ title: label, topics: SK.topicsOf(bank).length > 1 ? SK.topicsOf(bank) : null, sizes: [5, 10, 20],
+      make: (topic, size, seed) => SK.fromBank(SK.rng(seed), bank, topic, size), seconds: (n) => n * 90 }, opts || {}));
+  } });
+  // A practice tab over generated quant questions.
+  SK.quantTab = (id, label, groups, opts) => ({ id, label, render(el) {
+    const names = groups.flatMap((g) => SK.QUANT_TOPICS[g] || [g]);
+    SK.quizStarter(el, Object.assign({ title: label, sizes: [5, 10, 15, 20], make: (topic, size, seed) => SK.makeQuant(names, size, seed), seconds: (n) => n * 105,
+      intro: 'Questions are generated, so every set is new. Each one comes with a worked solution.' }, opts || {}));
+  } });
+  SK.cardsTab = (id, label, cardsFn, opts) => ({ id, label, render(el, ctx) { SK.flashcards(el, cardsFn(ctx), Object.assign({ title: label }, opts || {})); } });
+  SK.wordQuizTab = (id, label, wordsFn, kinds) => ({ id, label, render(el, ctx) {
+    const words = wordsFn(ctx);
+    const sets = [...new Set(words.map((w) => (w.tag || (w.set ? 'Set ' + w.set : '')))).values()].filter(Boolean);
+    SK.quizStarter(el, { title: label, topics: sets.length > 1 ? sets : null, sizes: [10, 20, 30],
+      make: (topic, size, seed) => SK.wordItems(words.filter((w) => topic === 'All' || (w.tag || 'Set ' + w.set) === topic), size, seed, kinds || ['meaning', 'word', 'blank', 'synonym']), seconds: (n) => n * 40 });
+  } });
+
+  if (typeof window === 'undefined') { if (typeof module !== 'undefined') module.exports = SK; return; }
+
+  // ---------- page parts below ----------
+  const h = SK.h;
+  // The suite-wide error log, optionally for one exam.
+  SK.mistakesView = function (el, exam) {
+    const all = SK.store.get('suite.mistakes', []);
+    const mine = all.filter((m) => !exam || m.exam === exam || m.exam === 'BOTH');
+    const notes = SK.store.get(SK.APP.name + '.notes', {});
+    const apps = [...new Set(mine.map((m) => m.title))];
+    let filter = 'All';
+    const list = h('div', {});
+    const draw = () => {
+      SK.clear(list);
+      const rows = mine.filter((m) => filter === 'All' || m.title === filter).slice().reverse();
+      if (!rows.length) { list.appendChild(h('p', { class: 'sk-muted', text: 'No mistakes logged yet. Wrong answers in any app of the suite appear here.' })); return; }
+      const retry = rows.filter((m) => m.item && m.item.type && m.item.type !== 'card').slice(0, 20);
+      if (retry.length) list.appendChild(h('div', { class: 'sk-row', style: { marginBottom: '10px' } }, SK.btn('Retry ' + retry.length + ' of these', () => SK.quiz(el, retry.map((m) => m.item), { title: 'Retry mistakes', mode: 'practice', noLog: false }), '', { 'data-auto': 'once' })));
+      list.appendChild(SK.table(['When', 'App', 'Topic', 'Question', 'Your note'], rows.slice(0, 80).map((m) => {
+        const key = m.app + ':' + m.id;
+        const inp = h('input', { type: 'text', value: notes[key] || '', placeholder: 'Why did I miss it?', 'aria-label': 'Note', onchange: (e) => { notes[key] = e.target.value; SK.store.set(SK.APP.name + '.notes', notes); } });
+        return [new Date(m.at).toLocaleDateString(), m.title, m.topic || '', h('span', { class: 'sk-small' }, SK.rich(String((m.item && (m.item.stem || m.item.say)) || m.id).slice(0, 140))), inp];
+      })));
+    };
+    SK.clear(el);
+    el.appendChild(SK.card('Mistakes' + (exam ? ' in ' + exam + ' apps' : ''), SK.stats([['Logged', mine.length], ['This week', mine.filter((m) => Date.now() - m.at < 7 * 86400000).length], ['Apps', apps.length]]),
+      apps.length > 1 ? SK.select(['All'].concat(apps), 'All', (v) => { filter = v; draw(); }, 'From app') : null, list));
+    draw();
+  };
+
+  // A simple log of practice test scores with a trend chart.
+  SK.scoreLog = function (el, opts) {
+    const key = SK.APP.name + '.scores';
+    const scores = SK.store.get(key, []);
+    const form = h('div', { class: 'sk-row' });
+    const inputs = {};
+    const date = h('input', { type: 'date', value: SK.dayKey(), 'aria-label': 'Date' });
+    form.appendChild(SK.field('Date', date));
+    for (const f of opts.fields) { inputs[f.key] = h('input', { type: 'number', min: f.min, max: f.max, step: f.step || 1, style: { width: '8ch' }, 'aria-label': f.label }); form.appendChild(SK.field(f.label + ' (' + f.min + '–' + f.max + ')', inputs[f.key])); }
+    const source = h('input', { type: 'text', placeholder: 'e.g. official practice test 1', 'aria-label': 'Source' });
+    form.appendChild(SK.field('Source', source));
+    const msg = h('div', {});
+    const add = () => {
+      const row = { day: date.value || SK.dayKey(), source: source.value };
+      for (const f of opts.fields) {
+        const v = Number(inputs[f.key].value);
+        if (inputs[f.key].value === '' ) continue;
+        if (!(v >= f.min && v <= f.max) || (f.step && Math.round(v / f.step) * f.step !== v && Math.abs(Math.round(v / f.step) * f.step - v) > 1e-9)) { SK.clear(msg).appendChild(SK.note(f.label + ' must be between ' + f.min + ' and ' + f.max + (f.step && f.step !== 1 ? ' in steps of ' + f.step : '') + '.', 'wrong')); return; }
+        row[f.key] = v;
+      }
+      if (Object.keys(row).length <= 2) { SK.clear(msg).appendChild(SK.note('Enter at least one score.', 'wrong')); return; }
+      scores.push(row); scores.sort((a, b) => (a.day < b.day ? -1 : 1));
+      SK.store.set(key, scores);
+      SK.scoreLog(el, opts);
+    };
+    SK.clear(el);
+    const card = SK.card('Add a practice score', form, h('div', { style: { marginTop: '10px' } }, SK.btn('Add score', add)), msg);
+    el.appendChild(card);
+    const target = SK.store.get(key + '.target', {});
+    const tcard = SK.card('Targets', h('div', { class: 'sk-row' }, opts.fields.map((f) => SK.field(f.label + ' target', h('input', { type: 'number', min: f.min, max: f.max, step: f.step || 1, value: target[f.key] || '', style: { width: '8ch' }, onchange: (e) => { target[f.key] = Number(e.target.value) || undefined; SK.store.set(key + '.target', target); } })))));
+    el.appendChild(tcard);
+    const hist = SK.card('History');
+    if (!scores.length) hist.appendChild(h('p', { class: 'sk-muted', text: 'No scores yet.' }));
+    else {
+      for (const f of opts.fields) {
+        const pts = scores.filter((s) => s[f.key] !== undefined).map((s) => ({ y: s[f.key], label: s.day }));
+        if (!pts.length) continue;
+        const last = pts[pts.length - 1].y;
+        hist.appendChild(h('h3', { text: f.label + ': latest ' + last + (target[f.key] ? ', target ' + target[f.key] + ' (' + (last >= target[f.key] ? 'reached' : (SK.round(target[f.key] - last, 1)) + ' to go') + ')' : '') }));
+        hist.appendChild(SK.chart.line(pts, { min: f.min, max: f.max, label: f.label + ' over time' }));
+      }
+      hist.appendChild(SK.table(['Date', 'Source'].concat(opts.fields.map((f) => f.label)), scores.slice().reverse().map((s) => [s.day, s.source || ''].concat(opts.fields.map((f) => (s[f.key] === undefined ? '' : s[f.key]))))));
+      hist.appendChild(SK.confirmTwice(SK.btn('Delete the last score', null, 'ghost small'), 'Delete the last score', () => { scores.pop(); SK.store.set(key, scores); SK.scoreLog(el, opts); }));
+    }
+    el.appendChild(hist);
+  };
+
+  // Week-by-week plan from a test date, hours per week and how strong each area feels.
+  SK.plannerView = function (el, opts) {
+    const key = SK.APP.name + '.plan';
+    const st = SK.store.get(key, { test: SK.addDays(SK.dayKey(), 56), hours: 8, conf: Object.fromEntries(opts.areas.map((a) => [a.name, 3])), done: {} });
+    const draw = () => {
+      SK.clear(el);
+      const date = h('input', { type: 'date', value: st.test, onchange: (e) => { st.test = e.target.value; save(); } });
+      const hours = h('input', { type: 'number', min: 1, max: 60, value: st.hours, style: { width: '7ch' }, onchange: (e) => { st.hours = Math.max(1, Math.min(60, Number(e.target.value) || 1)); save(); } });
+      el.appendChild(SK.card('Your plan', h('div', { class: 'sk-row' }, SK.field('Test date', date), SK.field('Hours a week', hours)),
+        h('h3', { text: 'How confident are you in each area?' }),
+        h('div', { class: 'sk-grid' }, opts.areas.map((a) => SK.select([[1, '1: very weak'], [2, '2: weak'], [3, '3: okay'], [4, '4: good'], [5, '5: strong']], st.conf[a.name], (v) => { st.conf[a.name] = Number(v); save(); }, a.name)))));
+      const days = SK.daysLeft(st.test);
+      if (days < 1) { el.appendChild(SK.note('Choose a test date in the future.', 'wrong')); return; }
+      const plan = SK.planWeeks(SK.dayKey(), st.test, opts.areas.map((a) => ({ name: a.name, weight: 6 - (st.conf[a.name] || 3), tasks: a.tasks })), st.hours);
+      const done = Object.values(st.done).filter(Boolean).length;
+      const card = SK.card(days + ' days to go', SK.stats([['Weeks', plan.length], ['Hours planned', plan.length * st.hours], ['Weeks done', done]]));
+      plan.forEach((w) => card.appendChild(h('label', { class: 'sk-choice', style: { marginBottom: '6px' } },
+        h('input', { type: 'checkbox', checked: !!st.done[w.week], onchange: (e) => { st.done[w.week] = e.target.checked; save(); } }),
+        h('span', {}, h('strong', { text: 'Week ' + w.week + ' (from ' + w.start + '): ' + w.focus }), h('br'), h('span', { class: 'sk-small sk-muted', text: w.tasks.join(' · ') + (w.tasks.length ? ' · ' : '') + w.hours + ' hours' })))));
+      card.appendChild(h('p', { class: 'sk-small sk-muted', text: 'Weaker areas get more weeks. With three or more weeks, the last one is kept for full practice tests.' }));
+      el.appendChild(card);
+    };
+    const save = () => { SK.store.set(key, st); draw(); };
+    draw();
+  };
+
+  // A checklist with a countdown to a date, for test day planners.
+  SK.countdownChecklist = function (el, opts) {
+    const key = SK.APP.name + '.day';
+    const st = SK.store.get(key, { test: '', done: {} });
+    SK.clear(el);
+    const date = h('input', { type: 'date', value: st.test, onchange: (e) => { st.test = e.target.value; SK.store.set(key, st); SK.countdownChecklist(el, opts); } });
+    const days = st.test ? SK.daysLeft(st.test) : null;
+    el.appendChild(SK.card('Countdown', SK.field('Test date', date), days === null ? h('p', { class: 'sk-muted', text: 'Set your test date to see the countdown.' }) : SK.stats([['Days left', Math.max(0, days)], ['Tasks done', Object.values(st.done).filter(Boolean).length + ' / ' + opts.groups.reduce((n, g) => n + g.items.length, 0)]])));
+    for (const g of opts.groups) {
+      const due = st.test && g.daysBefore !== undefined ? SK.addDays(st.test, -g.daysBefore) : null;
+      el.appendChild(SK.card(g.name + (due ? ' (by ' + due + ')' : ''), g.items.map((t, i) => h('label', { class: 'sk-choice', style: { marginBottom: '6px' } },
+        h('input', { type: 'checkbox', checked: !!st.done[g.name + i], onchange: (e) => { st.done[g.name + i] = e.target.checked; SK.store.set(key, st); } }), h('span', { text: t })))));
+    }
+    if (opts.footer) el.appendChild(SK.note(opts.footer));
+  };
+
+  // Timed sections in order, with an optional harder or easier second section based on the first.
+  SK.sectionRun = function (el, sections, onDone) {
+    const results = [];
+    const next = (k) => {
+      if (k >= sections.length) { onDone(results); return; }
+      const sec = sections[k];
+      const items = typeof sec.items === 'function' ? sec.items(results) : sec.items;
+      SK.clear(el);
+      el.appendChild(SK.card(sec.title, h('p', {}, sec.intro || (items.length + ' questions in ' + Math.round(sec.seconds / 60) + ' minutes.')), SK.btn('Start section', () => {
+        SK.quiz(el, items, { title: sec.title, mode: 'test', seconds: sec.seconds, review: false, logExtra: { section: sec.title }, onFinish: (sum) => {
+          results.push(Object.assign({ title: sec.title }, sum));
+          el.appendChild(h('div', { class: 'sk-row' }, SK.btn(k + 1 < sections.length ? 'Next section' : 'See your results', () => next(k + 1), '', { 'data-auto': 'once' })));
+        } });
+      }, '', { 'data-auto': 'once' })));
+    };
+    next(0);
+  };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
+window.SK_META = {"name": "toefl-mock-test", "title": "TOEFL Mock Test", "exam": "TOEFL", "area": "TOEFL Planning and Both Tests", "desc": "A practice test across all four skills, with the new task types, timed.", "content": ["toefl_passages.json", "daily_texts.json", "responses.json", "listening.json", "build_sentences.json", "email_tasks.json", "discussions.json", "interview.json", "dictation.json"], "n": 89};
+
+</script>
+<script>
+/* TOEFL Mock Test: a practice test across all four skills with the new task types. */
+(function () {
+  'use strict';
+  const reading = (data, seed) => {
+    const r = SK.rng(seed);
+    const ctw = SK.sample(r, data.toefl_passages, 1).map((p) => { const c = SK.cTest(p.text, 10); return { id: 'm-ctw-' + p.id, type: 'gaps', topic: 'Complete the Words', stem: 'Fill in the missing letters.', parts: c.parts, answer: c.answer }; });
+    const daily = SK.takeGroups(r, data.daily_texts.flatMap((t) => t.questions.map((q) => Object.assign({ stem: '' }, q, { passage: t.text, passageTitle: t.kind + ': ' + t.title, group: t.id, topic: 'Read in Daily Life' }))), 4);
+    const acad = SK.takeGroups(r, SK.passageItems(data.toefl_passages.filter(p => 'm-ctw-' + p.id !== ctw[0].id)).map((x) => Object.assign(x, { topic: 'Academic passage' })), 3);
+    return ctw.concat(daily, acad);
+  };
+  const listening = (data, seed) => {
+    const r = SK.rng(seed);
+    const resp = SK.sample(r, data.responses, 6).map((x) => SK.shuffleItem(r, { id: 'm-cr-' + x.id, type: 'single', topic: 'Choose a Response', stem: 'Choose the best response.', audio: { title: 'Speaker', text: x.say }, audioOpts: { maxPlays: 1 }, choices: x.choices, answer: x.answer }));
+    const pick = (kind) => SK.listeningItems(SK.sample(r, data.listening.filter((x) => x.kind === kind), 1)).map((it) => Object.assign(SK.shuffleItem(r, it), { audioOpts: { maxPlays: 1 }, topic: kind[0].toUpperCase() + kind.slice(1) }));
+    return resp.concat(pick('conversation'), pick('announcement'), pick('talk'));
+  };
+  const building = (data, seed) => SK.sample(SK.rng(seed), data.build_sentences, 5).map((x) => SK.shuffleItem(SK.rng(seed + x.id.length), { id: 'm-bs-' + x.id, type: 'order', topic: 'Build a Sentence', stem: 'Put the words in order.', frame: x.context, answer: x.s.split(' ') }));
+  const App = {
+    about: 'A practice TOEFL across all four skills with the January 2026 task types: Complete the Words, Read in Daily Life and an academic passage; Choose a Response, a conversation, an announcement and a talk; Build a Sentence, an email and an academic discussion post; Listen and Repeat and an interview. Reading and listening are marked; writing and speaking you review yourself. Practice timings are defaults, not official ones.',
+    how: ['Work through the tabs in order: **Reading**, **Listening**, **Writing**, **Speaking**.', 'Listening uses a local English voice when available. Open Transcript to read the script.', 'Review your writing with the checklists and listen to your speaking recordings.', 'Raw scores only: this app does not convert to the 1 to 6 bands.'],
+    tabs: [
+      { id: 'reading', label: 'Reading', render(el, ctx) { el.appendChild(SK.card('Reading', SK.h('p', { class: 'sk-muted', text: 'Complete the Words, two daily-life texts and one academic passage. Practice time: 25 minutes.' }), SK.btn('Start reading', () => SK.quiz(el, reading(ctx.data, SK.seedNow()), { title: 'Mock test: Reading', mode: 'test', seconds: 25 * 60 }), '', { 'data-auto': 'once' }))); } },
+      { id: 'listening', label: 'Listening', render(el, ctx) { el.appendChild(SK.card('Listening', SK.h('p', { class: 'sk-muted', text: 'Six short responses, a conversation, an announcement and a talk. Use Play for local English speech or open Transcript for text. Practice time: 20 minutes.' }), SK.btn('Start listening', () => SK.quiz(el, listening(ctx.data, SK.seedNow()), { title: 'Mock test: Listening', mode: 'test', seconds: 20 * 60 }), '', { 'data-auto': 'once' }))); } },
+      { id: 'writing', label: 'Writing', render(el, ctx) {
+        const host = SK.h('div', {});
+        el.appendChild(SK.card('Writing: part 1', SK.btn('Start Build a Sentence', () => SK.quiz(host, building(ctx.data, SK.seedNow()), { title: 'Build a Sentence', mode: 'test', seconds: 5 * 60 }), '', { 'data-auto': 'once' }), host));
+        const em = SK.pick(SK.rng(SK.daySeed('toefl-mock-email')), ctx.data.email_tasks), dd = SK.pick(SK.rng(SK.daySeed('toefl-mock-disc')), ctx.data.discussions);
+        const a = SK.h('div', {}), b = SK.h('div', {});
+        el.append(a, b);
+        SK.writer(a, { key: 'mock-email-' + em.id, title: 'Writing: email', prompt: 'To: ' + em.to + '\n' + em.situation + '\n' + em.points.map((p) => '• ' + p).join('\n'), minutes: 7, target: [80, 150] });
+        SK.writer(b, { key: 'mock-disc-' + dd.id, title: 'Writing: academic discussion', prompt: dd.professor + '\n\n' + dd.posts.map(([n, t]) => n + ': ' + t).join('\n\n'), minutes: 10, target: [100, 180] });
+      } },
+      { id: 'speaking', label: 'Speaking', render(el, ctx) {
+        const r = SK.rng(SK.daySeed('toefl-mock-speak'));
+        const sents = SK.sample(r, ctx.data.dictation.filter((d) => d.level >= 2), 4);
+        el.appendChild(SK.card('Speaking: Listen and Repeat', sents.map((d, i) => SK.h('div', { style: { borderTop: '1px solid var(--line)', padding: '8px 0' } }, SK.audioPlayer({ title: 'Sentence ' + (i + 1), text: d.text }, { maxPlays: 1 }), SK.recorder({ seconds: 12 })))));
+        const set = SK.pick(r, ctx.data.interview.sets);
+        el.appendChild(SK.card('Speaking: interview on ' + set.topic.toLowerCase(), set.questions.map((q, i) => SK.h('div', { style: { borderTop: '1px solid var(--line)', padding: '8px 0' } }, SK.audioPlayer({ title: 'Question ' + (i + 1), text: q }, { maxPlays: 1 }), SK.recorder({ seconds: 45 })))));
+      } },
+    ],
+    reading, listening, building,
+    checks: { 'each marked section is complete and valid': (data, assert) => {
+      for (let s = 1; s < 10; s++) {
+        const R = reading(data, s), L = listening(data, s), B = building(data, s);
+        assert.ok(R.some((x) => x.type === 'gaps') && R.length >= 6);
+        assert.equal(L.filter((x) => x.topic === 'Choose a Response').length, 6);
+        assert.equal(B.length, 5);
+        for (const it of R.concat(L, B)) assert.deepEqual(SK.validateItem(it), []);
+      }
+    } },
+  };
+  if (typeof module !== 'undefined' && module.exports) module.exports = App; else SK.start(App);
+})();
+
+</script>
+
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 [返回 TOEFL](../README.md) · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [网页校验表](sources.csv) · [2026 学术讨论来源](discussion-2026-sources.csv)
 
-- **离线练习**　[12 月 26 日四科回忆](2026-12-26.md) · [八篇四科回顾](topics.md) · [2026 面试口语](interview.md) · [2026 年 12 月读听](december.md) · [2025 至 2026 旧版独立口语](independent.md) · [2026 学术讨论](discussion-2026.md) · [2025 学术讨论](discussion.md) · [2026 邮件写作](email.md) · [2024 年 9 月独立口语 PDF](2024-09-speaking.pdf) · [2023 独立口语](talk.md) · [2021 年 12 月四科回顾](2021-12-22.md)
+- **离线练习**　[9 月 23 日四科](2026-09-23.md) · [旧版综合口语与五场读听](supplement.md) · [12 月 26 日四科回忆](2026-12-26.md) · [八篇四科回顾](topics.md) · [2026 面试口语](interview.md) · [2026 年 12 月读听](december.md) · [2025 至 2026 旧版独立口语](independent.md) · [2026 学术讨论](discussion-2026.md) · [2025 学术讨论](discussion.md) · [2026 邮件写作](email.md) · [2024 年 9 月独立口语 PDF](2024-09-speaking.pdf) · [2023 独立口语](talk.md) · [2021 年 12 月四科回顾](2021-12-22.md)
 - **日期口径**　以文章标注为准，同日多来源合并一行。表内包含已有的单日回顾，专题和季报仍见[分目录](../README.md)。阅读栏只列部分话题。空栏表示本表未收录。
 - **来源差异**　2023-11-04 的 TestDaily 读听小标题写 11 月 1 日。国际教育联盟 2026-05-30 的标题与结尾日期冲突。2025-06-14、2026-08-19 的原有回顾及 2026-03-29 的邮件场次也待确认。新东方在线 2025-02-22 和 09-21 有汇总页科目标错的链接，已按单篇正文归类。
 - **原件**　[江博教育 PDF](https://www.joyboom.com/static/upload/file/20240926/1727349992393545.pdf) 两页共 12 条口语记录，含同日上下午场及跨日重复题。新东方在线和托你的福的原文链接在对应练习页及校验表内。
@@ -11,20 +11,21 @@
 
 | 日期 | 本地材料 | 阅读话题 | TestDaily | 新东方在线 |
 | --- | --- | --- | --- | --- |
-| 2026-12-26 | [四科回忆与练习](2026-12-26.md) | 恐龙羽毛、地核、糖果史 | — | — |
+| 2026-12-26 | [四科回忆与练习](2026-12-26.md) | 恐龙羽毛、地核、糖果史 | [回顾](https://www.testdaily.cn/105175/) | — |
 | 2026-12-20 | [口语与写作](../recalls/2026/2026-12-20-td.md) · [读听](december.md#d-502) | 鲸类交流、儿童挑食、咖啡馆 | [回顾](https://www.testdaily.cn/105157/) | — |
 | 2026-12-12 | [原有回顾](../recalls/2026/2026-12-12-td.md) · [邮件](email.md#d-495) · [读听](december.md#d-495) | 自适应光学、诊断工具 | — | — |
-| 2026-12-06 | [原有回顾](../recalls/2026/2026-12-06-td.md) · [邮件](email.md#d-490) · [读听](december.md#d-490) | 踢踏舞、城市垃圾 | [回顾](https://www.testdaily.cn/105118/) | — |
+| 2026-12-06 | [原有回顾](../recalls/2026/2026-12-06-td.md) · [邮件](email.md#d-490) · [读听](december.md#d-490) · [读听补充](supplement.md#2026-12-06) | 踢踏舞、城市垃圾 | [回顾](https://www.testdaily.cn/105118/) | — |
 | 2026-12-05 | [四科话题](topics.md#d-1088631) | 伦敦烟雾、自画像 | — | — |
-| 2026-11-28 | [原有回顾](../recalls/2026/2026-11-28-td.md) · [邮件](email.md#d-482) | — | — | — |
+| 2026-11-28 | [原有回顾](../recalls/2026/2026-11-28-td.md) · [邮件](email.md#d-482) · [读听补充](supplement.md#2026-11-28) | 并行算法、合成钻石 | — | — |
 | 2026-11-22 | [原有回顾](../recalls/2026/2026-11-22-td.md) · [四科话题](topics.md#d-476) | 蚂蚁分工、帝企鹅 | — | — |
 | 2026-11-14 | [邮件](email.md#d-468) · [面试](interview.md#d-468) | — | [回顾](https://www.testdaily.cn/105054/) | — |
 | 2026-11-08 | [原有回顾](../recalls/2026/2026-11-08-td.md) · [邮件](email.md#d-462) | — | — | — |
-| 2026-10-31 | [原有回顾](../recalls/2026/2026-10-31-td.md) · [邮件](email.md#d-455) | — | — | — |
-| 2026-10-25 | [邮件](email.md#d-449) · [面试](interview.md#d-449) · [四科话题](topics.md#d-1085612) | 群体决策、句法 | — | — |
+| 2026-10-31 | [原有回顾](../recalls/2026/2026-10-31-td.md) · [邮件](email.md#d-455) · [读听补充](supplement.md#2026-10-31) | 候鸟迁徙、城市绿地 | — | — |
+| 2026-10-25 | [邮件](email.md#d-449) · [面试](interview.md#d-449) · [四科话题](topics.md#d-1085612) · [读听补充](supplement.md#2026-10-25) | 群体决策、句法 | — | — |
 | 2026-10-17 | [邮件](email.md#d-439) · [面试](interview.md#d-439) | — | — | — |
 | 2026-10-14 | [邮件](email.md#d-444) · [面试](interview.md#d-444) | — | — | — |
-| 2026-09-30 | [邮件](email.md#d-424) · [面试](interview.md#d-424) | — | — | — |
+| 2026-09-30 | [邮件](email.md#d-424) · [面试](interview.md#d-424) · [读听补充](supplement.md#2026-09-30) | 三角洲、轨道碎片 | — | — |
+| 2026-09-23 | [四科回忆与练习](2026-09-23.md) | 量子点、轨道碎片、恐龙羽毛 | — | — |
 | 2026-09-13 | [四科话题](topics.md#d-1084074) | 城市绿地、平面设计 | — | — |
 | 2026-09-05 | [邮件](email.md#d-401) · [面试](interview.md#d-401) | — | — | — |
 | 2026-08-30 | [邮件](email.md#d-395) · [面试](interview.md#d-395) | — | — | — |
@@ -82,7 +83,7 @@
 | 2025-08-20 | 讨论 [28](discussion.md#q28) · [29](discussion.md#q29) · [37](discussion.md#q37) · [独立口语](independent.md#d-142) | 螃蟹经航运扩散 | [回顾](https://www.testdaily.cn/104403/) | [上午写作](https://sat.koolearn.com/20250912/807460.html) · [上午口语](https://sat.koolearn.com/20250912/807459.html) · [下午写作](https://sat.koolearn.com/20250912/807465.html) · [下午口语](https://sat.koolearn.com/20250912/807463.html) |
 | 2025-07-29 | [独立口语](independent.md#d-120) | — | — | [上午写作](https://sat.koolearn.com/20250911/807452.html) · [上午口语](https://sat.koolearn.com/20250911/807451.html) · [下午写作](https://sat.koolearn.com/20250911/807456.html) · [下午口语](https://sat.koolearn.com/20250911/807455.html) |
 | 2025-07-23 | 讨论 [21](discussion.md#q21) · [32](discussion.md#q32) · [33](discussion.md#q33) · [57](discussion.md#q57) · [独立口语](independent.md#d-99) | 马来西亚城市和国际贸易 | [回顾](https://www.testdaily.cn/104336/) | [上午写作](https://sat.koolearn.com/20250911/807444.html) · [上午口语](https://sat.koolearn.com/20250911/807443.html) · [下午写作](https://sat.koolearn.com/20250911/807448.html) · [下午口语](https://sat.koolearn.com/20250911/807447.html) |
-| 2025-07-19 | 讨论 [22](discussion.md#q22) · [36](discussion.md#q36) · [48](discussion.md#q48) · [56](discussion.md#q56) · [独立口语](independent.md#d-103) | — | [回顾](https://www.testdaily.cn/104297/) | [上午写作](https://sat.koolearn.com/20250721/807016.html) · [上午口语](https://sat.koolearn.com/20250721/807015.html) · [下午写作](https://sat.koolearn.com/20250723/807062.html) · [下午口语](https://sat.koolearn.com/20250723/807043.html) |
+| 2025-07-19 | 讨论 [22](discussion.md#q22) · [36](discussion.md#q36) · [48](discussion.md#q48) · [56](discussion.md#q56) · [独立口语](independent.md#d-103) · [综合口语](supplement.md#2025-07-19) | — | [回顾](https://www.testdaily.cn/104297/) | [上午写作](https://sat.koolearn.com/20250721/807016.html) · [上午口语](https://sat.koolearn.com/20250721/807015.html) · [下午写作](https://sat.koolearn.com/20250723/807062.html) · [下午口语](https://sat.koolearn.com/20250723/807043.html) |
 | 2025-07-12 | 讨论 [04](discussion.md#q04) · [29](discussion.md#q29) · [41](discussion.md#q41) · [52](discussion.md#q52) · [独立口语](independent.md#d-110) | 钟表 | [回顾](https://www.testdaily.cn/104266/) | [上午写作](https://sat.koolearn.com/20250714/806975.html) · [上午口语](https://sat.koolearn.com/20250714/806974.html) · [下午写作](https://sat.koolearn.com/20250714/806979.html) · [下午口语](https://sat.koolearn.com/20250714/806978.html) |
 | 2025-07-09 | 讨论 [03](discussion.md#q03) · [29](discussion.md#q29) · [35](discussion.md#q35) · [53](discussion.md#q53) · [独立口语](independent.md#d-113) | — | [回顾](https://www.testdaily.cn/104259/) | [上午写作](https://sat.koolearn.com/20250710/806949.html) · [上午口语](https://sat.koolearn.com/20250710/806948.html) · [下午写作](https://sat.koolearn.com/20250710/806953.html) · [下午口语](https://sat.koolearn.com/20250710/806952.html) |
 | 2025-07-06 | 讨论 [04](discussion.md#q04) · [34](discussion.md#q34) · [47](discussion.md#q47) · [独立口语](independent.md#d-94) | New England的农业发展 | [回顾](https://www.testdaily.cn/104243/) | [写作](https://sat.koolearn.com/20250708/806931.html) · [口语](https://sat.koolearn.com/20250708/806930.html) |

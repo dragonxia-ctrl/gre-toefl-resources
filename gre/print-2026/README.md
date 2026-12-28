@@ -10,7 +10,11 @@
 
 ## 仅提供原站下载的资料
 
-以下 33 份 PDF 的公开转载许可尚未核实。已下载到本机的原件按清单放在本目录的 `local/` 下，不随 Git 同步。单项练习与综合卷可能有重题。估分仅供自测。
+以下 34 份 PDF 的公开转载许可尚未核实。已下载到本机的原件按清单放在本目录的 `local/` 下，不随 Git 同步。单项练习与综合卷可能有重题。估分仅供自测。
+
+### Examundo 中英数学
+
+[数学模拟题 PDF](https://examundo.tech/pdf/zh/gre.pdf) · [原站练习页](https://examundo.tech/zh/gre/)。卷面更新于 2026 年 11 月 25 日，38 题，题干中英对照。第 1–8 页做题，[第 9 页起核对中文解法](https://examundo.tech/pdf/zh/gre.pdf#page=9)，[第 11 页起查英文术语](https://examundo.tech/pdf/zh/gre.pdf#page=11)。数量比较选项的顺序会变化，作答前先读选项。封面注明译文未经人工审阅。
 
 ### MiM-Essay 与 PrepDrills
 
