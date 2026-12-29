@@ -6,13 +6,15 @@
 
 ### TOEFL 官方练习
 
-[ETS 2026 考试蓝图与规格](print-2026/README.md)按页列出四科题型、计时和能力要求。原件仅存本机，索引含 ETS 下载地址。
+**ETS 托福技术手册**　[按题型找 12 类示例和评分表](print-2026/README.md#ets-技术手册)。2025 年 10 月版第 13 至 27 页展示读、听、写、说任务。2026 年版第 22 至 23 页列出各科题量，第 43 页是考试蓝图。两版原件仅存本机，下载链接见[校验表](print-2026/files.csv)。
+
+[ETS 2026 考试蓝图与规格](print-2026/README.md#ets-考试蓝图与规格)按页列出四科题型、计时和能力要求。原件仅存本机，索引含 ETS 下载地址。
 
 [ETS 新版考试概览](ETS-2026/overview.pdf)（2026 年版，28 页）含[阅读](ETS-2026/overview.pdf#page=5)、[听力](ETS-2026/overview.pdf#page=8)、[写作](ETS-2026/overview.pdf#page=13)和[口语](ETS-2026/overview.pdf#page=17)样题，第 21 页起介绍计分及评分标准。报名、证件和成绩寄送见 [2026–27 考生手册](ETS-2026/bulletin.pdf)（17 页）。
 
 **新版评分与题型**　[教师问答](ETS-2026/teacher-faq.pdf)介绍考试流程和题型变化。[评分指南](ETS-2026/scoring-guide.pdf)第 4 页说明各题型怎样计分，第 6 页介绍成绩单。要查新旧分数和 CEFR 等级，可看 [2026 年 4 月研究报告的表 6 和表 7](ETS-2026/scale.pdf#page=14)，与 IELTS 的比较见[附表 B1](ETS-2026/scale.pdf#page=24)。
 
-[ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。2026 年 12 月 28 日核对了该页的 17 份 PDF，含这 7 份练习卷，SHA256 均与本库文件一致。
+[ETS 官方备考页](https://www.ets.org/toefl/teachers-advisors-agents/ibt/teaching/preparing-students.html) 提供 2 套学生卷和 5 套教师卷。适用于 2026 年 1 月 21 日起的考试，内容已为纸面练习改编。2026 年 12 月 29 日核对了该页的 17 份 PDF，含这 7 份练习卷，SHA256 均与本库文件一致。
 
 | 试卷 PDF | 配套音视频 | 阅读答案页 | 听力答案页 | 写作答案页 |
 | --- | --- | --- | --- | --- |
@@ -87,6 +89,8 @@
 | 2026 | [Q1 · 19 页](elite/2026-Q1.pdf) | [Q2 · 3 页](elite/2026-Q2.pdf) | [Q3 · 4 页](elite/2026-Q3.pdf) | 未找到 |
 
 ### TOEFL 历年回忆题
+
+**2026 年 2 至 5 月**　[十场口语与写作、九场阅读与听力](by-date/spring.md)补充原来只收录邮件的十个日期。含 18 道阅读与听力自测题、10 个邮件任务、10 道学术讨论和 10 组面试共 40 问。可从[通勤](by-date/spring.md#2026-03-21)、[城市韧性](by-date/spring.md#2026-04-11)或[并行算法](by-date/spring.md#2026-05-09)开始。3 月 8 日仅收录口语与写作。话题来自[托你的福和国际教育联盟](by-date/sources.csv)，练习按话题改写，正文摘录仅存本机 `toefl/by-date/local/spring/`。
 
 **2026 年 9 月 23 日**　[四科话题与自测](by-date/2026-09-23.md)合并国际教育联盟的两篇回顾。可练 8 道读听自测、6 个邮件任务、6 个学术讨论话题和 6 组面试。另有[2025 年 7 月旧版综合口语与 2026 年 9 至 12 月五场读听补充](by-date/supplement.md)。[来源与日期](by-date/sources.csv)
 
@@ -246,6 +250,10 @@
 </details>
 
 ### TOEFL 专项练习
+
+**复述练习**　[PrepDrills 三组录音](print-2026/README.md#prepdrills-复述)按日常习惯、效率工作坊和研究图书馆三个场景分级。每组 1 段说明和 7 句练习。可逐句播放，或在本机 `toefl/print-2026/local/prep-audio/` 练习后再看核对稿。[24 段录音校验](print-2026/prep-audio.csv)
+
+**听力辨意与写作表达**　[Study Suite 163 题](study-suite/practice.md)含 28 道说话人态度与讲座信号题、135 道搭配与语法等写作练习。另有[376 个学术词](study-suite/words.csv)、[主题词、词形、辨音与 30 道口语话题](study-suite/reference.md)。2026 年 12 月版，听力为文字材料。[题库与许可](study-suite/README.md#词汇与表达)
 
 **阅读补词**　[按 50 组篇名选题](reading-50/README.md) · [同文与空号校验](reading-50/index.csv)。2026 年 12 月版有 150 条记录，按带空段落去重为 149 篇，9 篇存在答案长度与空格不符的情况。本机打开 `toefl/reading-50/local/index.html` 可练习，GitHub 提供上游下载链接。实考来源与转载许可待确认。
 

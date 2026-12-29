@@ -331,9 +331,9 @@ awesome-toefl/writing/academic-discussion.md,11316,7c7587a3e14aab92be2474897fa33
 awesome-toefl/writing/email.md,8366,04b67831b05b2bed6c14fb8c3c8abb70cb0e004de5395460e2d2574ce51ac6b5,原件,https://github.com/WonderfulClaire/awesome-toefl/blob/c106b8d32a35c4f3340daa678defc63641e75af0/bank/writing/email.md,d1d40a2f0774ec18ec76e73e8f576e4e5a85d5bd
 by-date/2021-12-22.md,1288,76b38561d08cdcbe494c6b5a1b7e5f9d78b250af6b88126185980ae5c50f9bfb,网页索引与练习整理,by-date/sources.csv,
 by-date/2024-09-speaking.pdf,132448,424e9c416e75b337ed918738b6f97fe20b172724206a758cbabb2dd792e4e4a5,原件,https://www.joyboom.com/static/upload/file/20240926/1727349992393545.pdf,
-by-date/README.md,42021,f3b7d147b6890423357bf1183a2a9996422d9347dfb0d5702dfd3f6078a47e93,网页索引与练习整理,by-date/sources.csv,
+by-date/README.md,42692,7ebb3a3ca17b6a1ee99e37d280b51400a1bc65829c72e519b154c4c779f694de,网页索引与练习整理,by-date/sources.csv,
 by-date/email.md,6751,54d107c5a62ae9981122e758070a071bba20fcb8d92ba4914ad81b2aa86f208e,网页索引与练习整理,by-date/sources.csv,
-by-date/sources.csv,56332,b9fa29cd80ef7428e8def40c5195a1ae47df924f1bd5e8cdbb4d71424f5d2fb3,网页校验表,各行原网页,
+by-date/sources.csv,57649,b40eaf87dcf0563b2f81294cd7063f86d8b6e6907e28005b212d5cb537229828,网页校验表,各行原网页,
 by-date/talk.md,8595,d479e12b52931903650b78e20d541cc302528e4d93873fa9a3660e07757993c6,网页索引与练习整理,by-date/sources.csv,
 elite/2022-Q1.pdf,778036,288217ea0c09e818647c655e1848b31d94dc2bf5da1e1fbc4ca041ba5686fe7b,原件,https://www.elite-center.com.tw/files/2022%20TOEFL%20iBT%E7%9C%9F%E9%A1%8C%E5%AD%A3%E5%A0%B1_%E7%AC%AC%E4%B8%80%E5%AD%A3.pdf,
 elite/2022-Q2.pdf,790920,5d38c11e1e1c59a535852bd3271884d9f30b05f4ade5742bf206514ffc54f703,原件,https://www.elite-center.com.tw/files/2022%20TOEFL%20iBT%E7%9C%9F%E9%A1%8C%E5%AD%A3%E5%A0%B1_%E7%AC%AC%E4%BA%8C%E5%AD%A3.pdf,
@@ -524,7 +524,7 @@ goodmocks/listening.pdf,437812,089f37923f783aaba2684a48aafed4a93e96c86d99f540e39
 goodmocks/writing.pdf,353459,dd470b44f7f62465b249e767e812e1dbffc381f2f807b02f2238ace4a723034a,原站 PDF,https://goodmocks.com/downloads/toefl-2026-writing-practice-test.pdf,
 goodmocks/speaking.pdf,342480,c1f48af3a5dec625d5c9caffbb404206ab9f6acd6703340a731638dd34ed5e75,原站 PDF,https://goodmocks.com/downloads/toefl-2026-speaking-practice-test.pdf,
 by-date/topics.md,7830,10559e1acbea4761ce99e4a86e689355a74fbd784bb320dc49d9a1150d4397dc,四科回忆整理及练习,by-date/sources.csv,
-print-2026/files.csv,1647,0f9525fd9e014f2f3122ac441c9905309a3c9cff851003c3b02910d81a9a8060,本地 PDF 校验清单,各行原站链接,
+print-2026/files.csv,2022,09b33d6dbecd87fbfaad5657b19a5f359068f3bcd8ff1ff975f55e2cfe339069,本地 PDF 校验清单,各行原站链接,
 studio/LICENSE,1064,182fd85877b88b7bd2c9bfcb3264b36949dbb83c5fa90af773d1f31417a22128,上游原件,https://github.com/Obihang/toefl-prep-studio/blob/af793650f0a0ac3d9baf04005370becdc010fe1c/LICENSE,9ad8d89b8872745a0b009b7c6d3b406f76c6b755
 studio/coachCuratedBank.ts,111863,4639c43f7bc6377228d3a493bd0448f48137efdba0a772cb062f40edb2072a56,上游原件,https://github.com/Obihang/toefl-prep-studio/blob/af793650f0a0ac3d9baf04005370becdc010fe1c/src/utils/coachCuratedBank.ts,1b8ccf81e376e4ec6cbaf707b1ee5f647cafc70c
 studio/drills.md,75033,4ec3030608434aafb2a1ddd5825af277da99b73af6be3d83488c128e54108b3f,专项加练与范文,studio/coachCuratedBank.ts,
@@ -541,7 +541,7 @@ score-data/universities.csv,22091,e2bad1533f64f0636aebaa6a47f8d9a81ccec39bc3b234
 score-data/README.md,9799,d56023fe5e4baa35e6159e44a362b5f22633726db657e76873cf05ffc0ceeab2,分数与学校索引,score-data/universities.csv,
 by-date/discussion-2026-sources.csv,4397,bfdcb115c557ad60f7bfba66e4b1212e674ebf6f5bd0cfd614aafa57ba393970,学术讨论来源与网页校验,各行原网页,
 by-date/discussion-2026.md,14090,081548d1241934daffcbea4e17d07748aa5ccd03f24430ee530fd2dbec254326,学术讨论回忆话题改写,by-date/discussion-2026-sources.csv,
-print-2026/README.md,8323,314db2ec7645c627a889bafa510061ca1b99346b17ba41ee46f239afb3a7207e,考试蓝图、练习与录音目录,print-2026/files.csv · print-2026/audio.csv,
+print-2026/README.md,16109,b7e9202a4aabb93cb80d15a6e1d848c290974b335469471ab5bb5388d942b55d,考试蓝图、技术手册、练习与录音目录,print-2026/files.csv · print-2026/audio.csv · print-2026/prep-audio.csv,
 score-data/LICENSE,1065,9ca185390161ae325316bd63a247a4e85f0e9a910c687f5fbd19f23cb840c918,上游原件,https://github.com/toeflhub/toefl-2026-public-data/blob/77b5d0f61fbb50be72e453181180c9dcc2ccdf4a/LICENSE,b2288624c5ef9ca5806b5de2d1172530025d494c
 by-date/2026-12-26.md,8115,c0a8f7177c0d5329ce840ccfd008055bea2c88ce14db7cf997219bf556bd2edd,四科回忆整理及练习,by-date/sources.csv,
 listening-36/files.csv,28075,3e64140f53113a6c75db92e422e11171aca62e4fa563f74aa94aef12743a11ef,本地听力文件校验清单,各行上游文件,
@@ -580,4 +580,25 @@ study-suite/reading.md,32644,fbca0886deae2fbfc33d9c584f6a1a18c9ebb3c711f0cd0ea3b
 study-suite/listening.md,17955,bea1b35d2669b282d0a17849ec6e29c6277cc96a8a615a52222855bc5e79c30d,四科练习整理,study-suite/responses.json · study-suite/listening.json,
 study-suite/writing.md,14392,54c6c020328957abfd191d058982a45bfbd6ead7f99d2efcc1ed1e6066bd3384,四科练习整理,study-suite/build_sentences.json · study-suite/email_tasks.json · study-suite/discussions.json,
 study-suite/speaking.md,6003,bdb9a1bdc8423e2e32257fba1c60763a90ce67405a28eac0c2d6e7b73550bb00,四科练习整理,study-suite/dictation.json · study-suite/interview.json · study-suite/phrases.json,
-study-suite/README.md,1824,c27bf0b46c59d34e31a8cbc42ce98fe24545382b3cd0d696d905d5503734b73d,四科练习目录及说明,https://github.com/Apurba94/toefl-mock-test/tree/e69e5380c2055649a910f3b5e83de78cca4d240f,
+study-suite/README.md,3002,3ecd90372f7506fb4e4361a334ccd12854392b11c524f4b02c0d285d775d509e,四科练习目录及说明,study-suite/mock.html · study-suite/practice.md · study-suite/reference.md,
+by-date/spring.md,12781,44459eef69eaf49bc337a07a25a3d341d2f0fc12623cc0677e9813e8a8855609,十场回忆整理与练习,by-date/sources.csv,
+print-2026/prep-audio.csv,7064,c4cf7725a751887752ce1786cdf7961790a94a298b01966be4339a2b11e5afa9,复述录音下载与校验,https://prepdrills.com/blog/toefl-listen-and-repeat-practice-2026/,
+study-suite/academic_words.json,48627,fe12f6eca8839387722daaf15686482c83f34bf3eb04ebdf58d1776f0fc7e047,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/academic_words.json,18e1688b9bae2372d772abbfc1eb9b4e23e43161
+study-suite/attitude.json,4207,9617da3baeb22aae7575b3484b68733feee15d91a8ca683b619442422a6bbaa8,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/attitude.json,37028a2be07a8f395a1624b4132aa05acd267026
+study-suite/collocations.json,4047,0a8ea80fb32da2a095b62c9d2840b57859f0fae0d26b74ad3dcc9656c7987fbb,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/collocations.json,4285905890e675f0f29ab79feb90dc7d04b0205d
+study-suite/connected_speech.json,2368,2358567049ebf047dd64da9e29285f052465280eea34a2c91900d6384e1e8e27,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/connected_speech.json,3e4ac5bbcd8b89f9e887ab7769e9ae5c25f116ad
+study-suite/errors.json,3849,1cf8804efe4bc45d2832d7fbedd34d56001bfdfa4858a9d683c46b9ce1cf1bdf,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/errors.json,35321c04c8f1e4c3ed00f0eaf4410e1e208e2da9
+study-suite/grammar.json,10102,b04f36d3ce42c52ed9850a9af7da6db5c9c84d1dfe52198ec093269de66e9e16,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/grammar.json,36cdb1760fdf42efcae086108c78f99ca643ac92
+study-suite/linking.json,3676,c5ae70df7e64fbf7efce2334eb8ea48331a7ba0f7c92f37e1f9614c2628cfd4a,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/linking.json,6250e01b716a75edf77562c52e611d9f908280b9
+study-suite/minimal_pairs.json,1577,6ee81f6cbe691ffb26eb53c68493d82ae158f54039552ca911e984b99af663c2,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/minimal_pairs.json,d4c3095ef9006a1b79ee0d47ae202ebbfad69366
+study-suite/paraphrase.json,3940,3029cd0049f2eb1205ef407f43e71a125738a26552be16964a5dfdf5c5291a1c,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/paraphrase.json,ed1b66d3fe777a47faf4ade3431211a9510a6921
+study-suite/punctuation.json,4426,0b167dc8f23d099e1fc7fc6d0175495db0aebee0d1df7a5163c4a31efd1b9930,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/punctuation.json,147e8999290a5a6710b57c5fb032b37c2178c877
+study-suite/register.json,3565,e1051ebeea69d38722e0aec00e42fd08768f584bcc8cb9fa4076a1d0f244aa46,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/register.json,d610a37a4cb5adccc8b903da24494a2441180b00
+study-suite/signposts.json,2912,88ff8f15e57f9c9a0e50aa60904d1661e0f60f231ba2b59bec0df79965c9db11,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/signposts.json,61b5d86ca4adc116aa2afeb50d97359ce8bc3999
+study-suite/speaking_topics.json,1555,99c4004d379bfc876cc99bf666247fad34c3977451f5def26a9af4a4b926a84c,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/speaking_topics.json,e6e258259799ac38879581a9d9a5a223c7c24d0d
+study-suite/stress.json,3588,68609ce2cb5c3adb7d8bd3ae931db9c354effc0a70149a6cfea8b8cefd8b8bcb,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/stress.json,5b9b817616310234ef0a5bc9a447360df3aac5bf
+study-suite/topic_words.json,8546,b00137b47dc202e2131b80b06dc6a7227be433bcca493d49badc47843acb3d2e,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/topic_words.json,820d9988923dccf28123110480b5de4bd3b7756c
+study-suite/word_forms.json,5003,338f071a1fd451ce02b691ab4807bd79ef4269e0708f75255f1da2baf95c3d67,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/word_forms.json,79a166387bd32fce4922134cc7a330d3a4c7b96e
+study-suite/words.csv,29336,d5187ce3c4beb13fc6952ccfdd4e4bc4d02b648f3e1f63f1cb937c357c06a708,分组学术词表,study-suite/academic_words.json,
+study-suite/practice.md,47737,cf41056969473b70ec895415b82a98843e0ef91fb09fc1d3014f5c86a9c0115d,社区专项自测,study-suite/attitude.json · study-suite/signposts.json · study-suite/collocations.json · study-suite/grammar.json · study-suite/errors.json · study-suite/punctuation.json · study-suite/linking.json · study-suite/paraphrase.json · study-suite/register.json,
+study-suite/reference.md,16775,37313e0853ec5fa3cddbc08c4bbda6f1396efdab27da5549159b59ddd9015ae0,分类复习表,study-suite/topic_words.json · study-suite/word_forms.json · study-suite/connected_speech.json · study-suite/minimal_pairs.json · study-suite/stress.json · study-suite/speaking_topics.json,

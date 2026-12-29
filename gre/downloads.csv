@@ -193,8 +193,8 @@ study-suite/se.json,16684,d25f54fb853242a248add85275ddc273e57086078d0f8165e37a3f
 study-suite/se.md,19272,9b4da427a91033c5205c6acc2d9823d62a89e60300e7a441e4589b550cf3494f,社区练习整理,study-suite/se.json,
 study-suite/tc.json,20155,6cf564ef7e1bcd93ddd67d22a142430830d81eca989dc6d3c507106d0e239b48,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/tc.json,2d66f20d612b3c8bd4fc0f1e0a43e3954c194cd5
 study-suite/tc.md,24370,ac65707b2771905ec9b7373df6e44cd62561cba5a799ee98ec8f94ea1fe104a8,社区练习整理,study-suite/tc.json,
-print-2026/files.csv,7690,a23bd2fd98cf8ee8405f4d28f32b5e0b8eea872aee6f48842806a663d9adf6e0,本地 PDF 校验清单,各行原站链接,
-print-2026/README.md,9984,754362292248e85d033d14a04744b75e4eae96e07c111d5d2c2cf2e2089d133d,原站下载索引,print-2026/files.csv,
+print-2026/files.csv,8474,464eb8a21a2b2c5f8dcc81d833f0109d9283a9994d65b372e21e0e92eda7a6e9,本地 PDF 校验清单,各行原站链接,
+print-2026/README.md,11059,36f41733cad8ef97748889ce49fd126854738d8aaa469bbc9f9376af29dfa0db,原站下载索引,print-2026/files.csv,
 kmf/blanks-sources.csv,7710,83eb84d739dcb7f22abf47d6fd917f9803027b32afeb6e67a826cd7a620c50dc,网页校验表,各行原网页,
 kmf/blanks.md,27206,2e3125bcd7cba92b07dce2eeb507e59d5aa3de308b2419fd235799456b44acd5,机构回忆改写与练习,kmf/blanks-sources.csv,
 centre/LICENSE,1071,a0237918426238d7d69f89aae82b9c90bc8837cf0ba45428168d4009d95cf89a,上游原件,https://github.com/prans-code/gre-practice-centre/blob/60952229ca5418102872c60867578437a4a0c1c1/LICENSE,53d56ad34d82b9aa56d12aedd370bba98477bf8d
@@ -294,3 +294,17 @@ pilot/questions.json,73699,0ce604696f685e43db9fad958ef0f2a4c0102c029ebeff6ac6ac4
 pilot/writing.json,2157,48912580011ad1c8e3e27b31178841cd54b40c550d94072b87f39f76d0233a86,上游原件,https://github.com/368172150-lang/GRE-PIOLT/blob/a0e3172b26aa20b14c47b20353d3e32a5732b0b7/src/data/writing.json,0077847a0ad04bff49d6507896a983a1422c4068
 pilot/vocabulary.json,13816,f7ef82053c5d3269ada0f7d59419775438b220f42b05647c8f02ced3df30ee1a,上游原件,https://github.com/368172150-lang/GRE-PIOLT/blob/a0e3172b26aa20b14c47b20353d3e32a5732b0b7/src/data/vocabulary.json,59a4ddb87baf2a1f9ba2585aefb25729ff293c48
 pilot/README.md,27592,da890d9e4cecbb53fe8391fa206ed1e65b76d15dd9a429badb995fa9dddd50d1,双语自测、写作与词汇,pilot/questions.json · pilot/writing.json · pilot/vocabulary.json,
+kmf/review-sources.csv,8507,aceeeedba3b7e9b799c54591cde987712656e28e0e1885ca31992f4dcd871d4b,逐题标注与网页、题图校验,各行原网页与题图,
+kmf/review.md,15589,93b5f4f22f70e5f886edb97da02c04a4c6d561914585c13a7ecddb55df418dbb,机经改写、语文与数学解法,kmf/review-sources.csv,
+study-suite/clusters.json,5066,e7d2cd7713c4e57684f4a103e73aa9e18032e8ebc35eff8419d5a97550273b20,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/clusters.json,1d7e33de44c23c6c057c1fe1c5082f8592369720
+study-suite/confusables.json,6135,999040a14463db13e8ae33d946cd4c7f848f1bea5067d48ce4760720c7104b50,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/confusables.json,40b196c69c4a44d11df3b3e81b4441b9441a360d
+study-suite/glossary.json,5691,89b1e600076cbb0fd0918fcb4246b4a71b778c362cdd1c08a160f7e1677d02c4,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/glossary.json,36b2338fbb3f962462ef515b3ebb0ed889c27a67
+study-suite/gre_words.json,118838,5c18f10434d6a10491548e1a1cca4ceafeb3528409c09f82052aed20a4c9c5d4,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/gre_words.json,5a812556275a0dc9923f89fc21c0a7f27c1e74db
+study-suite/roots.json,11153,aebb241a683ce9cb302eb9b20ab095e0369f2b0209ddfc578a7542525af6c26b,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/roots.json,78c987c9f4b645c369f6ff78765f7691fc04c2a1
+study-suite/second_meanings.json,7447,b1f5a22479868b58297c60cba9ebe4e4b990bf37783e36fec9f0dc98bcee4186,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/second_meanings.json,ba0626d72de473e4e56776f04349c6d571596a2b
+study-suite/signals.json,6836,9c24a0a920ae287a6ed017a8dc44a49215fec618ecef15b667455fb82ecb1cd1,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/signals.json,7ba4c3fa889d8d715fbb525bc976d4262faa4c32
+study-suite/theses.json,3783,50f3ac1c883a261abcb1fd2cce42971721f3a811697188e421c3d8219415cda0,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/theses.json,5dccb6de459b1b30519e4f77aca62884a7428936
+study-suite/tone.json,5390,2342baf94b3890662b796c3c37bba26f0d6ba75ea49b3d5eccb0fa3f01b56e84,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/tone.json,08b2b7764f1a436ca5efd54610804764c4f7f51e
+study-suite/words.csv,81405,99328155db8d16d5b7b40f1ce0f0971473ca55d050b7bdfb9f6c107605e62b60,分组词表及 GRE Recall 对照,study-suite/gre_words.json · recall-vocab/words.json,
+study-suite/practice.md,40177,5be4145300f4e9211658bd5f27149461b87a0045073ef0d07780a58811630d30,社区专项自测,study-suite/second_meanings.json · study-suite/confusables.json · study-suite/signals.json · study-suite/tone.json · study-suite/theses.json,
+study-suite/reference.md,17440,be7c7b0f47f51323a77aa20c1af008e4232e5291aaa0edeef6f898c22341ecce,分类复习表,study-suite/roots.json · study-suite/clusters.json · study-suite/glossary.json,

@@ -10,7 +10,17 @@
 
 ## 仅提供原站下载的资料
 
-以下 34 份 PDF 的公开转载许可尚未核实。已下载到本机的原件按清单放在本目录的 `local/` 下，不随 Git 同步。单项练习与综合卷可能有重题。估分仅供自测。
+以下 37 份 PDF 的公开转载许可尚未核实。已下载到本机的原件按清单放在本目录的 `local/` 下，不随 Git 同步。单项练习与综合卷可能有重题。估分仅供自测。
+
+### Collegedunia 2025 分科练习
+
+两组题均标注为 2025 年 Set 1，PDF 创建于 2025 年 10 月 3 日。卷首的 3 小时 45 分钟及加试说明沿用旧制，只建议按题型选练。部分题干和本库已有 ETS 样题或练习卷重合，不能据此推断实考年份。
+
+| 原站下载 | 页数 | 使用方法 |
+| --- | ---: | --- |
+| [数学](https://image-static.collegedunia.com/public/image/GRE_2025_Quant_Sample_Paper_Set_1_03e5bfdd9abf0283579f18c961ff53bf.pdf) | 12 | 25 题。第 2 页开始做数量比较，第 9 页起练咖啡因图表。卷内未附答案。 |
+| [语文试题](https://image-static.collegedunia.com/public/image/GRE_2025_Verbal_Practice_Test_Set_1_63b786295174aad86d93ca0d0154069e.pdf) | 6 | 12 题，含阅读、句子与段落填空。先单独做完再打开下一份。 |
+| [语文解析](https://image-static.collegedunia.com/public/image/GRE_2025_Verbal_Practice_Test_Set_1_1__35eb160efdaf526c56c1d94c08aa776c.pdf) | 12 | 同组 12 题，随题给出参考答案和解题提示。部分空格在 PDF 中不明显。 |
 
 ### Examundo 中英数学
 
