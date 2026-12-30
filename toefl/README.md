@@ -32,6 +32,8 @@
 
 ### TOEFL 社区模拟题
 
+**Concord Homework**　[30 套模拟卷与逐套录音](print-2026/README.md#concord-四科模拟卷)按学术阅读和面试话题选卷。每套提供听力第一模块、第二模块两种难度、口语题与回答示范。[150 段 MP3 清单](print-2026/concord-audio.csv)附时长和下载地址。
+
 **Study Suite 四科题库**　[计时版与使用说明](study-suite/README.md) · [下载单文件练习页](study-suite/mock.html)。2026 年 12 月版按题型抽练，听力与复述可用本机英语合成语音，点 Transcript 查看文字稿。完整题库另有 [阅读 24 篇 59 题](study-suite/reading.md)、[听力 46 题](study-suite/listening.md)、[组句 25 题、邮件和讨论各 8 题](study-suite/writing.md)及[复述 30 句、面试 32 问与口语表达](study-suite/speaking.md)。
 
 **TOEFL Prep Studio 四科练习**　阅读和听力做完第一阶段后，可自选基础或进阶。每套另含组句 3 题、邮件和讨论各 1 题、复述 7 句和面试 4 问。题量与正式考试有差异，听力和复述提供文字稿。选择题可展开查看英文解析。
@@ -90,6 +92,8 @@
 
 ### TOEFL 历年回忆题
 
+**月度回顾与单日补充**　菁英 Plus 的 [2026 年 10 份月报](by-date/monthly.md#2026-年)配邮件和学术讨论练习，[2025 年 10 份月报](by-date/monthly.md#2025-年)配独立口语话题与写作思路。部分话题可能与季报重合，月报不计入单日场次。另补 [2025 年 10 月 18 日口语与写作和 25 日四科回忆](by-date/october-2025.md)。
+
 **2026 年 2 至 5 月**　[十场口语与写作、九场阅读与听力](by-date/spring.md)补充原来只收录邮件的十个日期。含 18 道阅读与听力自测题、10 个邮件任务、10 道学术讨论和 10 组面试共 40 问。可从[通勤](by-date/spring.md#2026-03-21)、[城市韧性](by-date/spring.md#2026-04-11)或[并行算法](by-date/spring.md#2026-05-09)开始。3 月 8 日仅收录口语与写作。话题来自[托你的福和国际教育联盟](by-date/sources.csv)，练习按话题改写，正文摘录仅存本机 `toefl/by-date/local/spring/`。
 
 **2026 年 9 月 23 日**　[四科话题与自测](by-date/2026-09-23.md)合并国际教育联盟的两篇回顾。可练 8 道读听自测、6 个邮件任务、6 个学术讨论话题和 6 组面试。另有[2025 年 7 月旧版综合口语与 2026 年 9 至 12 月五场读听补充](by-date/supplement.md)。[来源与日期](by-date/sources.csv)
@@ -106,7 +110,7 @@
 
 [2026 年 12 月 20 日上午场](recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。读听内容另见上方「托你的福」整理稿。[2025 学术讨论](by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](by-date/discussion-sources.csv)回查。
 
-[按 243 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
+[按 245 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
 
 日期索引整合下列单日回顾和 [389 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
 

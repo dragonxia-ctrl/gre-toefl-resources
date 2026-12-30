@@ -34,6 +34,8 @@
 
 ### GRE 历年回忆题
 
+**机经改写 65 题**　[句子等价 24 题](kmf/december.md#句子等价) · [双空 8 题与三空 5 题](kmf/december.md#多空填空) · [数量比较 28 题](kmf/december.md#数量比较)。逐题附中文解法。[来源表](kmf/december-sources.csv)分列原页参考答案与自测答案，保留 2025 年 1 月至 2026 年 12 月的考满分标注。原页摘录存于本机 `gre/kmf/local/december.md`。
+
 **机经分科练习 33 题**　[填空与逻辑 5 题](kmf/review.md#填空与逻辑) · [整数与代数 8 题](kmf/review.md#整数与代数) · [统计与图表 8 题](kmf/review.md#统计与图表) · [计数与概率 4 题](kmf/review.md#计数与概率) · [几何 8 题](kmf/review.md#几何)。按考满分 2025 年 1 月至 2026 年 12 月的标注选题，改写练习附中文解法。[逐题来源](kmf/review-sources.csv)保留题号、月份、标签和原站参考答案。网页摘录与 11 张题图仅存本机 `gre/kmf/local/review/`。
 
 **语文与数学混合练习**　[语文 4 题](kmf/mixed.md#语文)含三空填空、句子等价和两道短阅读。[数学 22 题](kmf/mixed.md#整数与代数)可按[集合与概率](kmf/mixed.md#集合与概率)、[数据分析](kmf/mixed.md#数据分析)和[几何](kmf/mixed.md#几何)选练。每题有中文解法。[考满分的题号、月份和原站答案](kmf/mixed-sources.csv)覆盖 2025 年 1 月至 2026 年 12 月。改写题请按练习页答案核对，原页摘录和 4 张题图仅存本机 `gre/kmf/local/mixed/`。
@@ -139,6 +141,8 @@
 
 ### GRE 专项练习
 
+**数学入门与分科卷**　[Quant Gratis 12 题](gratis/README.md)附英语和西班牙语解析。[Collegedunia 第二套和三份补充卷](print-2026/README.md#collegedunia-第二套与补充卷)共 76 页。数学第二套的第 20、21 题重复且答案有误，第 25 题前后答案不一致，索引附复算。
+
 **词义与语境**　Study Suite 2026 年 12 月版的 [138 道自测](study-suite/practice.md)包括熟词新义 40 题、易混词 60 题、逻辑信号 24 题、阅读语气 8 题和写作论点 6 题。[词根与词群](study-suite/reference.md)可与[分组词表](study-suite/words.csv)搭配复习。639 个词按拼写与 GRE Recall 对照，519 个重合。筛选末列空白可先学其余 120 个词。[原始词表](study-suite/gre_words.json) · [MIT 许可](study-suite/LICENSE)
 
 **Collegedunia 2025 分科卷**　[数学 25 题、语文 12 题及语文解析](print-2026/README.md#collegedunia-2025-分科练习)。两份语文 PDF 是同组题。卷首采用旧版计时，部分内容与已有 ETS 练习重合。
@@ -161,7 +165,7 @@
 
 **ETS 数学复习**　[数学复习与样题页码](print-2026/README.md#ets-数学复习与样题) · [本机 PDF 校验表](print-2026/files.csv)
 
-**纸面练习**　[Quant Daily 数学 30 题](print-2026/quant-daily.pdf)按六个专题分组，[第 15 页起有解法](print-2026/quant-daily.pdf#page=15)。[可打印资料](print-2026/README.md)另列 MiM-Essay、TestPrepCake 和 Test Ninjas 的四套综合卷、各科练习、PrepDrills 数学公式及 ETS 数学复习册、语文和数学样题、解题策略、计算器与成绩使用指南等。另有 [Examundo 中英数学 38 题](print-2026/README.md#examundo-中英数学)，含中文解法与术语表。连同 Collegedunia 分科卷，共 37 份 PDF 仅存本机，见[原站直链及校验清单](print-2026/files.csv)。
+**纸面练习**　[Quant Daily 数学 30 题](print-2026/quant-daily.pdf)按六个专题分组，[第 15 页起有解法](print-2026/quant-daily.pdf#page=15)。[可打印资料](print-2026/README.md)另列 MiM-Essay、TestPrepCake 和 Test Ninjas 的四套综合卷、各科练习、PrepDrills 数学公式及 ETS 数学复习册、语文和数学样题、解题策略、计算器与成绩使用指南等。另有 [Examundo 中英数学 38 题](print-2026/README.md#examundo-中英数学)，含中文解法与术语表。连同 Collegedunia 分科卷，共 42 份 PDF 仅存本机，见[原站直链及校验清单](print-2026/files.csv)。
 
 **离线练习**　[填空 45 题](study-suite/tc.md) · [句子等价 45 题](study-suite/se.md) · [阅读 12 篇 27 题](study-suite/gre_reading.md) · [逻辑 24 题](study-suite/arguments.md) · [数学公式 52 张](study-suite/formulas.md) · [Issue 40 题及同题三篇范文](study-suite/issue.md)。取自 [Apurba94 的 2026 年 12 月版](https://github.com/Apurba94/gre-toefl-study-suite/tree/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content)，保留 [MIT 许可](study-suite/LICENSE)和原始数据。语文题已重新排列选项，可逐题展开查看参考答案及英文解析。
 

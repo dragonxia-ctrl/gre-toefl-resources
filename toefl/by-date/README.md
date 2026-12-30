@@ -2,7 +2,7 @@
 
 [返回 TOEFL](../README.md) · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [网页校验表](sources.csv) · [2026 学术讨论来源](discussion-2026-sources.csv)
 
-- **离线练习**　[2 至 5 月十场补充练习](spring.md) · [9 月 23 日四科](2026-09-23.md) · [旧版综合口语与五场读听](supplement.md) · [12 月 26 日四科回忆](2026-12-26.md) · [八篇四科回顾](topics.md) · [2026 面试口语](interview.md) · [2026 年 12 月读听](december.md) · [2025 至 2026 旧版独立口语](independent.md) · [2026 学术讨论](discussion-2026.md) · [2025 学术讨论](discussion.md) · [2026 邮件写作](email.md) · [2024 年 9 月独立口语 PDF](2024-09-speaking.pdf) · [2023 独立口语](talk.md) · [2021 年 12 月四科回顾](2021-12-22.md)
+- **离线练习**　[20 份月报与写作练习](monthly.md) · [2025 年 10 月两场](october-2025.md) · [2 至 5 月十场补充练习](spring.md) · [9 月 23 日四科](2026-09-23.md) · [旧版综合口语与五场读听](supplement.md) · [12 月 26 日四科回忆](2026-12-26.md) · [八篇四科回顾](topics.md) · [2026 面试口语](interview.md) · [2026 年 12 月读听](december.md) · [2025 至 2026 旧版独立口语](independent.md) · [2026 学术讨论](discussion-2026.md) · [2025 学术讨论](discussion.md) · [2026 邮件写作](email.md) · [2024 年 9 月独立口语 PDF](2024-09-speaking.pdf) · [2023 独立口语](talk.md) · [2021 年 12 月四科回顾](2021-12-22.md)
 - **日期口径**　以文章标注为准，同日多来源合并一行。表内包含已有的单日回顾，专题和季报仍见[分目录](../README.md)。阅读栏只列部分话题。空栏表示本表未收录。
 - **来源差异**　2023-11-04 的 TestDaily 读听小标题写 11 月 1 日。国际教育联盟 2026-05-30 的标题与结尾日期冲突。2025-06-14、2026-08-19 的原有回顾及 2026-03-29 的邮件场次也待确认。新东方在线 2025-02-22 和 09-21 有汇总页科目标错的链接，已按单篇正文归类。
 - **原件**　[江博教育 PDF](https://www.joyboom.com/static/upload/file/20240926/1727349992393545.pdf) 两页共 12 条口语记录，含同日上下午场及跨日重复题。新东方在线和托你的福的原文链接在对应练习页及校验表内。
@@ -70,6 +70,8 @@
 | 2025-11-22 | [原有回顾](../recalls/2025/2025-11-22-td.md) | 英国工业化与运输 | [回顾](https://www.testdaily.cn/104597/) | — |
 | 2025-11-15 | 讨论 [14](discussion.md#q14) · [25](discussion.md#q25) · [50](discussion.md#q50) · [57](discussion.md#q57) · [59](discussion.md#q59) | 侏罗纪与白垩纪 | [回顾](https://www.testdaily.cn/104586/) | — |
 | 2025-11-08 | [原有回顾](../recalls/2025/2025-11-08-td.md) | English Agriculture | [回顾](https://www.testdaily.cn/104575/) | — |
+| 2025-10-25 | [四科](october-2025.md#2025-10-25) | 地磁、欧洲农业革命 | [回顾](https://www.testdaily.cn/104548/) | [上午写作](https://m.koolearn.com/sat/20251027/807796.html) · [下午写作](https://m.koolearn.com/sat/20251027/807809.html) |
+| 2025-10-18 | [口语与写作](october-2025.md#2025-10-18) | — | — | [口语](https://m.koolearn.com/sat/20251020/807685.html) · [写作](https://m.koolearn.com/sat/20251020/807686.html) |
 | 2025-10-11 | — | — | — | [写作](https://sat.koolearn.com/20251013/807611.html) · [口语](https://sat.koolearn.com/20251013/807610.html) |
 | 2025-09-21 | 讨论 [07](discussion.md#q07) · [19](discussion.md#q19) · [24](discussion.md#q24) | 鹿的季节性求偶 | [回顾](https://www.testdaily.cn/104486/) | [写作](https://sat.koolearn.com/20251013/807604.html) · [口语](https://sat.koolearn.com/20251013/807603.html) · [听力](https://sat.koolearn.com/20251013/807602.html) |
 | 2025-09-20 | [原有回顾](../recalls/2025/2025-09-20-td.md) | 美国公共交通建设 | [回顾](https://www.testdaily.cn/104485/) | [上午写作](https://sat.koolearn.com/20251013/807590.html) · [上午口语](https://sat.koolearn.com/20251013/807587.html) · [下午写作](https://sat.koolearn.com/20251013/807596.html) · [下午口语](https://sat.koolearn.com/20251013/807594.html) |

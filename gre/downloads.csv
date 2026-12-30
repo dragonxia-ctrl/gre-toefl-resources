@@ -193,8 +193,8 @@ study-suite/se.json,16684,d25f54fb853242a248add85275ddc273e57086078d0f8165e37a3f
 study-suite/se.md,19272,9b4da427a91033c5205c6acc2d9823d62a89e60300e7a441e4589b550cf3494f,社区练习整理,study-suite/se.json,
 study-suite/tc.json,20155,6cf564ef7e1bcd93ddd67d22a142430830d81eca989dc6d3c507106d0e239b48,GitHub 原件,https://github.com/Apurba94/gre-toefl-study-suite/blob/a7f72aea037982fba5d1e94cfa53fa771696e0e1/web/content/tc.json,2d66f20d612b3c8bd4fc0f1e0a43e3954c194cd5
 study-suite/tc.md,24370,ac65707b2771905ec9b7373df6e44cd62561cba5a799ee98ec8f94ea1fe104a8,社区练习整理,study-suite/tc.json,
-print-2026/files.csv,8474,464eb8a21a2b2c5f8dcc81d833f0109d9283a9994d65b372e21e0e92eda7a6e9,本地 PDF 校验清单,各行原站链接,
-print-2026/README.md,11059,36f41733cad8ef97748889ce49fd126854738d8aaa469bbc9f9376af29dfa0db,原站下载索引,print-2026/files.csv,
+print-2026/files.csv,9748,18f45deed43508353e469c115138aeb8e1c14b00b7e0e9ecd32876c42e6f3c03,本地 PDF 校验清单,各行原站链接,
+print-2026/README.md,13354,934bc01c52ac6ecb698b664f6b414b87651b4945b5fe615e3d03feecb380d70a,原站下载索引,print-2026/files.csv,
 kmf/blanks-sources.csv,7710,83eb84d739dcb7f22abf47d6fd917f9803027b32afeb6e67a826cd7a620c50dc,网页校验表,各行原网页,
 kmf/blanks.md,27206,2e3125bcd7cba92b07dce2eeb507e59d5aa3de308b2419fd235799456b44acd5,机构回忆改写与练习,kmf/blanks-sources.csv,
 centre/LICENSE,1071,a0237918426238d7d69f89aae82b9c90bc8837cf0ba45428168d4009d95cf89a,上游原件,https://github.com/prans-code/gre-practice-centre/blob/60952229ca5418102872c60867578437a4a0c1c1/LICENSE,53d56ad34d82b9aa56d12aedd370bba98477bf8d
@@ -308,3 +308,8 @@ study-suite/tone.json,5390,2342baf94b3890662b796c3c37bba26f0d6ba75ea49b3d5eccb0f
 study-suite/words.csv,81405,99328155db8d16d5b7b40f1ce0f0971473ca55d050b7bdfb9f6c107605e62b60,分组词表及 GRE Recall 对照,study-suite/gre_words.json · recall-vocab/words.json,
 study-suite/practice.md,40177,5be4145300f4e9211658bd5f27149461b87a0045073ef0d07780a58811630d30,社区专项自测,study-suite/second_meanings.json · study-suite/confusables.json · study-suite/signals.json · study-suite/tone.json · study-suite/theses.json,
 study-suite/reference.md,17440,be7c7b0f47f51323a77aa20c1af008e4232e5291aaa0edeef6f898c22341ecce,分类复习表,study-suite/roots.json · study-suite/clusters.json · study-suite/glossary.json,
+gratis/LICENSE,1072,3dc2ef0f4cac9da9a648e65a00ae04e95e4670835bca8e23b13edbad4c658aaa,上游 MIT 许可,https://github.com/francoriottini/gre-prep-platform/blob/17d7748b098a798ca0ee2f0d97ee0d34872f65f6/LICENSE,8bacee34b5e9468c14008f215146e0148e2a94f4
+gratis/questions.json,8152,60e77a61cdc9a6a2e51b987404ee1e14dd871eb16a1bc7d1e4cc9fc76c95b880,GitHub 原件,https://github.com/francoriottini/gre-prep-platform/blob/17d7748b098a798ca0ee2f0d97ee0d34872f65f6/content/questions.quant.sample.json,a3370d4d6a774a778ddc5d395ae04581566facf6
+gratis/README.md,4520,3fd6a362b589012119423eea681fee7416cab4ff4da0e08137725c9000fcabfd,数学基础题与英西双语解析,gratis/questions.json,
+kmf/december-sources.csv,15027,522e324e76e43ee96c7580c7372ce6c9a7d19abaad00c60a29ad40f4d2ee782b,机经月份、原页校验及答案对照,各行原网页,
+kmf/december.md,28837,067b646ce3e1e804e90924081de14b87a14debfe0fc27ede8f8d995c1d9ae13f,句子等价、填空与数量比较改写,kmf/december-sources.csv,

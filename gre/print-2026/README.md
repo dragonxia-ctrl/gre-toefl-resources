@@ -10,7 +10,24 @@
 
 ## 仅提供原站下载的资料
 
-以下 37 份 PDF 的公开转载许可尚未核实。已下载到本机的原件按清单放在本目录的 `local/` 下，不随 Git 同步。单项练习与综合卷可能有重题。估分仅供自测。
+以下 42 份 PDF 的公开转载许可尚未核实。已下载到本机的原件按清单放在本目录的 `local/` 下，不随 Git 同步。单项练习与综合卷可能有重题。估分仅供自测。
+
+### Collegedunia 第二套与补充卷
+
+2025 年 10 月 3 至 4 日生成的五份 PDF 共 76 页。前两份的卷首沿用旧制，后面三份是短篇练习。可按题目选练，计时以 [ETS 考试结构](https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html)为准。
+
+| 原站 PDF | 页数 | 选题建议 |
+| --- | ---: | --- |
+| [语文 Set 2](https://image-static.collegedunia.com/public/image/GRE_2025_Verbal_Reasoning_Set_2_Question_Paper_6dc0d7fddf84d91b5dc787e8a3ea4fdf.pdf) | 10 | 25 题，无答案。第 3 页起有文学评论阅读，第 9–10 页讨论植物输水。 |
+| [数学 Set 2](https://image-static.collegedunia.com/public/image/GRE_2025_Quant_Sample_Paper_Set_2_1__a7a94fd8225d5d06621c39a8e133dfcb.pdf) | 25 | 题号到 25，随题附解法。第 2 页起练数量比较，第 17 页起练刹车距离读图。先看下方勘误。 |
+| [Sample Paper 1](https://image-static.collegedunia.com/public/image/GRE_Sample_Paper_Set_1_1__a2d2bbeda83d9fec39f2011ecf898c22.pdf) | 8 | 数学比较、单选、多选、填数与数据分析。标题写有解析，正文未见答案。部分题与 ETS 旧练习重合。 |
+| [Sample Paper 2](https://image-static.collegedunia.com/public/image/GRE_Sample_Paper_Set_2_1bf2bb5c2ab845a80dca5d1a3f46f018.pdf) | 16 | 1–3 题练语法与选词，4–7 题练不等式、速率、利润和中位数，8–10 题讨论科技、选专业和协作。 |
+| [Sample Paper 3](https://image-static.collegedunia.com/public/image/GRE_Sample_Paper_Set_3_59557c1b89e469d30032cab65bba9734.pdf) | 17 | 4、5 题练组合和集合。8–10 题涉及媒体职责、交通投入与领导力。与上卷的天文选词、水管和中位数题有重复。 |
+
+**数学 Set 2 勘误**
+
+- 第 20、21 题相同。所求为不能整除 25! 的最小正合数，选 **E，58**。28 可以写成 4 × 7，两个因子都在阶乘里。小于 58 的合数若有大于 25 的素因子，至少为 2 × 29，矛盾。其余只需检查不超过 57 的素数幂。2、3、5、7 的最高幂分别是 32、27、25、49，都整除 25!，更大的素数在范围内至多出现一次。
+- 第 25 题开头误标 C，末页已更正为 **E，304 米**。等面积长方形的长为 64 × 48 ÷ 24 = 128 米，周长为 2 × (128 + 24)。
 
 ### Collegedunia 2025 分科练习
 
