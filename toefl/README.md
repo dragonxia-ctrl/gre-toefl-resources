@@ -32,6 +32,8 @@
 
 ### TOEFL 社区模拟题
 
+**Fazeel 2026 年 9 月练习**　[四科练习与 8 道组句加练](fazeel/README.md)。阅读、听力各有三个模块，完成第一阶段后可选基础或进阶。听说用文字稿，题目下方可展开答案或范例。
+
 **Concord Homework**　[30 套模拟卷与逐套录音](print-2026/README.md#concord-四科模拟卷)按学术阅读和面试话题选卷。每套提供听力第一模块、第二模块两种难度、口语题与回答示范。[150 段 MP3 清单](print-2026/concord-audio.csv)附时长和下载地址。
 
 **Study Suite 四科题库**　[计时版与使用说明](study-suite/README.md) · [下载单文件练习页](study-suite/mock.html)。2026 年 12 月版按题型抽练，听力与复述可用本机英语合成语音，点 Transcript 查看文字稿。完整题库另有 [阅读 24 篇 59 题](study-suite/reading.md)、[听力 46 题](study-suite/listening.md)、[组句 25 题、邮件和讨论各 8 题](study-suite/writing.md)及[复述 30 句、面试 32 问与口语表达](study-suite/speaking.md)。
@@ -92,6 +94,8 @@
 
 ### TOEFL 历年回忆题
 
+**2026 年 12 月 30 日上午**　[阅读与听力](by-date/2026-12-30.md#阅读)含冰芯、鲸类、白蚁丘等话题，另编补词和听力短讲。[邮件与讨论](by-date/2026-12-30.md#邮件)各 5 题，[复述与面试](by-date/2026-12-30.md#复述)各 4 组，附相近话题的练习链接。
+
 **月度回顾与单日补充**　菁英 Plus 的 [2026 年 10 份月报](by-date/monthly.md#2026-年)配邮件和学术讨论练习，[2025 年 10 份月报](by-date/monthly.md#2025-年)配独立口语话题与写作思路。部分话题可能与季报重合，月报不计入单日场次。另补 [2025 年 10 月 18 日口语与写作和 25 日四科回忆](by-date/october-2025.md)。
 
 **2026 年 2 至 5 月**　[十场口语与写作、九场阅读与听力](by-date/spring.md)补充原来只收录邮件的十个日期。含 18 道阅读与听力自测题、10 个邮件任务、10 道学术讨论和 10 组面试共 40 问。可从[通勤](by-date/spring.md#2026-03-21)、[城市韧性](by-date/spring.md#2026-04-11)或[并行算法](by-date/spring.md#2026-05-09)开始。3 月 8 日仅收录口语与写作。话题来自[托你的福和国际教育联盟](by-date/sources.csv)，练习按话题改写，正文摘录仅存本机 `toefl/by-date/local/spring/`。
@@ -110,7 +114,7 @@
 
 [2026 年 12 月 20 日上午场](recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。读听内容另见上方「托你的福」整理稿。[2025 学术讨论](by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](by-date/discussion-sources.csv)回查。
 
-[按 245 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
+[按 246 个日期查找](by-date/README.md) · [2026 年邮件写作 37 条](by-date/email.md) · [2024 年 9 月口语 PDF](by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](by-date/talk.md) · [2021 年 12 月 22 日四科回顾](by-date/2021-12-22.md)
 
 日期索引整合下列单日回顾和 [389 篇来源网页](by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
 
@@ -254,6 +258,10 @@
 </details>
 
 ### TOEFL 专项练习
+
+**口语与写作 173 组**　Ariel Lee 2026 年 12 月版含[邮件 45 封](responses/README.md#邮件)、[学术讨论 45 篇](responses/README.md#学术讨论)、[面试 39 组](responses/README.md#面试)和[复述 44 组](responses/README.md#复述)。题干相同的面试合并展示不同答法。范例分数为社区评价。
+
+**PrepDrills 四科专项**　[补词 50 篇、组句 30 题与学术词汇 40 词](print-2026/README.md#prepdrills-四科专项)附练习和答案页码。[听力 54 题与面试 4 问](print-2026/prep-skills.csv)共 37 段录音。
 
 **复述练习**　[PrepDrills 三组录音](print-2026/README.md#prepdrills-复述)按日常习惯、效率工作坊和研究图书馆三个场景分级。每组 1 段说明和 7 句练习。可逐句播放，或在本机 `toefl/print-2026/local/prep-audio/` 练习后再看核对稿。[24 段录音校验](print-2026/prep-audio.csv)
 

@@ -331,9 +331,9 @@ awesome-toefl/writing/academic-discussion.md,11316,7c7587a3e14aab92be2474897fa33
 awesome-toefl/writing/email.md,8366,04b67831b05b2bed6c14fb8c3c8abb70cb0e004de5395460e2d2574ce51ac6b5,原件,https://github.com/WonderfulClaire/awesome-toefl/blob/c106b8d32a35c4f3340daa678defc63641e75af0/bank/writing/email.md,d1d40a2f0774ec18ec76e73e8f576e4e5a85d5bd
 by-date/2021-12-22.md,1288,76b38561d08cdcbe494c6b5a1b7e5f9d78b250af6b88126185980ae5c50f9bfb,网页索引与练习整理,by-date/sources.csv,
 by-date/2024-09-speaking.pdf,132448,424e9c416e75b337ed918738b6f97fe20b172724206a758cbabb2dd792e4e4a5,原件,https://www.joyboom.com/static/upload/file/20240926/1727349992393545.pdf,
-by-date/README.md,43239,901347286f100b17cccdc3b0c6c599e590dfd1b23ea985dd44a9709179c800e7,网页索引与练习整理,by-date/sources.csv · by-date/monthly-sources.csv,
+by-date/README.md,43398,5d009afe9c6cfd01a45063b3ca71100be0cd8b924b2f6b5afa03df7959eae9e6,网页索引与练习整理,by-date/sources.csv · by-date/monthly-sources.csv,
 by-date/email.md,6751,54d107c5a62ae9981122e758070a071bba20fcb8d92ba4914ad81b2aa86f208e,网页索引与练习整理,by-date/sources.csv,
-by-date/sources.csv,58561,5d1af59d3ce02bdbc8098a2a6987f59e81f9069a5c0faa480c0217b385a8c7ed,网页校验表,各行原网页,
+by-date/sources.csv,58913,d6dc13aa4eb7c5a8623caa86a02f5c8369a192f7fd873589b162b71da8b81549,网页校验表,各行原网页,
 by-date/talk.md,8595,d479e12b52931903650b78e20d541cc302528e4d93873fa9a3660e07757993c6,网页索引与练习整理,by-date/sources.csv,
 elite/2022-Q1.pdf,778036,288217ea0c09e818647c655e1848b31d94dc2bf5da1e1fbc4ca041ba5686fe7b,原件,https://www.elite-center.com.tw/files/2022%20TOEFL%20iBT%E7%9C%9F%E9%A1%8C%E5%AD%A3%E5%A0%B1_%E7%AC%AC%E4%B8%80%E5%AD%A3.pdf,
 elite/2022-Q2.pdf,790920,5d38c11e1e1c59a535852bd3271884d9f30b05f4ade5742bf206514ffc54f703,原件,https://www.elite-center.com.tw/files/2022%20TOEFL%20iBT%E7%9C%9F%E9%A1%8C%E5%AD%A3%E5%A0%B1_%E7%AC%AC%E4%BA%8C%E5%AD%A3.pdf,
@@ -524,7 +524,7 @@ goodmocks/listening.pdf,437812,089f37923f783aaba2684a48aafed4a93e96c86d99f540e39
 goodmocks/writing.pdf,353459,dd470b44f7f62465b249e767e812e1dbffc381f2f807b02f2238ace4a723034a,原站 PDF,https://goodmocks.com/downloads/toefl-2026-writing-practice-test.pdf,
 goodmocks/speaking.pdf,342480,c1f48af3a5dec625d5c9caffbb404206ab9f6acd6703340a731638dd34ed5e75,原站 PDF,https://goodmocks.com/downloads/toefl-2026-speaking-practice-test.pdf,
 by-date/topics.md,7830,10559e1acbea4761ce99e4a86e689355a74fbd784bb320dc49d9a1150d4397dc,四科回忆整理及练习,by-date/sources.csv,
-print-2026/files.csv,8967,86f568ab1a7df17f0a3fcd6f9cd41a4ad88747b101f5c0e9a64eed8e96696d23,本地 PDF 校验清单,各行原站链接,
+print-2026/files.csv,9546,d06ec1ffc5e676acfb1b947715d40f418f17613da9f1d4f31fb177e3dab9a238,本地 PDF 校验清单,各行原站链接,
 studio/LICENSE,1064,182fd85877b88b7bd2c9bfcb3264b36949dbb83c5fa90af773d1f31417a22128,上游原件,https://github.com/Obihang/toefl-prep-studio/blob/af793650f0a0ac3d9baf04005370becdc010fe1c/LICENSE,9ad8d89b8872745a0b009b7c6d3b406f76c6b755
 studio/coachCuratedBank.ts,111863,4639c43f7bc6377228d3a493bd0448f48137efdba0a772cb062f40edb2072a56,上游原件,https://github.com/Obihang/toefl-prep-studio/blob/af793650f0a0ac3d9baf04005370becdc010fe1c/src/utils/coachCuratedBank.ts,1b8ccf81e376e4ec6cbaf707b1ee5f647cafc70c
 studio/drills.md,75033,4ec3030608434aafb2a1ddd5825af277da99b73af6be3d83488c128e54108b3f,专项加练与范文,studio/coachCuratedBank.ts,
@@ -541,7 +541,7 @@ score-data/universities.csv,22091,e2bad1533f64f0636aebaa6a47f8d9a81ccec39bc3b234
 score-data/README.md,9799,d56023fe5e4baa35e6159e44a362b5f22633726db657e76873cf05ffc0ceeab2,分数与学校索引,score-data/universities.csv,
 by-date/discussion-2026-sources.csv,4397,bfdcb115c557ad60f7bfba66e4b1212e674ebf6f5bd0cfd614aafa57ba393970,学术讨论来源与网页校验,各行原网页,
 by-date/discussion-2026.md,14090,081548d1241934daffcbea4e17d07748aa5ccd03f24430ee530fd2dbec254326,学术讨论回忆话题改写,by-date/discussion-2026-sources.csv,
-print-2026/README.md,38572,62b20b69f1e0899a106d6b1da12cb251ee4b0f456f9deb24d7a4418e47dc076e,考试蓝图、技术手册、练习与录音目录,print-2026/files.csv · print-2026/audio.csv · print-2026/prep-audio.csv · print-2026/concord-audio.csv,
+print-2026/README.md,46199,dff0387c5ea8927f28a4b20c0dd6f1faa1f88c9855c80d0f6c6bd7d1d7038170,考试蓝图、技术手册、练习与录音目录,print-2026/files.csv · print-2026/audio.csv · print-2026/prep-audio.csv · print-2026/concord-audio.csv · print-2026/prep-skills.csv,
 score-data/LICENSE,1065,9ca185390161ae325316bd63a247a4e85f0e9a910c687f5fbd19f23cb840c918,上游原件,https://github.com/toeflhub/toefl-2026-public-data/blob/77b5d0f61fbb50be72e453181180c9dcc2ccdf4a/LICENSE,b2288624c5ef9ca5806b5de2d1172530025d494c
 by-date/2026-12-26.md,8115,c0a8f7177c0d5329ce840ccfd008055bea2c88ce14db7cf997219bf556bd2edd,四科回忆整理及练习,by-date/sources.csv,
 listening-36/files.csv,28075,3e64140f53113a6c75db92e422e11171aca62e4fa563f74aa94aef12743a11ef,本地听力文件校验清单,各行上游文件,
@@ -606,3 +606,16 @@ by-date/monthly-sources.csv,5731,38495a549293c0fd58d5dac6642c01d76ccd37a03a63710
 by-date/monthly.md,5938,3973ca28815a728a4cf2b30907cbe5b525bdbcaca24cfcdd2d1b76a2acbb3797,月报话题与写作练习,by-date/monthly-sources.csv,
 by-date/october-2025.md,2482,56269a1929f46e475f8ebf692156e97a45b316fbdaa812b835465b12f5e43484,两场回忆与练习,by-date/sources.csv,
 print-2026/concord-audio.csv,32889,ea157cfd01759801dec2e441bc4e6d50f40ba2450bf74374bdca07ccdb76f1cb,本机模拟卷录音与校验,各行原站 MP3,
+by-date/2026-12-30.md,6935,95b56e76c0b68c3349aa3ba241a40ca0995d1aa8be07019bae8c4f34bf0a33f1,四科回忆与自编练习,by-date/sources.csv · responses/README.md,
+print-2026/prep-skills.csv,9638,ba6a1a4a6664af39c5bff957165b4b2fc9476e8ea36cf84d2984315da6cfb3c4,听力与面试逐段校验,各行原站 MP3,
+responses/LICENSE,1066,5ce6c5f9438d25e4b122b4637ce0c27b8392a5adbe2eb70cb710d4f65bbe4ed1,上游 MIT 许可,https://github.com/ariel-lee-1023/toefl-2026/blob/f76e97fd836c0c4989dedcd1d9653cc2474b3b57/LICENSE,21a6aacb4c5a74ac902bfb3a5011f2b97c2316ca
+responses/sources.csv,53773,3af236372d0c43600978cc43b0426005516e3e427871927ddc604aa314f45a78,口语和写作的 178 份来源及合并说明,各行上游固定版本,
+responses/README.md,8662,3540b185b0ed6d67d5685c99e8db3df92d86b1f3815a4470f9cf13ea9cde6e42,口语和写作 173 组索引,responses/sources.csv,
+responses/email.md,116564,3bb29302a7db0f34a8b2cad8fc0790e4c1c611231607ac34f837249917335dcd,邮件 45 封,responses/sources.csv,
+responses/discussion.md,164225,13d7e42997f56fdaa04fa1dab3019d19cad0e4393a0e530a062f07cf97c73d19,学术讨论 45 篇,responses/sources.csv,
+responses/interview.md,189201,9d0ee67097acb0ba7e7356b9dab5b906a19536088a4cae940c1c3df42094646f,面试 39 组,responses/sources.csv,
+responses/repeat.md,179473,d27862fcba8efe18a4870035d93726e3a4d17d96830dcb8d2a280cad48e40e95,复述 44 组,responses/sources.csv,
+fazeel/LICENSE,1072,6c9f52f6f0d1db09210c3dfb768cc50c16701adc0ddbe935ecd55f32887dfb3c,上游 MIT 许可,https://github.com/fazeel15/free-ai-toefl-practice/blob/3de6c7dcbad3df4b3a7565a3199e5fd522290a86/LICENSE,aee2c5d92281def1852cacab98ddc8da5f0f5325
+fazeel/sample-test.json,95219,797a9d682ece6ee168d7c8cb8986b3b970acc0bd62905af5679c082a956a775c,GitHub 原件,https://github.com/fazeel15/free-ai-toefl-practice/blob/3de6c7dcbad3df4b3a7565a3199e5fd522290a86/public/sample-test.json,0f5c76d4319dc02ce75b34dcb92939d5077cc5f1
+fazeel/sample-drill-build-a-sentence.json,7991,cb025ff0874676b48b1c2af1b90a671e6692ac58f98be1b17d5aedd286590d0c,GitHub 原件,https://github.com/fazeel15/free-ai-toefl-practice/blob/3de6c7dcbad3df4b3a7565a3199e5fd522290a86/public/sample-drill-build-a-sentence.json,6be3abe8912e14b6dd0ecae8d1b8124de938fcf8
+fazeel/README.md,57225,3c396b3edad6a5aad6aa1cd794586257ebdd1a5e2078fe6bc3352b282dd554d9,四科社区练习与组句加练,fazeel/sample-test.json · fazeel/sample-drill-build-a-sentence.json,

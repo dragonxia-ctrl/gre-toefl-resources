@@ -1,0 +1,2301 @@
+{
+  "meta": {
+    "schema_version": "toefl-2026.v1",
+    "test_id": "sample-001",
+    "title": "TOEFL iBT 2026 Sample Practice Test",
+    "scope": "full",
+    "difficulty": "band-5",
+    "created": "2026-09-08",
+    "timing": {
+      "reading_seconds": 1800,
+      "listening_seconds": 1740,
+      "writing_seconds": 1410,
+      "adaptive_route_threshold": 0.6,
+      "reading_stage1_seconds": 1260,
+      "reading_stage2_seconds": 540,
+      "listening_stage1_seconds": 1080,
+      "listening_stage2_hard_seconds": 660,
+      "listening_stage2_easy_seconds": 420
+    }
+  },
+  "reading": {
+    "modules": [
+      {
+        "stage": 1,
+        "variant": "fixed",
+        "tasks": [
+          {
+            "type": "complete_the_words",
+            "id": "r1-ctw",
+            "instructions": "Complete each word by typing the missing letters.",
+            "passage": "Many cities are now [[b1]] on public transport to reduce traffic [[b2]]. Planners argue that a well-designed bus network is far cheaper to [[b3]] than a subway, and that it can be [[b4]] quickly when a neighbourhood grows. Critics reply that buses share the road with cars and are therefore [[b5]] to the same delays. The compromise, in many places, has been a dedicated lane that gives buses [[b6]] at intersections. Early results are [[b7]], though the long-term effect on car ownership remains [[b8]].",
+            "blanks": [
+              {
+                "id": "b1",
+                "word": "relying",
+                "shown_prefix": "rel"
+              },
+              {
+                "id": "b2",
+                "word": "congestion",
+                "shown_prefix": "conge"
+              },
+              {
+                "id": "b3",
+                "word": "maintain",
+                "shown_prefix": "main"
+              },
+              {
+                "id": "b4",
+                "word": "extended",
+                "shown_prefix": "exte"
+              },
+              {
+                "id": "b5",
+                "word": "vulnerable",
+                "shown_prefix": "vuln"
+              },
+              {
+                "id": "b6",
+                "word": "priority",
+                "shown_prefix": "prio"
+              },
+              {
+                "id": "b7",
+                "word": "encouraging",
+                "shown_prefix": "encour"
+              },
+              {
+                "id": "b8",
+                "word": "uncertain",
+                "shown_prefix": "uncert"
+              }
+            ]
+          },
+          {
+            "type": "daily_life",
+            "id": "r1-dl",
+            "text_format": "email",
+            "title": "Subject: Change to lab session times",
+            "text": "Hi everyone,\n\nStarting next week, the Tuesday lab session moves from 14:00 to 16:00. The room is unchanged (Science Building, Room 212).\n\nI know this is short notice. The change is temporary and only affects the next three weeks, while the department repairs the ventilation system in the morning labs.\n\nIf 16:00 does not work for you, there is a second session on Thursday at 11:00 with about eight free places. Email me before Friday and I will move you across; after Friday the list is locked.\n\nPlease also bring your own safety goggles. The shared set has been sent for cleaning and will not be back until the end of the month.\n\nBest,\nDr. Halvorsen",
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "Why is the Tuesday lab session being moved?",
+                "options": [
+                  "The room is being used by another class.",
+                  "Ventilation repairs are taking place in the mornings.",
+                  "Too few students attended at 14:00.",
+                  "Dr. Halvorsen is away on Tuesdays."
+                ],
+                "answer": 1,
+                "explanation": "Paragraph 2: the change is made \"while the department repairs the ventilation system in the morning labs\"."
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "What does the writer mean by \"after Friday the list is locked\"?",
+                "highlight": "after Friday the list is locked",
+                "options": [
+                  "Students may no longer change sessions.",
+                  "The Thursday session will be cancelled.",
+                  "New students cannot join the course.",
+                  "The room will be closed at weekends."
+                ],
+                "answer": 0,
+                "explanation": "The sentence follows an offer to move students between sessions, so \"locked\" means no further moves."
+              },
+              {
+                "id": "q3",
+                "type": "multi_select",
+                "stem": "Which TWO things does the writer ask students to do? Select two.",
+                "options": [
+                  "Email before Friday if 16:00 is impossible",
+                  "Collect goggles from the shared set",
+                  "Move to Room 212 on Thursday",
+                  "Bring their own safety goggles",
+                  "Attend both sessions for three weeks"
+                ],
+                "answers": [
+                  0,
+                  3
+                ],
+                "select_count": 2,
+                "explanation": "The email asks students to email before Friday to switch, and to bring their own goggles because the shared set is away."
+              },
+              {
+                "id": "q4",
+                "type": "multiple_choice",
+                "stem": "How long will the new Tuesday time last?",
+                "options": [
+                  "Until the end of the month",
+                  "Three weeks",
+                  "The rest of the term",
+                  "One week"
+                ],
+                "answer": 1,
+                "explanation": "\"The change is temporary and only affects the next three weeks\"."
+              }
+            ]
+          },
+          {
+            "type": "academic_passage",
+            "id": "r1-ap",
+            "title": "The Deep Scattering Layer",
+            "paragraphs": [
+              "In the 1940s, naval sonar operators reported a puzzling result. Their instruments found a solid seafloor at about four hundred metres, and then found it again, hundreds of metres deeper, a few hours later. The shallow \"floor\" was not rock at all. It was a dense band of living animals, later named the deep scattering layer.",
+              "[[ins1]] The layer is made up mostly of small fish, squid and shrimp whose swim bladders and bodies reflect sound. [[ins2]] Every evening the whole band rises towards the surface to feed, and every morning it sinks back into darkness. [[ins3]] This daily vertical migration is the largest synchronised movement of animals on Earth. [[ins4]] Biologists now think it is driven less by hunger than by the risk of being seen.",
+              "The migration matters far beyond the animals themselves. Creatures that feed near the surface at night and are back at depth by day move carbon downwards far faster than sinking particles alone. Recent estimates suggest this biological pump carries a significant share of the ocean's carbon into deep water, where it may stay for centuries. That makes an ill-defined smudge on a sonar screen a serious variable in climate models."
+            ],
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "What surprised the sonar operators in the 1940s?",
+                "paragraph_ref": 1,
+                "options": [
+                  "The seafloor appeared to change depth.",
+                  "Their instruments stopped working at depth.",
+                  "The ocean was deeper than their charts showed.",
+                  "No fish were detected below four hundred metres."
+                ],
+                "answer": 0,
+                "explanation": "They found a \"floor\" at 400 m and then again much deeper a few hours later."
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "According to paragraph 2, why does the layer reflect sonar?",
+                "paragraph_ref": 2,
+                "highlight": "swim bladders",
+                "options": [
+                  "The animals are unusually large.",
+                  "Gas-filled swim bladders and bodies bounce sound back.",
+                  "The water is much colder at that depth.",
+                  "The animals all move in the same direction."
+                ],
+                "answer": 1,
+                "explanation": "The passage attributes the reflection to the animals' swim bladders and bodies."
+              },
+              {
+                "id": "q3",
+                "type": "multi_select",
+                "stem": "Which TWO statements about the daily vertical migration are supported by the passage? Select two.",
+                "options": [
+                  "It happens only in tropical oceans.",
+                  "It follows a daily cycle of rising and sinking.",
+                  "It is the largest synchronised animal movement on Earth.",
+                  "It is caused mainly by changes in water temperature.",
+                  "It was first described by biologists in the 1800s."
+                ],
+                "answers": [
+                  1,
+                  2
+                ],
+                "select_count": 2,
+                "explanation": "Paragraph 2 states both the daily cycle and that it is the largest synchronised movement."
+              },
+              {
+                "id": "q4",
+                "type": "sentence_insertion",
+                "stem": "Where would the following sentence best fit in paragraph 2?",
+                "sentence": "Sonar had, in effect, discovered the largest animal migration on the planet without realising it.",
+                "paragraph_ref": 2,
+                "answer": "ins4",
+                "explanation": "The sentence comments on the claim about the largest synchronised movement, so it belongs immediately after it."
+              },
+              {
+                "id": "q5",
+                "type": "multiple_choice",
+                "stem": "According to paragraph 3, why does the migration matter for climate?",
+                "paragraph_ref": 3,
+                "options": [
+                  "It warms the deep ocean.",
+                  "It moves carbon into deep water faster than sinking particles do.",
+                  "It reduces the number of surface feeders.",
+                  "It changes the salinity of the ocean."
+                ],
+                "answer": 1,
+                "explanation": "Animals feeding at the surface and returning to depth transport carbon downward quickly."
+              },
+              {
+                "id": "q6",
+                "type": "multiple_choice",
+                "stem": "What can be inferred about why the animals stay deep during the day?",
+                "highlight": "the risk of being seen",
+                "options": [
+                  "They stay deep in daylight to avoid being eaten.",
+                  "Predators cannot survive at four hundred metres.",
+                  "Feeding is easier in darkness because prey moves slowly.",
+                  "The layer contains no predators at all."
+                ],
+                "answer": 0,
+                "explanation": "\"driven less by hunger than by the risk of being seen\" points to predator avoidance."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "variant": "hard",
+        "tasks": [
+          {
+            "type": "complete_the_words",
+            "id": "r2h-ctw",
+            "instructions": "Complete each word by typing the missing letters.",
+            "passage": "Museums have begun to question who their collections are [[b1]] to. An object acquired in the nineteenth century may have been removed under conditions that would now be considered [[b2]]. Curators therefore face a difficult [[b3]]: returning an item can empty a gallery, while keeping it can [[b4]] a community that has asked for it back. Some institutions have chosen a middle path, [[b5]] ownership while retaining the object on loan. Others argue that this merely [[b6]] the decision. What has changed most is the [[b7]] of the conversation, which is now conducted in public rather than in private [[b8]].",
+            "blanks": [
+              {
+                "id": "b1",
+                "word": "accountable",
+                "shown_prefix": "accou"
+              },
+              {
+                "id": "b2",
+                "word": "unacceptable",
+                "shown_prefix": "unacc"
+              },
+              {
+                "id": "b3",
+                "word": "dilemma",
+                "shown_prefix": "dile"
+              },
+              {
+                "id": "b4",
+                "word": "alienate",
+                "shown_prefix": "alie"
+              },
+              {
+                "id": "b5",
+                "word": "transferring",
+                "shown_prefix": "transf"
+              },
+              {
+                "id": "b6",
+                "word": "postpones",
+                "shown_prefix": "postp"
+              },
+              {
+                "id": "b7",
+                "word": "tone",
+                "shown_prefix": "to"
+              },
+              {
+                "id": "b8",
+                "word": "correspondence",
+                "shown_prefix": "corres"
+              }
+            ]
+          },
+          {
+            "type": "daily_life",
+            "id": "r2h-dl",
+            "text_format": "notice",
+            "title": "Notice: Reading Room access during refurbishment",
+            "text": "From 3 March the Fourth-Floor Reading Room will close for refurbishment.\n\nDuring the closure, holders of a research card may request material from the closed stacks using the online form. Requests submitted before 15:00 will be available the following morning at the Level 2 desk; requests after 15:00 add a further working day.\n\nUndergraduates without a research card keep access to the open shelves on Levels 1 to 3 and to all electronic resources. No new research cards will be issued during the closure, but existing cards expiring before 30 June will be extended automatically.\n\nThe quiet study area moves to Level 2 East. Group study rooms are unaffected and may still be booked online.\n\nWe expect to reopen on 12 May.",
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "A research-card holder submits a request at 16:00 on Monday. When will the material be ready?",
+                "options": [
+                  "Tuesday morning",
+                  "Wednesday morning",
+                  "Monday evening",
+                  "Thursday morning"
+                ],
+                "answer": 1,
+                "explanation": "Requests after 15:00 add a further working day, so a Monday 16:00 request is ready Wednesday morning."
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "What happens to a research card that expires in May?",
+                "highlight": "will be extended automatically",
+                "options": [
+                  "It must be renewed at the Level 2 desk.",
+                  "It is extended without the holder doing anything.",
+                  "It becomes invalid on 3 March.",
+                  "It is replaced by a temporary card."
+                ],
+                "answer": 1,
+                "explanation": "Cards expiring before 30 June are extended automatically."
+              },
+              {
+                "id": "q3",
+                "type": "multi_select",
+                "stem": "Which TWO services are unaffected by the closure? Select two.",
+                "options": [
+                  "Access to the Fourth-Floor Reading Room",
+                  "Booking of group study rooms",
+                  "Issuing of new research cards",
+                  "The location of the quiet study area",
+                  "Access to electronic resources"
+                ],
+                "answers": [
+                  1,
+                  4
+                ],
+                "select_count": 2,
+                "explanation": "Group study rooms are explicitly unaffected, and electronic resources remain available."
+              },
+              {
+                "id": "q4",
+                "type": "multiple_choice",
+                "stem": "Who may request material from the closed stacks?",
+                "options": [
+                  "Any undergraduate",
+                  "Members of staff only",
+                  "Holders of a research card",
+                  "Anyone with a library account"
+                ],
+                "answer": 2,
+                "explanation": "The notice restricts closed-stack requests to research-card holders."
+              }
+            ]
+          },
+          {
+            "type": "academic_passage",
+            "id": "r2h-ap",
+            "title": "Why Sand Runs Out",
+            "paragraphs": [
+              "Sand is the second most consumed natural resource on Earth, after water. It is the bulk of concrete, the base of asphalt and the raw material of glass, and demand for it has roughly tripled in twenty years.",
+              "[[ins1]] The obvious question is why a substance that covers whole deserts could ever be scarce. [[ins2]] The answer lies in shape. [[ins3]] Desert grains, endlessly rolled by wind, are too smooth and rounded to lock together in concrete. [[ins4]] Construction therefore depends on the angular sand of riverbeds, floodplains and beaches, which is a far smaller and far slower-forming stock.",
+              "Extraction has consequences that rarely appear in the price. Dredging a riverbed lowers the water table, undercuts bridge foundations and lets salt water push further upstream. In several countries the trade has moved outside the law altogether, with organised groups stripping beaches at night. Substitutes exist, including crushed rock, recycled concrete and even desert sand treated to roughen its surface, but all of them cost more than a river does when nobody is charging for it."
+            ],
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "What is the main point of paragraph 1?",
+                "paragraph_ref": 1,
+                "options": [
+                  "Sand is rarer than fresh water.",
+                  "Sand underpins several major building materials and demand has grown sharply.",
+                  "Glass manufacture is the largest single use of sand.",
+                  "Sand consumption has stayed flat for twenty years."
+                ],
+                "answer": 1,
+                "explanation": "The paragraph lists sand's uses and notes that demand has roughly tripled."
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "According to paragraph 2, why is desert sand unsuitable for concrete?",
+                "paragraph_ref": 2,
+                "highlight": "too smooth and rounded",
+                "options": [
+                  "There is too little of it.",
+                  "Its grains are too smooth to interlock.",
+                  "It contains too much salt.",
+                  "It is too expensive to transport."
+                ],
+                "answer": 1,
+                "explanation": "Wind-rolled desert grains cannot lock together."
+              },
+              {
+                "id": "q3",
+                "type": "sentence_insertion",
+                "stem": "Where would the following sentence best fit in paragraph 2?",
+                "sentence": "One Gulf state has imported sand while sitting on some of the largest dunes in the world.",
+                "paragraph_ref": 2,
+                "answer": "ins4",
+                "explanation": "The example illustrates the point that desert sand cannot be used, so it follows that explanation."
+              },
+              {
+                "id": "q4",
+                "type": "multi_select",
+                "stem": "Which TWO consequences of dredging does the passage mention? Select two.",
+                "options": [
+                  "Bridge foundations are undermined.",
+                  "Rivers become deeper but cleaner.",
+                  "Salt water moves further inland.",
+                  "Desert dunes are depleted.",
+                  "Glass becomes more expensive."
+                ],
+                "answers": [
+                  0,
+                  2
+                ],
+                "select_count": 2,
+                "explanation": "Paragraph 3 lists undercut bridge foundations and salt-water intrusion."
+              },
+              {
+                "id": "q5",
+                "type": "multiple_choice",
+                "stem": "What does the final sentence suggest about substitutes for river sand?",
+                "paragraph_ref": 3,
+                "highlight": "when nobody is charging for it",
+                "options": [
+                  "They are technically impossible.",
+                  "They are unattractive mainly because river sand is effectively free.",
+                  "They are already the industry standard.",
+                  "They damage rivers more than dredging does."
+                ],
+                "answer": 1,
+                "explanation": "Substitutes cost more only because the river resource is unpriced."
+              },
+              {
+                "id": "q6",
+                "type": "multiple_choice",
+                "stem": "Which phrase best describes the author's attitude?",
+                "options": [
+                  "Concerned about an underpriced resource",
+                  "Confident that the problem has been solved",
+                  "Indifferent to environmental effects",
+                  "Opposed to construction in general"
+                ],
+                "answer": 0,
+                "explanation": "The passage stresses hidden costs and the absence of a price signal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "variant": "easy",
+        "tasks": [
+          {
+            "type": "complete_the_words",
+            "id": "r2e-ctw",
+            "instructions": "Complete each word by typing the missing letters.",
+            "passage": "The student cafe will open an hour [[b1]] from Monday. Staff said that many people arrive before nine, so the cafe decided to [[b2]] its hours. The new times will be [[b3]] on the door and on the website. Hot food will still be [[b4]] from eleven until three, and prices will not [[b5]] this term. The cafe also plans to add more [[b6]] near the window, because the room is often too [[b7]] at lunchtime. Students who want to give feedback can fill in a short [[b8]] at the counter.",
+            "blanks": [
+              {
+                "id": "b1",
+                "word": "earlier",
+                "shown_prefix": "ear"
+              },
+              {
+                "id": "b2",
+                "word": "change",
+                "shown_prefix": "cha"
+              },
+              {
+                "id": "b3",
+                "word": "displayed",
+                "shown_prefix": "displ"
+              },
+              {
+                "id": "b4",
+                "word": "available",
+                "shown_prefix": "avail"
+              },
+              {
+                "id": "b5",
+                "word": "increase",
+                "shown_prefix": "incr"
+              },
+              {
+                "id": "b6",
+                "word": "seating",
+                "shown_prefix": "seat"
+              },
+              {
+                "id": "b7",
+                "word": "crowded",
+                "shown_prefix": "crow"
+              },
+              {
+                "id": "b8",
+                "word": "survey",
+                "shown_prefix": "sur"
+              }
+            ]
+          },
+          {
+            "type": "daily_life",
+            "id": "r2e-dl",
+            "text_format": "message_thread",
+            "title": "Messages: Study group on Thursday",
+            "text": "Maya: Are we still meeting Thursday for the stats review?\n\nOmar: Yes, but I can't do 6pm any more. My shift changed. Could we do 4pm?\n\nMaya: 4 works for me. Lea?\n\nLea: 4 is fine. Can we use the library group room again? Last time the cafe was too loud.\n\nOmar: I'll book it. Room 3 if it's free, otherwise Room 5.\n\nMaya: Great. Bring the practice sheet from week 6, the one with the regression questions.\n\nLea: I don't have it. Can someone send a photo?\n\nOmar: I'll send it tonight.",
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "Why does Omar want to change the time?",
+                "options": [
+                  "He has a class at six.",
+                  "His work shift changed.",
+                  "The library closes at six.",
+                  "He is meeting someone else."
+                ],
+                "answer": 1,
+                "explanation": "Omar says \"My shift changed.\""
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "Where will the group meet?",
+                "options": [
+                  "In the cafe",
+                  "In a library group room",
+                  "At Omar's flat",
+                  "In Room 6"
+                ],
+                "answer": 1,
+                "explanation": "Lea asks for the library group room and Omar agrees to book it."
+              },
+              {
+                "id": "q3",
+                "type": "multi_select",
+                "stem": "Which TWO things has Omar agreed to do? Select two.",
+                "options": [
+                  "Book a room",
+                  "Print the practice sheet",
+                  "Send a photo of the practice sheet",
+                  "Change his shift",
+                  "Bring snacks"
+                ],
+                "answers": [
+                  0,
+                  2
+                ],
+                "select_count": 2,
+                "explanation": "\"I'll book it\" and \"I'll send it tonight\"."
+              },
+              {
+                "id": "q4",
+                "type": "multiple_choice",
+                "stem": "Why does Lea prefer the library?",
+                "highlight": "the cafe was too loud",
+                "options": [
+                  "It is closer to her flat.",
+                  "The cafe was too noisy last time.",
+                  "The library has free coffee.",
+                  "The room is bigger."
+                ],
+                "answer": 1,
+                "explanation": "Lea refers to the noise in the cafe last time."
+              }
+            ]
+          },
+          {
+            "type": "academic_passage",
+            "id": "r2e-ap",
+            "title": "How Honeybees Choose a Home",
+            "paragraphs": [
+              "When a honeybee colony grows too large, about half the bees leave with the old queen and gather on a branch as a swarm. They have only a few days to find a new home. The decision is made by a few hundred scout bees, and it is made without a leader.",
+              "[[ins1]] A scout that finds a possible cavity returns and dances on the surface of the swarm. [[ins2]] The length of her dance reflects how good she thinks the site is. [[ins3]] Other scouts watch, fly out to inspect the site themselves, and dance for it only if they agree. [[ins4]] A poor site therefore loses support quickly, while a good one attracts more and more dancers.",
+              "Once about fifteen scouts have gathered at one site, they return and signal that the choice is made. The swarm warms its flight muscles and lifts off together. Researchers have found that the colony almost always picks the best available cavity, even though no individual bee has visited more than one."
+            ],
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "What causes a swarm to form?",
+                "paragraph_ref": 1,
+                "options": [
+                  "The queen dies.",
+                  "The colony becomes too large.",
+                  "The hive is damaged.",
+                  "Winter is approaching."
+                ],
+                "answer": 1,
+                "explanation": "\"When a honeybee colony grows too large...\""
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "What does a scout's dance communicate?",
+                "paragraph_ref": 2,
+                "highlight": "The length of her dance",
+                "options": [
+                  "The distance to water",
+                  "How good she judges the site to be",
+                  "The number of bees in the swarm",
+                  "The direction of the wind"
+                ],
+                "answer": 1,
+                "explanation": "Dance length reflects the scout's assessment of the site."
+              },
+              {
+                "id": "q3",
+                "type": "sentence_insertion",
+                "stem": "Where would the following sentence best fit in paragraph 2?",
+                "sentence": "In other words, no bee simply takes another bee's word for it.",
+                "paragraph_ref": 2,
+                "answer": "ins4",
+                "explanation": "It restates the point that scouts inspect a site themselves before supporting it."
+              },
+              {
+                "id": "q4",
+                "type": "multi_select",
+                "stem": "Which TWO are true of the decision process? Select two.",
+                "options": [
+                  "A single leader bee decides.",
+                  "Scouts inspect sites themselves before supporting them.",
+                  "The swarm votes only once.",
+                  "Support for a poor site falls away quickly.",
+                  "The queen chooses the final site."
+                ],
+                "answers": [
+                  1,
+                  3
+                ],
+                "select_count": 2,
+                "explanation": "Paragraph 2 describes independent inspection and the rapid loss of support for poor sites."
+              },
+              {
+                "id": "q5",
+                "type": "multiple_choice",
+                "stem": "How is the final decision signalled?",
+                "paragraph_ref": 3,
+                "options": [
+                  "The queen makes a sound.",
+                  "About fifteen scouts gather at one site.",
+                  "All the bees visit the site.",
+                  "The dancing stops at sunset."
+                ],
+                "answer": 1,
+                "explanation": "A quorum of about fifteen scouts at one site ends the process."
+              },
+              {
+                "id": "q6",
+                "type": "multiple_choice",
+                "stem": "What is surprising about the swarm's choice?",
+                "paragraph_ref": 3,
+                "highlight": "no individual bee has visited more than one",
+                "options": [
+                  "The bees rarely reach agreement.",
+                  "The best site is usually chosen although no bee compares sites.",
+                  "The swarm takes several weeks to decide.",
+                  "Scouts never return to the swarm."
+                ],
+                "answer": 1,
+                "explanation": "The group reaches an optimal decision without any individual comparison."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "modules": [
+      {
+        "stage": 1,
+        "variant": "fixed",
+        "tasks": [
+          {
+            "type": "choose_a_response",
+            "id": "l1-cr1",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Woman",
+                "voice": "female"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Hey, do you know if the campus shuttle runs on Sundays?"
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "It only runs on weekdays, I think.",
+                "Yes, I took the bus yesterday.",
+                "The shuttle is blue and white.",
+                "I don't have a car either."
+              ],
+              "answer": 0,
+              "explanation": "Only option A answers a question about the Sunday timetable."
+            }
+          },
+          {
+            "type": "choose_a_response",
+            "id": "l1-cr2",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Man",
+                "voice": "male"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "I completely forgot we had a quiz today."
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "Congratulations on your result.",
+                "Don't worry, she said it's only worth five percent.",
+                "The quiz is in the library.",
+                "I forgot my umbrella too."
+              ],
+              "answer": 1,
+              "explanation": "The speaker is worried, so a reassuring reply fits."
+            }
+          },
+          {
+            "type": "choose_a_response",
+            "id": "l1-cr3",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Woman",
+                "voice": "female"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Would you mind if I opened the window? It's a bit stuffy in here."
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "No, go ahead.",
+                "Yes, I opened it this morning.",
+                "It's on the second floor.",
+                "I closed the door already."
+              ],
+              "answer": 0,
+              "explanation": "\"Would you mind\" is answered with \"No, go ahead\" to give permission."
+            }
+          },
+          {
+            "type": "choose_a_response",
+            "id": "l1-cr4",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Man",
+                "voice": "male"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Good news, the deadline got pushed back to Friday."
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "I've never been there.",
+                "That's a relief, I needed the extra time.",
+                "Friday is my favourite colour.",
+                "Please close the window."
+              ],
+              "answer": 1,
+              "explanation": "The reply responds to good news about a later deadline."
+            }
+          },
+          {
+            "type": "conversation",
+            "id": "l1-conv",
+            "intro": "Listen to a conversation between a student and an academic advisor.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Student",
+                "voice": "male"
+              },
+              {
+                "id": "s2",
+                "name": "Advisor",
+                "voice": "female"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Hi, um, do you have a minute? It's about my schedule for next term."
+              },
+              {
+                "speaker": "s2",
+                "text": "Sure, come in. What's the problem?"
+              },
+              {
+                "speaker": "s1",
+                "text": "I signed up for Statistics and Research Methods in the same term, and someone told me that's a lot."
+              },
+              {
+                "speaker": "s2",
+                "text": "It is a lot. They both have weekly problem sets, and Research Methods has a project on top of that."
+              },
+              {
+                "speaker": "s1",
+                "text": "Right. But if I drop one, I won't graduate on time."
+              },
+              {
+                "speaker": "s2",
+                "text": "Let me look. You could take Research Methods in the summer session. It's compressed, but the workload per week is similar."
+              },
+              {
+                "speaker": "s1",
+                "text": "Summer. I was hoping to work over the summer."
+              },
+              {
+                "speaker": "s2",
+                "text": "Then here's the other option. Keep both, but move your language requirement to your final year."
+              },
+              {
+                "speaker": "s1",
+                "text": "Can I do that? I thought the language course had to be finished by the end of third year."
+              },
+              {
+                "speaker": "s2",
+                "text": "That's the old rule. It changed two years ago. Nobody updated the handbook, unfortunately."
+              },
+              {
+                "speaker": "s1",
+                "text": "Oh. That would actually solve everything."
+              },
+              {
+                "speaker": "s2",
+                "text": "Come back on Thursday and we'll fill in the form together."
+              }
+            ],
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "Why does the student go to see the advisor?",
+                "options": [
+                  "To change his major",
+                  "To ask about a heavy combination of courses",
+                  "To complain about a grade",
+                  "To register for summer work"
+                ],
+                "answer": 1,
+                "explanation": "He is worried that Statistics and Research Methods together are too much."
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "What does the advisor say about Research Methods?",
+                "options": [
+                  "It has no written assignments.",
+                  "It includes a project as well as problem sets.",
+                  "It is only offered in the summer.",
+                  "It is easier than Statistics."
+                ],
+                "answer": 1,
+                "explanation": "\"Research Methods has a project on top of that.\""
+              },
+              {
+                "id": "q3",
+                "type": "multiple_choice",
+                "stem": "Why does the student reject the summer option?",
+                "options": [
+                  "The summer course costs more.",
+                  "He plans to work during the summer.",
+                  "The course is not offered then.",
+                  "He will already have graduated."
+                ],
+                "answer": 1,
+                "explanation": "\"I was hoping to work over the summer.\""
+              },
+              {
+                "id": "q4",
+                "type": "multiple_choice",
+                "stem": "What does the advisor say about the handbook?",
+                "options": [
+                  "It was written by the language department.",
+                  "It still shows a rule that changed two years ago.",
+                  "It is the only place the rule is published.",
+                  "It will be reprinted before the end of term."
+                ],
+                "answer": 1,
+                "explanation": "She says the rule changed two years ago and nobody updated the handbook."
+              },
+              {
+                "id": "q5",
+                "type": "multiple_choice",
+                "stem": "What will the student do next?",
+                "options": [
+                  "Email the department",
+                  "Return on Thursday to complete a form",
+                  "Drop Statistics",
+                  "Enrol in the summer session"
+                ],
+                "answer": 1,
+                "explanation": "The advisor asks him to come back on Thursday."
+              }
+            ]
+          },
+          {
+            "type": "announcement",
+            "id": "l1-ann",
+            "intro": "Listen to an announcement from a university department.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Departmental Administrator",
+                "voice": "female"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Good morning, everyone. Before the lecture starts, three quick announcements from the department office."
+              },
+              {
+                "speaker": "s1",
+                "text": "First, the printing credit on your student card resets on the first of next month. Anything you haven't used disappears, so if you have a large document to print, do it this week."
+              },
+              {
+                "speaker": "s1",
+                "text": "Second, we've had to move the Friday seminar to Lecture Theatre B. The usual room has a projector fault and the replacement part won't arrive until the end of term."
+              },
+              {
+                "speaker": "s1",
+                "text": "Third, applications for the field trip to the coastal station close on the twentieth. There are twenty-four places and, as of this morning, thirty-one applications, so places will be allocated by ballot rather than first come, first served."
+              },
+              {
+                "speaker": "s1",
+                "text": "One last thing. If you have applied and you can no longer go, please withdraw your name today. Every withdrawal gives somebody else a place."
+              }
+            ],
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "What happens to unused printing credit?",
+                "options": [
+                  "It carries over to the next month.",
+                  "It is lost at the start of next month.",
+                  "It is refunded to the student card.",
+                  "It doubles at the end of term."
+                ],
+                "answer": 1,
+                "explanation": "The credit resets and anything unused disappears."
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "Why has the Friday seminar been moved?",
+                "options": [
+                  "The usual room is too small.",
+                  "A projector is broken and cannot be repaired soon.",
+                  "The lecturer has changed.",
+                  "There is building work in the corridor."
+                ],
+                "answer": 1,
+                "explanation": "The room has a projector fault and the part is delayed until end of term."
+              },
+              {
+                "id": "q3",
+                "type": "multiple_choice",
+                "stem": "How will field-trip places be decided?",
+                "options": [
+                  "First come, first served",
+                  "By ballot",
+                  "By academic results",
+                  "By year of study"
+                ],
+                "answer": 1,
+                "explanation": "There are more applications than places, so a ballot will be used."
+              },
+              {
+                "id": "q4",
+                "type": "multiple_choice",
+                "stem": "Which deadline does the speaker give a date for?",
+                "options": [
+                  "Field-trip applications close on the twentieth.",
+                  "The seminar moves at the end of term.",
+                  "The coastal station closes in June.",
+                  "Printing credit resets at the end of the year."
+                ],
+                "explanation": "The only dated deadline in the announcement is the twentieth.",
+                "answer": 0
+              },
+              {
+                "id": "q5",
+                "type": "multiple_choice",
+                "stem": "Why does the speaker ask students to withdraw their names today?",
+                "options": [
+                  "So that students who cannot attend free up a place for someone else",
+                  "Because the trip has been cancelled",
+                  "Because withdrawals are not allowed after the trip starts",
+                  "So that the department can count the applications"
+                ],
+                "answer": 0,
+                "explanation": "She points out that each withdrawal gives another student a place."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "variant": "hard",
+        "tasks": [
+          {
+            "type": "choose_a_response",
+            "id": "l2h-cr1",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Man",
+                "voice": "male"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "I'd have thought twice about signing the lease if I'd known about the noise."
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "You should sign it tomorrow, then.",
+                "So you regret taking the flat?",
+                "The lease is two years long.",
+                "I like quiet music too."
+              ],
+              "answer": 1,
+              "explanation": "The conditional expresses regret about a decision already made."
+            }
+          },
+          {
+            "type": "choose_a_response",
+            "id": "l2h-cr2",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Woman",
+                "voice": "female"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "The results were significant, but only just."
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "So they barely reached the threshold?",
+                "Significance isn't important in statistics.",
+                "The results were never collected.",
+                "You should repeat the lecture."
+              ],
+              "answer": 0,
+              "explanation": "\"But only just\" means the result barely cleared the cutoff."
+            }
+          },
+          {
+            "type": "choose_a_response",
+            "id": "l2h-cr3",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Man",
+                "voice": "male"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Honestly, I'd rather present last than first."
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "Why? Doesn't waiting make it worse?",
+                "The presentation is on Tuesday.",
+                "I have never presented anything.",
+                "The first slide is missing."
+              ],
+              "answer": 0,
+              "explanation": "The reply engages with the stated preference."
+            }
+          },
+          {
+            "type": "choose_a_response",
+            "id": "l2h-cr4",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Woman",
+                "voice": "female"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "She's not exactly known for changing her mind."
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "So there's no point arguing with her?",
+                "She changes her mind all the time.",
+                "She isn't here today.",
+                "Her name isn't on the list."
+              ],
+              "answer": 0,
+              "explanation": "Understatement: she is stubborn, so arguing is pointless."
+            }
+          },
+          {
+            "type": "conversation",
+            "id": "l2h-conv",
+            "intro": "Listen to a conversation between a student and his professor.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Student",
+                "voice": "male"
+              },
+              {
+                "id": "s2",
+                "name": "Professor",
+                "voice": "female"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Professor, could I talk to you about my draft? You wrote unsupported three times in the margin."
+              },
+              {
+                "speaker": "s2",
+                "text": "I did. And I meant it as a compliment to the argument, not an attack on it."
+              },
+              {
+                "speaker": "s1",
+                "text": "A compliment?"
+              },
+              {
+                "speaker": "s2",
+                "text": "Your claim is interesting enough that I want to believe it. But you're asking me to take your word for something the literature actually disagrees about."
+              },
+              {
+                "speaker": "s1",
+                "text": "I did cite two papers."
+              },
+              {
+                "speaker": "s2",
+                "text": "You cited two papers that agree with you. There are at least four that don't. If you don't mention them, a reader assumes you haven't read them."
+              },
+              {
+                "speaker": "s1",
+                "text": "So I should include the ones that contradict me?"
+              },
+              {
+                "speaker": "s2",
+                "text": "Include them and answer them. That's the difference between a summary and an argument."
+              },
+              {
+                "speaker": "s1",
+                "text": "That's going to make it much longer."
+              },
+              {
+                "speaker": "s2",
+                "text": "It might make it shorter. Once you're arguing with someone, you stop padding."
+              },
+              {
+                "speaker": "s1",
+                "text": "Okay. Can I send you a revised section before the full draft is due?"
+              },
+              {
+                "speaker": "s2",
+                "text": "Send me two pages by Monday. Not more. Two pages I'll actually read carefully."
+              }
+            ],
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "What is the student's concern at the start of the conversation?",
+                "options": [
+                  "His grade has been lowered.",
+                  "A comment that appears repeatedly on his draft.",
+                  "He has missed a deadline.",
+                  "He cannot find any sources."
+                ],
+                "answer": 1,
+                "explanation": "He asks about the word \"unsupported\" written three times."
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "What does the professor say is wrong with the student's citations?",
+                "options": [
+                  "They are too old.",
+                  "They include only sources that agree with him.",
+                  "They are formatted incorrectly.",
+                  "There are far too many of them."
+                ],
+                "answer": 1,
+                "explanation": "\"You cited two papers that agree with you.\""
+              },
+              {
+                "id": "q3",
+                "type": "multiple_choice",
+                "stem": "What does the professor suggest will happen if the student engages with opposing views?",
+                "options": [
+                  "The essay will get shorter, because there will be less padding.",
+                  "The essay will need a longer bibliography.",
+                  "The central claim will have to be removed.",
+                  "The deadline will have to be extended."
+                ],
+                "answer": 0,
+                "explanation": "\"It might make it shorter. Once you’re arguing with someone, you stop padding.\""
+              },
+              {
+                "id": "q4",
+                "type": "multiple_choice",
+                "stem": "What does the professor ask the student to submit?",
+                "options": [
+                  "A full revised draft by Monday",
+                  "Two pages by Monday",
+                  "An outline by Friday",
+                  "Nothing until the final deadline"
+                ],
+                "answer": 1,
+                "explanation": "\"Send me two pages by Monday.\""
+              },
+              {
+                "id": "q5",
+                "type": "multiple_choice",
+                "stem": "What does the professor recommend the student do with sources that disagree with him?",
+                "options": [
+                  "Leave them out to keep the argument clear",
+                  "Cite them and answer their objections",
+                  "Move them into the bibliography only",
+                  "Replace them with more supportive papers"
+                ],
+                "explanation": "\"Include them and answer them.\"",
+                "answer": 1
+              }
+            ]
+          },
+          {
+            "type": "academic_talk",
+            "id": "l2h-talk",
+            "intro": "Listen to part of a lecture in an environmental science class.",
+            "visual": "Slide: Deep Scattering Layer - daily vertical migration",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Professor",
+                "voice": "male"
+              },
+              {
+                "id": "s2",
+                "name": "Student",
+                "voice": "female"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Last week we talked about carbon sinking as particles. Today I want to complicate that, because a lot of carbon doesn't sink. It swims."
+              },
+              {
+                "speaker": "s1",
+                "text": "Every night, an enormous band of small fish and squid rises from about four hundred metres to feed near the surface. Before dawn it goes back down. We call it the deep scattering layer, because it scatters sonar."
+              },
+              {
+                "speaker": "s1",
+                "text": "Now, here's the part that matters for carbon. An animal that eats at the surface at night and is back at depth by morning has moved that carbon three or four hundred metres in a few hours. Sinking would take weeks, and most of it would be eaten on the way."
+              },
+              {
+                "speaker": "s2",
+                "text": "Professor, is the whole layer doing this, or only part of it?"
+              },
+              {
+                "speaker": "s1",
+                "text": "Good question. Not all of it, and not the same distance every night. The migration is weaker when the moon is full."
+              },
+              {
+                "speaker": "s2",
+                "text": "Because they can be seen?"
+              },
+              {
+                "speaker": "s1",
+                "text": "That's the leading explanation, yes. Which tells you the migration isn't about food. It's about not being eaten while you eat."
+              },
+              {
+                "speaker": "s1",
+                "text": "Now, why does this matter for models? Because most climate models represent the biological pump as passive sinking. If a significant fraction of the flux is actively swum downwards, the models are systematically wrong about how fast carbon leaves the surface ocean."
+              },
+              {
+                "speaker": "s1",
+                "text": "And I'll say this carefully. We don't yet agree on the fraction. Estimates range from about ten percent to nearly forty. That's not a rounding error. That's the difference between a footnote and a chapter."
+              }
+            ],
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "What is the main topic of the lecture?",
+                "options": [
+                  "How sonar equipment works",
+                  "Animal migration as a mechanism of carbon transport",
+                  "The life cycle of deep-sea squid",
+                  "The effect of moon phases on tides"
+                ],
+                "answer": 1,
+                "explanation": "The professor frames the layer as a carbon-transport mechanism."
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "Why is swimming more effective than sinking for moving carbon downwards?",
+                "options": [
+                  "Sinking particles dissolve completely.",
+                  "It is much faster and avoids consumption on the way down.",
+                  "Swimming animals are heavier than particles.",
+                  "Sinking only happens at night."
+                ],
+                "answer": 1,
+                "explanation": "Sinking takes weeks and most is eaten en route."
+              },
+              {
+                "id": "q3",
+                "type": "multiple_choice",
+                "stem": "What happens to the migration during a full moon?",
+                "options": [
+                  "It becomes stronger.",
+                  "It becomes weaker.",
+                  "The layer disappears entirely.",
+                  "The animals feed at depth instead."
+                ],
+                "answer": 1,
+                "explanation": "\"The migration is weaker when the moon is full.\""
+              },
+              {
+                "id": "q4",
+                "type": "multiple_choice",
+                "stem": "According to the professor, what drives the migration?",
+                "options": [
+                  "The search for food at the surface",
+                  "Avoiding predators that hunt by sight",
+                  "Changes in water temperature",
+                  "Competition between squid species"
+                ],
+                "answer": 1,
+                "explanation": "\"It’s about not being eaten while you eat.\""
+              },
+              {
+                "id": "q5",
+                "type": "multiple_choice",
+                "stem": "What does the professor say most climate models get wrong?",
+                "options": [
+                  "They treat the biological pump as passive sinking.",
+                  "They already include active downward transport.",
+                  "They overestimate surface temperatures.",
+                  "They leave squid out of the food web."
+                ],
+                "explanation": "Models represent the pump as passive sinking, so they misjudge how fast carbon leaves the surface.",
+                "answer": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "variant": "easy",
+        "tasks": [
+          {
+            "type": "choose_a_response",
+            "id": "l2e-cr1",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Woman",
+                "voice": "female"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Excuse me, do you know where the bookshop is?"
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "It's next to the library.",
+                "I read three books last week.",
+                "The shop was quite expensive.",
+                "Yes, I have a book."
+              ],
+              "answer": 0,
+              "explanation": "The question asks for a location."
+            }
+          },
+          {
+            "type": "choose_a_response",
+            "id": "l2e-cr2",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Man",
+                "voice": "male"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "I'm really sorry I'm late."
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "That's okay, we've only just started.",
+                "You are very early today.",
+                "I will be late tomorrow as well.",
+                "The bus is red."
+              ],
+              "answer": 0,
+              "explanation": "An apology is met with reassurance."
+            }
+          },
+          {
+            "type": "choose_a_response",
+            "id": "l2e-cr3",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Woman",
+                "voice": "female"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "So, how was the exam?"
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "Harder than I expected.",
+                "At nine o'clock.",
+                "In Room 4.",
+                "I have two exams."
+              ],
+              "answer": 0,
+              "explanation": "\"How was it\" asks for an evaluation."
+            }
+          },
+          {
+            "type": "choose_a_response",
+            "id": "l2e-cr4",
+            "intro": "You will hear a short statement or question. Choose the best response.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Man",
+                "voice": "male"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Could you pass me that pen, please?"
+              }
+            ],
+            "question": {
+              "id": "q1",
+              "type": "multiple_choice",
+              "stem": "What is the best response?",
+              "options": [
+                "Here you are.",
+                "I like pens very much.",
+                "The pen is blue.",
+                "No, it's a pencil case."
+              ],
+              "answer": 0,
+              "explanation": "A request for an object is answered by handing it over."
+            }
+          },
+          {
+            "type": "conversation",
+            "id": "l2e-conv",
+            "intro": "Listen to a conversation between a student and a gym receptionist.",
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Student",
+                "voice": "female"
+              },
+              {
+                "id": "s2",
+                "name": "Receptionist",
+                "voice": "male"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Hi, I'd like to join the gym."
+              },
+              {
+                "speaker": "s2",
+                "text": "Sure. Are you a student here?"
+              },
+              {
+                "speaker": "s1",
+                "text": "Yes, I'm in my first year."
+              },
+              {
+                "speaker": "s2",
+                "text": "Then it's twenty pounds a term, or fifty pounds for the whole year."
+              },
+              {
+                "speaker": "s1",
+                "text": "The year is cheaper overall, isn't it?"
+              },
+              {
+                "speaker": "s2",
+                "text": "Ten pounds cheaper, yes. And the year membership includes two free classes a week."
+              },
+              {
+                "speaker": "s1",
+                "text": "What kind of classes?"
+              },
+              {
+                "speaker": "s2",
+                "text": "Swimming, yoga and climbing. You book them on the app."
+              },
+              {
+                "speaker": "s1",
+                "text": "I'll take the year, then."
+              },
+              {
+                "speaker": "s2",
+                "text": "Great. I'll need your student card and an email address."
+              }
+            ],
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "Why is the student at the gym?",
+                "options": [
+                  "To book a class",
+                  "To become a member",
+                  "To collect a card",
+                  "To make a complaint"
+                ],
+                "answer": 1,
+                "explanation": "\"I'd like to join the gym.\""
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "How much does a year membership cost?",
+                "options": [
+                  "Twenty pounds",
+                  "Fifty pounds",
+                  "Ten pounds",
+                  "Sixty pounds"
+                ],
+                "answer": 1,
+                "explanation": "\"fifty pounds for the whole year\"."
+              },
+              {
+                "id": "q3",
+                "type": "multiple_choice",
+                "stem": "What is included with the year membership?",
+                "options": [
+                  "A free towel",
+                  "Two classes a week",
+                  "Free parking",
+                  "A personal trainer"
+                ],
+                "answer": 1,
+                "explanation": "The receptionist mentions two free classes a week."
+              },
+              {
+                "id": "q4",
+                "type": "multiple_choice",
+                "stem": "How does the student book classes?",
+                "options": [
+                  "By telephone",
+                  "On the app",
+                  "At the reception desk",
+                  "By email"
+                ],
+                "answer": 1,
+                "explanation": "\"You book them on the app.\""
+              },
+              {
+                "id": "q5",
+                "type": "multiple_choice",
+                "stem": "What does the receptionist ask the student for?",
+                "options": [
+                  "A student card and an email address",
+                  "A photograph and a deposit",
+                  "A medical form and a student card",
+                  "An email address and a photograph"
+                ],
+                "explanation": "\"I’ll need your student card and an email address.\"",
+                "answer": 0
+              }
+            ]
+          },
+          {
+            "type": "academic_talk",
+            "id": "l2e-talk",
+            "intro": "Listen to part of a talk in an introductory biology class.",
+            "visual": null,
+            "speakers": [
+              {
+                "id": "s1",
+                "name": "Professor",
+                "voice": "female"
+              },
+              {
+                "id": "s2",
+                "name": "Student",
+                "voice": "male"
+              }
+            ],
+            "script": [
+              {
+                "speaker": "s1",
+                "text": "Today we're looking at why some birds migrate and others do not."
+              },
+              {
+                "speaker": "s1",
+                "text": "The simple answer is food. A bird that eats insects has almost nothing to eat in a northern winter, so it leaves. A bird that eats seeds can stay."
+              },
+              {
+                "speaker": "s2",
+                "text": "So do all insect eaters migrate?"
+              },
+              {
+                "speaker": "s1",
+                "text": "Almost all, but not quite. A few change their diet in winter and stay where they are."
+              },
+              {
+                "speaker": "s1",
+                "text": "Migration is expensive. A small bird can lose half its body weight on a long flight, and many of them do not survive it."
+              },
+              {
+                "speaker": "s1",
+                "text": "So the real question isn't why birds migrate. It's whether leaving costs less than staying."
+              },
+              {
+                "speaker": "s1",
+                "text": "Next week we'll look at how they navigate, which is a much harder problem."
+              }
+            ],
+            "questions": [
+              {
+                "id": "q1",
+                "type": "multiple_choice",
+                "stem": "What is the talk mainly about?",
+                "options": [
+                  "How birds navigate",
+                  "Why some birds migrate",
+                  "Which birds live in cities",
+                  "How birds build nests"
+                ],
+                "answer": 1,
+                "explanation": "The professor states the topic in the first line."
+              },
+              {
+                "id": "q2",
+                "type": "multiple_choice",
+                "stem": "Why do insect-eating birds leave in winter?",
+                "options": [
+                  "The weather is too cold for them.",
+                  "There is very little food for them.",
+                  "There are too many predators.",
+                  "The days become too short."
+                ],
+                "answer": 1,
+                "explanation": "\"has almost nothing to eat in a northern winter\"."
+              },
+              {
+                "id": "q3",
+                "type": "multiple_choice",
+                "stem": "What does the professor say about the cost of migration?",
+                "options": [
+                  "It is very small.",
+                  "A small bird can lose half its body weight.",
+                  "Only older birds die on the journey.",
+                  "The journey takes a single day."
+                ],
+                "answer": 1,
+                "explanation": "She gives the body-weight figure as the cost."
+              },
+              {
+                "id": "q4",
+                "type": "multiple_choice",
+                "stem": "How does the professor reframe the question of why birds migrate?",
+                "options": [
+                  "As a comparison between the cost of leaving and the cost of staying",
+                  "As a problem of navigation",
+                  "As a correction of the student’s earlier question",
+                  "As a question that cannot be answered"
+                ],
+                "answer": 0,
+                "explanation": "\"It’s whether leaving costs less than staying.\""
+              },
+              {
+                "id": "q5",
+                "type": "multiple_choice",
+                "stem": "What will the class study next week?",
+                "options": [
+                  "Navigation",
+                  "Nest building",
+                  "Diet",
+                  "Feathers"
+                ],
+                "answer": 0,
+                "explanation": "\"Next week we'll look at how they navigate\"."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "speaking": {
+    "tasks": [
+      {
+        "type": "listen_and_repeat",
+        "id": "s-lar",
+        "instructions": "You will hear seven sentences. After each one, repeat it exactly as you heard it.",
+        "speakers": [
+          {
+            "id": "s1",
+            "name": "Speaker",
+            "voice": "female"
+          }
+        ],
+        "items": [
+          {
+            "id": "lr1",
+            "sentence": "The library closes early on Fridays.",
+            "response_seconds": 8
+          },
+          {
+            "id": "lr2",
+            "sentence": "My roommate borrowed my calculator again.",
+            "response_seconds": 8
+          },
+          {
+            "id": "lr3",
+            "sentence": "The lecture has been moved to the room across the hall.",
+            "response_seconds": 10
+          },
+          {
+            "id": "lr4",
+            "sentence": "I need to renew my bus pass before the end of the month.",
+            "response_seconds": 10
+          },
+          {
+            "id": "lr5",
+            "sentence": "She said the deadline for the essay is next Wednesday afternoon.",
+            "response_seconds": 10
+          },
+          {
+            "id": "lr6",
+            "sentence": "If you want a seat near the front, you should arrive at least ten minutes early.",
+            "response_seconds": 12
+          },
+          {
+            "id": "lr7",
+            "sentence": "The professor asked us to submit the report online rather than bringing a printed copy.",
+            "response_seconds": 12
+          }
+        ]
+      },
+      {
+        "type": "take_an_interview",
+        "id": "s-int",
+        "instructions": "You will take part in a simulated interview. The interviewer will ask you four questions. There is no preparation time: answer as soon as each question ends.",
+        "context": "You are being interviewed for a campus podcast about student life and technology.",
+        "interviewer": {
+          "name": "Interviewer",
+          "voice": "male"
+        },
+        "turns": [
+          {
+            "id": "t1",
+            "kind": "opinion_or_experience",
+            "question": "Tell me about a piece of technology you use almost every day for your studies. How does it help you?",
+            "response_seconds": 45,
+            "model_answer": "The app I rely on most is a shared note-taking tool. I use it in every lecture because I can type quickly and then search the notes later, which is far faster than flicking through a paper notebook. What really changed things for me was the shared folder my study group set up. Four of us take notes on the same course, so if I miss a class or lose concentration for ten minutes, somebody else has covered that section. It also forces me to write clearly, because I know other people will read what I type."
+          },
+          {
+            "id": "t2",
+            "kind": "description_or_explanation",
+            "question": "Describe the place where you usually study. Why do you choose that place?",
+            "response_seconds": 45,
+            "model_answer": "I almost always work in the small reading room on the second floor of the science library. It has about twenty desks, big windows along one wall, and, most importantly, a rule that nobody talks. I choose it for two reasons. The first is simply light: I get sleepy under artificial light in the evening, and that room stays bright until quite late. The second is that it is a five-minute walk from my flat, so on a day when I really do not feel like working, the walk is short enough that I cannot talk myself out of it."
+          },
+          {
+            "id": "t3",
+            "kind": "compare_and_choose",
+            "question": "Some students prefer to study in a library, while others prefer to study at home. Which do you think works better, and why?",
+            "response_seconds": 45,
+            "model_answer": "For me the library works better, mainly because of the people around me. At home there is always something else I could reasonably be doing, and I end up doing it. In the library everyone around me is working, so stopping feels strange, and that social pressure is more effective than any amount of willpower. I would admit that home is better for one thing, which is anything that involves talking out loud, like practising a presentation. So my honest answer is that the library suits focused reading and problem sets, and home suits rehearsal, but if I had to choose one, it would be the library."
+          },
+          {
+            "id": "t4",
+            "kind": "hypothetical",
+            "question": "Imagine your university decided to record every lecture and put the recordings online. What effects do you think that would have on students?",
+            "response_seconds": 45,
+            "model_answer": "I think the effects would be mixed. The clear benefit is for students who cannot always attend, whether that is because of illness, a job, or simply because English is not their first language and they need to hear a difficult explanation twice. That would make the course fairer. The risk is attendance. If the recording is always there, it is very easy to tell yourself you will watch it later, and then the term ends and you have forty lectures waiting. On balance I would still record them, but I would keep the discussion sections live and unrecorded, so there is a real reason to be in the room."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "type": "build_a_sentence",
+        "id": "w-bas",
+        "instructions": "Read what the first person says. Then choose a word for each space to complete the reply. Not every word is used.",
+        "items": [
+          {
+            "id": "bs1",
+            "prompt_speaker": "Maya",
+            "prompt": "Are you coming to the film club tonight?",
+            "template": "I'd [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "love",
+              "to",
+              "but",
+              "I",
+              "have",
+              "to",
+              "finish",
+              "my",
+              "lab",
+              "report",
+              "finishing",
+              "am"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "correct_sentence": "I'd love to but I have to finish my lab report.",
+            "explanation": "After \"have to\" the verb is the bare infinitive \"finish\", not \"finishing\"."
+          },
+          {
+            "id": "bs2",
+            "prompt_speaker": "Ravi",
+            "prompt": "Did you manage to book the study room?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]] [[12]].",
+            "bank": [
+              "I",
+              "tried",
+              "to",
+              "book",
+              "one",
+              "for",
+              "Thursday",
+              "but",
+              "it",
+              "was",
+              "already",
+              "taken",
+              "trying",
+              "and"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "correct_sentence": "I tried to book one for Thursday but it was already taken.",
+            "explanation": "The second clause contradicts the first, so \"but\"; \"tried to book\" carries the past narrative."
+          },
+          {
+            "id": "bs3",
+            "prompt_speaker": "Tom",
+            "prompt": "Why is the museum trip being moved?",
+            "template": "Apparently [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]] [[12]].",
+            "bank": [
+              "the",
+              "coach",
+              "broke",
+              "down",
+              "so",
+              "they",
+              "have",
+              "postponed",
+              "it",
+              "until",
+              "next",
+              "week",
+              "broken",
+              "because"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "correct_sentence": "Apparently the coach broke down so they have postponed it until next week.",
+            "explanation": "\"Broke\" is the past simple; \"so\" introduces the consequence, where \"because\" would introduce the cause."
+          },
+          {
+            "id": "bs4",
+            "prompt_speaker": "Elena",
+            "prompt": "How did you find the statistics lecture?",
+            "template": "It [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "was",
+              "harder",
+              "than",
+              "I",
+              "expected",
+              "though",
+              "I",
+              "still",
+              "enjoyed",
+              "it",
+              "more",
+              "despite"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "correct_sentence": "It was harder than I expected though I still enjoyed it.",
+            "explanation": "\"Hard\" is one syllable, so the comparative is \"harder\", not \"more hard\"; \"despite\" cannot introduce a clause."
+          },
+          {
+            "id": "bs5",
+            "prompt_speaker": "Priya",
+            "prompt": "Is there any chance of getting an extension?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "There",
+              "might",
+              "be",
+              "but",
+              "you",
+              "need",
+              "to",
+              "ask",
+              "before",
+              "the",
+              "deadline",
+              "needing",
+              "after"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "correct_sentence": "There might be but you need to ask before the deadline.",
+            "explanation": "\"You\" takes the bare \"need\", and the asking has to come before the deadline to be worth anything."
+          },
+          {
+            "id": "bs6",
+            "prompt_speaker": "Sam",
+            "prompt": "Do you want me to save you a seat?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "will",
+              "only",
+              "just",
+              "make",
+              "it",
+              "if",
+              "the",
+              "lecture",
+              "starts",
+              "on",
+              "time",
+              "started",
+              "would"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "correct_sentence": "I will only just make it if the lecture starts on time.",
+            "explanation": "A conditional clause takes the present simple even when the main clause is about the future."
+          },
+          {
+            "id": "bs7",
+            "prompt_speaker": "Dr Owens",
+            "prompt": "What did the tutor say about your draft?",
+            "template": "She [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "said",
+              "I",
+              "should",
+              "tighten",
+              "the",
+              "argument",
+              "in",
+              "the",
+              "second",
+              "section",
+              "tightening",
+              "on"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "correct_sentence": "She said I should tighten the argument in the second section.",
+            "explanation": "\"Should\" takes the bare infinitive, and a part of a document is \"in\" it, not \"on\" it."
+          },
+          {
+            "id": "bs8",
+            "prompt_speaker": "Leo",
+            "prompt": "Have you decided which module to take?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "I",
+              "cannot",
+              "choose",
+              "until",
+              "I",
+              "have",
+              "read",
+              "the",
+              "descriptions",
+              "again",
+              "choosing",
+              "reading"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "correct_sentence": "I cannot choose until I have read the descriptions again.",
+            "explanation": "\"Cannot\" takes the bare infinitive, and the present perfect marks the reading as finished first."
+          },
+          {
+            "id": "bs9",
+            "prompt_speaker": "Hana",
+            "prompt": "Was the seminar worth attending?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "last",
+              "half",
+              "hour",
+              "was",
+              "easily",
+              "the",
+              "most",
+              "useful",
+              "part",
+              "were",
+              "more"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "correct_sentence": "The last half hour was easily the most useful part.",
+            "explanation": "\"Half hour\" is singular, so \"was\"; and the superlative of a long adjective is \"the most useful\"."
+          },
+          {
+            "id": "bs10",
+            "prompt_speaker": "Adam",
+            "prompt": "Could you send me your notes from Tuesday?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "will",
+              "email",
+              "them",
+              "to",
+              "you",
+              "as",
+              "soon",
+              "as",
+              "I",
+              "get",
+              "home",
+              "emailing",
+              "am"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "correct_sentence": "I will email them to you as soon as I get home.",
+            "explanation": "\"As soon as\" takes the present simple for a future event."
+          }
+        ]
+      },
+      {
+        "type": "write_an_email",
+        "id": "w-email",
+        "instructions": "Read the situation and write an email. Include all of the points listed.",
+        "scenario": "You signed up for a two-day weekend workshop on data visualisation run by the Careers Service. You have just been told that you must work on the Saturday, so you can only attend the Sunday session.",
+        "recipient": "Ms. Okafor",
+        "required_points": [
+          "Explain why you can no longer attend on Saturday",
+          "Ask whether you may still attend the Sunday session only",
+          "Ask what you would need to do to catch up on the Saturday material"
+        ],
+        "word_target": {
+          "min": 100,
+          "max": 130
+        },
+        "suggested_seconds": 420,
+        "model_answer": "Dear Ms. Okafor,\n\nI am writing about the data visualisation workshop this weekend, for which I registered last month. My employer has changed my rota and I am now required to work on Saturday, so I will not be able to attend the first day.\n\nWould it still be possible for me to come to the Sunday session on its own? I would very much like to complete as much of the workshop as I can.\n\nIf I may attend, could you also tell me what I should do to catch up on the Saturday material? I would be happy to read anything in advance or complete an exercise beforehand.\n\nThank you for your help.\n\nYours sincerely,\nAlex Moreau"
+      },
+      {
+        "type": "academic_discussion",
+        "id": "w-disc",
+        "instructions": "Your professor is teaching a class on urban studies. Write a post responding to the professor's question. In your response you should express and support your opinion and make a contribution to the discussion. An effective response will contain at least 100 words.",
+        "professor_name": "Dr. Lindqvist",
+        "professor_post": "This week we have been discussing how cities respond to rising car ownership. Some planners argue that the most effective step a city can take is to make driving more expensive: congestion charges, higher parking fees, fewer parking spaces. Others say that penalising drivers before the alternatives are good enough simply harms people who have no real choice. Before Thursday, post your view. Should a city improve public transport first, or restrict cars first? Why?",
+        "student_posts": [
+          {
+            "name": "Priya",
+            "text": "I think transport has to come first. In my home city the council introduced a congestion charge before the metro extension opened, and the people who suffered were cleaners and nurses on early shifts, because no bus ran at five in the morning. Charging them to drive did not change their behaviour; it just made them poorer."
+          },
+          {
+            "name": "Tomás",
+            "text": "I take the opposite view. Cities that wait for perfect public transport never restrict cars at all, because the transport is never quite good enough. Restrictions also raise the money that pays for the alternatives. London charged first and used the revenue for buses, and it worked."
+          }
+        ],
+        "word_target": {
+          "min": 100,
+          "max": 150
+        },
+        "suggested_seconds": 600,
+        "model_answer": "I find myself closer to Tomás, but with an important qualification. Priya is right that charging people who have no alternative is simply a tax on the early shift, and any scheme that ignores this deserves the opposition it gets. The problem with her sequence, though, is that it has no end. Transport networks are never finished, so \"improve transport first\" can always be used to postpone the difficult decision indefinitely.\n\nThe more honest option is to do both at once and to be specific about it. A city can announce a charge that begins on the day a named bus corridor opens, and it can exempt night workers until that corridor runs at night. That way the restriction funds the alternative, and the people Priya describes are not asked to pay for a service they cannot yet use."
+      }
+    ]
+  }
+}

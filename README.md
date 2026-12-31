@@ -2,27 +2,31 @@
 
 [GRE](#gre)　·　[TOEFL iBT](#toefl-ibt)　·　[机构网页](#机构网页)　·　[来源与校验](#来源与校验)
 
-资料更新至 **2026-12-30**，包含历年公开练习与考后回忆。未找到由 ETS 公开发布、可核实具体考试日期的近两年实考整卷。机经和考后回忆均为第三方整理，不能据此确认实考原题或官方答案。
+资料更新至 **2026-12-31**。本轮检索范围为 **2024-12-31 至 2026-12-31**，按资料版本、文章日期或机构标注筛选，保留此前收录的历年练习。未找到 ETS 公开发布且能核实具体考试日期的近两年实考整卷。机经和考后回忆来自第三方，题目与答案未经 ETS 确认。
 
 | 备考目标 | GRE | TOEFL iBT |
 | --- | --- | --- |
-| 本轮新增 | [机经改写 65 题](gre/kmf/december.md) · [数学入门 12 题](gre/gratis/README.md) · [分科与补充卷 5 份](gre/print-2026/README.md#collegedunia-第二套与补充卷) | [20 份月报](toefl/by-date/monthly.md) · [两场回忆](toefl/by-date/october-2025.md) · [30 套模拟卷和 150 段录音](toefl/print-2026/README.md#concord-四科模拟卷) |
-| 上次更新 | [机经改写 33 题](gre/kmf/review.md) · [词义与写作等 138 题](gre/study-suite/practice.md) | [十场回忆](toefl/by-date/spring.md) · [12 类官方样例](toefl/print-2026/README.md#ets-技术手册) · [复述 21 句](toefl/print-2026/README.md#prepdrills-复述) · [听力辨意与写作 163 题](toefl/study-suite/practice.md) |
+| 本轮新增 | [158 个题目来源](gre/kmf/year-end-index.md) · [67 道自测](gre/kmf/year-end.md) · [12 份词汇资料](gre/print-2026/README.md#词汇与易混词) | [12 月 30 日四科回忆](toefl/by-date/2026-12-30.md) · [173 组口语与写作](toefl/responses/README.md) · [四科练习](toefl/fazeel/README.md) · [专项练习与录音](toefl/print-2026/README.md#prepdrills-四科专项) |
+| 上次更新 | [机经改写 65 题](gre/kmf/december.md) · [数学入门 12 题](gre/gratis/README.md) · [分科与补充卷 5 份](gre/print-2026/README.md#collegedunia-第二套与补充卷) | [20 份月报](toefl/by-date/monthly.md) · [两场回忆](toefl/by-date/october-2025.md) · [30 套模拟卷和 150 段录音](toefl/print-2026/README.md#concord-四科模拟卷) |
 | 做官方练习 | [Test 1 和 3](#gre-官方练习) | [7 套练习和答案](#toefl-官方练习) |
-| 查考后回忆 | [25 份机经 PDF](#gre-2025-年机经) · [按年找题](#gre-历年回忆题) | [按 245 个日期找题](toefl/by-date/README.md) · [19 份季报](#toefl-历年季报) |
+| 查考后回忆 | [25 份机经 PDF](#gre-2025-年机经) · [按年找题](#gre-历年回忆题) | [按 246 个日期找题](toefl/by-date/README.md) · [19 份季报](#toefl-历年季报) |
 | 离线自测 | [语文分套自测](gre/verbal/README.md) · [数学解法](gre/kmf/math-review.md) | [邮件写作](toefl/by-date/email.md) · [独立口语](toefl/by-date/talk.md) · [97 份回顾](#toefl-历年回忆题) |
 | 分科练习 | [填空、阅读、数学与写作](#gre-专项练习) | [听说读写](#toefl-专项练习) · [音视频](#toefl-音视频) |
 
-本轮筛选范围为 **2024-12-30 至 2026-12-30**，依据资料版本、文章日期或机构标注。机经练习按来源改写。Study Suite 提供社区练习和词表，可分别查 [GRE 639 词](gre/study-suite/words.csv)和[托福学术 376 词](toefl/study-suite/words.csv)。离线模考需先下载 HTML，再用浏览器打开。
+**按题练习**　GRE 新索引含 148 道有机经标注的题和 10 道机构标注的新题，其中 30 道在已有社区题库匹配到题干。托福可从[公寓报修邮件](toefl/by-date/2026-12-30.md#邮件)开始，写完对照[同类范例](toefl/responses/email.md#w031)。离线模考需先下载 HTML，再用浏览器打开。
 
-**本机新增下载**　[GRE 5 份](gre/print-2026/files.csv)和[托福 30 份](toefl/print-2026/files.csv)共 982 页，另有 [150 段托福录音](toefl/print-2026/concord-audio.csv)。原件和网页摘录保存在各分目录的 `local/` 下。因原站限制转载或授权待确认，GitHub 提供原站直链、校验清单与整理后的练习。
+**本机新增下载**　[GRE 12 份](gre/print-2026/files.csv)与[托福 3 份](toefl/print-2026/files.csv)共 382 页，另有 [37 段托福录音](toefl/print-2026/prep-skills.csv)。转载受限或许可待确认的原件、网页摘录与题图留在相应的 `local/` 目录。GitHub 收录原站链接、校验值、开放许可资料与整理后的练习。
 
-**从原站下载**　克隆仓库后在根目录运行下列命令，需 Python 3.9 或更高版本。可自行更换托福套号（1 至 30）。[下载脚本](fetch_practice.py)按 SHA256 核对文件，跳过已下载的同版文件，保留内容不同的已有文件。请遵守原站的个人使用条件。
+**从原站下载**　在仓库根目录按需运行，需 Python 3.9 或更高版本。[下载脚本](fetch_practice.py)核对大小与 SHA256，跳过已下载的同版文件，保留内容不同的已有文件。请遵守原站的使用条件。
 
 ```bash
-# GRE 下载 Collegedunia 8 份 PDF，含此前收录的 3 份
+# 本轮的 GRE 词汇 12 份 PDF
+python3 fetch_practice.py gre-vocab
+# 本轮的 TOEFL 组句、补词、学术词汇 3 份 PDF 和听力、面试 37 段 MP3
+python3 fetch_practice.py toefl-skills
+# GRE 下载 Collegedunia 8 份 PDF
 python3 fetch_practice.py gre
-# TOEFL 下载 Concord 第 1、2 套，每套含 PDF 与 5 段 MP3
+# TOEFL 下载 Concord 第 1、2 套，可选 1 至 30，每套含 PDF 与 5 段 MP3
 python3 fetch_practice.py toefl 1 2
 ```
 
@@ -61,6 +65,8 @@ python3 fetch_practice.py toefl 1 2
 | 4 月 · 1 份 | [第 01 套](gre/recalls-2025/2025-04-set-01.pdf) |
 
 ### GRE 历年回忆题
+
+**2025 至 2026 年新增题目索引**　[按题型查 158 条来源](gre/kmf/year-end-index.md)含语文 37 题、数学 121 题。[语境填空 36 题](gre/kmf/year-end.md#语境填空)、[短阅读 1 题](gre/kmf/year-end.md#短阅读)和[数学 30 题](gre/kmf/year-end.md#代数)按考点另编，附解法。[来源表](gre/kmf/year-end-sources.csv)分列月份、机构参考答案、社区题库匹配和 38 张题图。
 
 **机经改写 65 题**　[句子等价 24 题](gre/kmf/december.md#句子等价) · [双空 8 题与三空 5 题](gre/kmf/december.md#多空填空) · [数量比较 28 题](gre/kmf/december.md#数量比较)。逐题附中文解法。[来源表](gre/kmf/december-sources.csv)分列原页参考答案与自测答案，保留 2025 年 1 月至 2026 年 12 月的考满分标注。原页摘录存于本机 `gre/kmf/local/december.md`。
 
@@ -169,6 +175,8 @@ python3 fetch_practice.py toefl 1 2
 
 ### GRE 专项练习
 
+**2026 年词汇**　[Test Ninjas 10 册主题词表与 WordMnemonic 两本图解词汇](gre/print-2026/README.md#词汇与易混词)共 283 页，可按主题查词、辨别易混词或做 20 题小测。
+
 **数学入门与分科卷**　[Quant Gratis 12 题](gre/gratis/README.md)附英语和西班牙语解析。[Collegedunia 第二套和三份补充卷](gre/print-2026/README.md#collegedunia-第二套与补充卷)共 76 页。数学第二套的第 20、21 题重复且答案有误，第 25 题前后答案不一致，索引附复算。
 
 **词义与语境**　Study Suite 2026 年 12 月版的 [138 道自测](gre/study-suite/practice.md)包括熟词新义 40 题、易混词 60 题、逻辑信号 24 题、阅读语气 8 题和写作论点 6 题。[词根与词群](gre/study-suite/reference.md)可与[分组词表](gre/study-suite/words.csv)搭配复习。639 个词按拼写与 GRE Recall 对照，519 个重合。筛选末列空白可先学其余 120 个词。[原始词表](gre/study-suite/gre_words.json) · [MIT 许可](gre/study-suite/LICENSE)
@@ -245,6 +253,8 @@ python3 fetch_practice.py toefl 1 2
 
 ### TOEFL 社区模拟题
 
+**Fazeel 2026 年 9 月练习**　[四科练习与 8 道组句加练](toefl/fazeel/README.md)。阅读、听力各有三个模块，完成第一阶段后可选基础或进阶。听说用文字稿，题目下方可展开答案或范例。
+
 **Concord Homework**　[30 套模拟卷与逐套录音](toefl/print-2026/README.md#concord-四科模拟卷)按学术阅读和面试话题选卷。每套提供听力第一模块、第二模块两种难度、口语题与回答示范。[150 段 MP3 清单](toefl/print-2026/concord-audio.csv)附时长和下载地址。
 
 **Study Suite 四科题库**　[计时版与使用说明](toefl/study-suite/README.md) · [下载单文件练习页](toefl/study-suite/mock.html)。2026 年 12 月版按题型抽练，听力与复述可用本机英语合成语音，点 Transcript 查看文字稿。完整题库另有 [阅读 24 篇 59 题](toefl/study-suite/reading.md)、[听力 46 题](toefl/study-suite/listening.md)、[组句 25 题、邮件和讨论各 8 题](toefl/study-suite/writing.md)及[复述 30 句、面试 32 问与口语表达](toefl/study-suite/speaking.md)。
@@ -305,6 +315,8 @@ python3 fetch_practice.py toefl 1 2
 
 ### TOEFL 历年回忆题
 
+**2026 年 12 月 30 日上午**　[阅读与听力](toefl/by-date/2026-12-30.md#阅读)含冰芯、鲸类、白蚁丘等话题，另编补词和听力短讲。[邮件与讨论](toefl/by-date/2026-12-30.md#邮件)各 5 题，[复述与面试](toefl/by-date/2026-12-30.md#复述)各 4 组，附相近话题的练习链接。
+
 **月度回顾与单日补充**　菁英 Plus 的 [2026 年 10 份月报](toefl/by-date/monthly.md#2026-年)配邮件和学术讨论练习，[2025 年 10 份月报](toefl/by-date/monthly.md#2025-年)配独立口语话题与写作思路。部分话题可能与季报重合，月报不计入单日场次。另补 [2025 年 10 月 18 日口语与写作和 25 日四科回忆](toefl/by-date/october-2025.md)。
 
 **2026 年 2 至 5 月**　[十场口语与写作、九场阅读与听力](toefl/by-date/spring.md)补充原来只收录邮件的十个日期。含 18 道阅读与听力自测题、10 个邮件任务、10 道学术讨论和 10 组面试共 40 问。可从[通勤](toefl/by-date/spring.md#2026-03-21)、[城市韧性](toefl/by-date/spring.md#2026-04-11)或[并行算法](toefl/by-date/spring.md#2026-05-09)开始。3 月 8 日仅收录口语与写作。话题来自[托你的福和国际教育联盟](toefl/by-date/sources.csv)，练习按话题改写，正文摘录仅存本机 `toefl/by-date/local/spring/`。
@@ -323,7 +335,7 @@ python3 fetch_practice.py toefl 1 2
 
 [2026 年 12 月 20 日上午场](toefl/recalls/2026/2026-12-20-td.md)有 5 组口语面试、4 个复述场景、4 个邮件主题和 5 个学术讨论话题。读听内容另见上方「托你的福」整理稿。[2025 学术讨论](toefl/by-date/discussion.md)把 25 个日期的回忆合并为 60 个中文练习提示，可按[来源与题号](toefl/by-date/discussion-sources.csv)回查。
 
-[按 245 个日期查找](toefl/by-date/README.md) · [2026 年邮件写作 37 条](toefl/by-date/email.md) · [2024 年 9 月口语 PDF](toefl/by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](toefl/by-date/talk.md) · [2021 年 12 月 22 日四科回顾](toefl/by-date/2021-12-22.md)
+[按 246 个日期查找](toefl/by-date/README.md) · [2026 年邮件写作 37 条](toefl/by-date/email.md) · [2024 年 9 月口语 PDF](toefl/by-date/2024-09-speaking.pdf) · [2023 年独立口语 51 条](toefl/by-date/talk.md) · [2021 年 12 月 22 日四科回顾](toefl/by-date/2021-12-22.md)
 
 日期索引整合下列单日回顾和 [389 篇来源网页](toefl/by-date/sources.csv)，同日多篇合并显示。邮件与独立口语均为根据机构回忆改写的中文练习提示，标出相似题。江博教育的 PDF 有 12 条英文口语记录。日期数、网页数和题目数不能相加。
 
@@ -467,6 +479,10 @@ python3 fetch_practice.py toefl 1 2
 </details>
 
 ### TOEFL 专项练习
+
+**口语与写作 173 组**　Ariel Lee 2026 年 12 月版含[邮件 45 封](toefl/responses/README.md#邮件)、[学术讨论 45 篇](toefl/responses/README.md#学术讨论)、[面试 39 组](toefl/responses/README.md#面试)和[复述 44 组](toefl/responses/README.md#复述)。题干相同的面试合并展示不同答法。范例分数为社区评价。
+
+**PrepDrills 四科专项**　[补词 50 篇、组句 30 题与学术词汇 40 词](toefl/print-2026/README.md#prepdrills-四科专项)附练习和答案页码。[听力 54 题与面试 4 问](toefl/print-2026/prep-skills.csv)共 37 段录音。
 
 **复述练习**　[PrepDrills 三组录音](toefl/print-2026/README.md#prepdrills-复述)按日常习惯、效率工作坊和研究图书馆三个场景分级。每组 1 段说明和 7 句练习。可逐句播放，或在本机 `toefl/print-2026/local/prep-audio/` 练习后再看核对稿。[24 段录音校验](toefl/print-2026/prep-audio.csv)
 
@@ -820,6 +836,8 @@ python3 fetch_practice.py toefl 1 2
 </details>
 
 ## 来源与校验
+
+[GRE 158 题的原页与月份](gre/kmf/year-end-sources.csv) · [托福 12 月 30 日回顾](https://tuonidefu.com.cn/blogs/512) · [口语与写作 178 份上游记录](toefl/responses/sources.csv) · [托福四科原始题库](toefl/fazeel/sample-test.json) · [听力与面试 37 段录音](toefl/print-2026/prep-skills.csv)
 
 [GRE 65 题来源](gre/kmf/december-sources.csv) · [GRE Quant Gratis 原始题库](gre/gratis/questions.json) · [托福月报来源](toefl/by-date/monthly-sources.csv) · [托福日期来源](toefl/by-date/sources.csv) · [Concord 录音](toefl/print-2026/concord-audio.csv)
 

@@ -10,7 +10,26 @@
 
 ## 仅提供原站下载的资料
 
-以下 42 份 PDF 的公开转载许可尚未核实。已下载到本机的原件按清单放在本目录的 `local/` 下，不随 Git 同步。单项练习与综合卷可能有重题。估分仅供自测。
+以下 54 份 PDF 仅供从原站取得，部分明确限制转载。已下载到本机的原件按清单放在本目录的 `local/` 下，不随 Git 同步。单项练习与综合卷可能有重题。估分仅供自测。
+
+### 词汇与易混词
+
+[Test Ninjas 分类词表](https://test-ninjas.com/gre-vocabulary-list)的 10 册 PDF 生成于 2026 年 8 月，共 200 页。封面合计标注 1,000 词，未按跨册词形去重。各册从第 3 页开始，建议遮住释义，先用例句判断词义和褒贬。第 2 页列明使用限制。
+
+| 主题 | 词数 | 页数 | 主题 | 词数 | 页数 |
+| --- | ---: | ---: | --- | ---: | ---: |
+| [变化、时间与运动](https://test-ninjas.com/free/gre_vocab/01-gre-change-time-movement-76-words.pdf#page=3) | 76 | 16 | [对立与冲突](https://test-ninjas.com/free/gre_vocab/06-gre-opposition-conflict-69-words.pdf#page=3) | 69 | 15 |
+| [性格与气质](https://test-ninjas.com/free/gre_vocab/02-gre-character-temperament-174-words.pdf#page=3) | 174 | 32 | [褒贬与评价](https://test-ninjas.com/free/gre_vocab/07-gre-praise-criticism-judgment-52-words.pdf#page=3) | 52 | 12 |
+| [知识与推理](https://test-ninjas.com/free/gre_vocab/03-gre-knowledge-reasoning-111-words.pdf#page=3) | 111 | 22 | [数量与程度](https://test-ninjas.com/free/gre_vocab/08-gre-quantity-degree-scale-94-words.pdf#page=3) | 94 | 19 |
+| [语言与表达](https://test-ninjas.com/free/gre_vocab/04-gre-language-expression-83-words.pdf#page=3) | 83 | 17 | [社会与权力](https://test-ninjas.com/free/gre_vocab/09-gre-society-power-culture-159-words.pdf#page=3) | 159 | 30 |
+| [自然与科学](https://test-ninjas.com/free/gre_vocab/05-gre-nature-science-the-physical-world-110-words.pdf#page=3) | 110 | 22 | [真相与欺骗](https://test-ninjas.com/free/gre_vocab/10-gre-truth-deception-appearance-72-words.pdf#page=3) | 72 | 15 |
+
+[WordMnemonic 2026 年 11 月版](https://wordmnemonic.com/downloads/)适合看图记词。两本均可从第 2 页的索引跳转，原站注明不得重新发布。
+
+- [图解 100 词](https://wordmnemonic.com/downloads/wordmnemonic-100-gre-words-with-pictures.pdf#page=3)第 3 至 27 页每页 4 词，另有[自测 20 题](https://wordmnemonic.com/downloads/wordmnemonic-100-gre-words-with-pictures.pdf#page=28)和[答案](https://wordmnemonic.com/downloads/wordmnemonic-100-gre-words-with-pictures.pdf#page=29)。
+- [100 对易混词](https://wordmnemonic.com/downloads/wordmnemonic-100-confused-word-pairs.pdf#page=2)第 3 至 52 页每页两对，适合比较发音相似或拼写接近的词。
+
+在仓库根目录执行 `python3 fetch_practice.py gre-vocab` 可下载并校验这 12 份 PDF，共 283 页。
 
 ### Collegedunia 第二套与补充卷
 
